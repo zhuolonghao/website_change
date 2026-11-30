@@ -48,7 +48,7 @@ Venture Capital
 Partners
 Firms
 Investment Insights & Research
-Mid-Year Outlook
+Outlook
 Global Investment Strategy View
 Eye on the Market
 Market Thoughts
@@ -80,8 +80,8 @@ Online US Economy and Iran War Tracker
 We are actively monitoring Trump policies that materially affect the economy and corporate sector. The tracker monitors inflation expectations, markets, growth, capital spending, consumer sentiment, earnings expectations, energy production, inflation, wages, import prices, fiscal data, immigration and M&A activity.
 Explore Now
 Featured Research
-Califoreboding
-Many client questions I received last week in California were laden with a sense of foreboding: third rail questions about the US Federal debt as ten year yields blow through the Bessent Maginot line, the elevated share of US market returns and growth attributable to AI, the sustainability of US equity markets close to all-time highs, Anthropic’s dire warnings about open weight models and cyber risks, rising stress in private credit and European deindustrialization.
+The Icarus Files: What’s next for Nvidia and AI
+Of the ten companies that have ever reached the pinnacle of being the largest company in the S&P 500, Nvidia got there fastest.
 Read more
 Latest
 Trade
@@ -89,6 +89,19 @@ Investments
 Politics
 Energy
 Municipals
+The Icarus Files: What’s next for Nvidia and AI
+Economy & Markets
+The Icarus Files: What’s next for Nvidia and AI
+Of the ten companies that have ever reached the pinnacle of being the largest in the S&P 500, Nvidia got there fastest.
+Michael Cembalest
+Nov 14, 2026
+Now You Can See Everything
+Contains video.
+Economy & Markets
+Now You Can See Everything
+For the last couple of years, investors have wondered how voters would respond to the unorthodoxies of the second Trump…
+Michael Cembalest
+Nov 4, 2026
 Califoreboding
 Contains video.
 Economy & Markets
@@ -162,7 +175,7 @@ Economy & Markets
 Pandora’s Bog: the global energy shock of 2026
 The last 48 hours have seen an escalation in attacks on Gulf energy infrastructure.
 Michael Cembalest
-Mar 20, 2026
+Mar 21, 2026
 16th Annual Energy Paper: Fighting Words (2026)
 Contains video.
 Economy & Markets
@@ -464,7 +477,7 @@ Economy & Markets
 New York, Just Like I Pictured It
 A comparison of NYC to 21 other US cities with respect to urban recovery, commercial real estate, mass transit, crime,…
 Michael Cembalest
-Oct 15, 2023
+Oct 16, 2023
 What was I made for: Large Language Models in the Real World
 Contains video.
 Economy & Markets
@@ -499,7 +512,7 @@ Economy & Markets
 Too Long at the Fair
 Time to retire the US/Emerging Markets barbell for a while.
 Michael Cembalest
-May 22, 2023
+May 23, 2023
 Oh, The Places We Could Go
 Contains audio.
 Economy & Markets
@@ -595,7 +608,7 @@ On CPI, S&P, GHG and the IRS
 Three topics in this month’s Eye on the Market.
 First, an update on the Fed, inflation and corporate profits since we believe…
 Michael Cembalest
-Sep 5, 2022
+Sep 6, 2022
 The second gear of the Manchin-Schumer bill
 Policy & Law
 The second gear of the Manchin-Schumer bill
@@ -614,7 +627,7 @@ Economy & Markets
 Dearly beloved
 Dearly Beloved: some comments on Jamie’s hurricane reference last week regarding the US economy, and a eulogy for unprofitable…
 Michael Cembalest
-Jun 6, 2022
+Jun 7, 2022
 Bear Market Barometers
 Contains audio.
 Economy & Markets
@@ -684,20 +697,6 @@ Manchin and the reconciliation bill
 You have all seen the news articles by now. The short version: Pelosi encouraged House Democrats to pass a bill that Manchin…
 Michael Cembalest
 Dec 20, 2021
-2021 Holiday Eye on the Market: The Middle Ages
-Contains audio.
-Economy & Markets
-2021 Holiday Eye on the Market: The Middle Ages
-On equity markets, the Lombards, SPAC investors, Bone-setters, George Washington, COVID bots and Omicron
-Michael Cembalest
-Dec 5, 2021
-Thanksgiving Eye on the Market: “The Thing”
-Contains audio.
-Economy & Markets
-Thanksgiving Eye on the Market: “The Thing”
-Some things just cannot be talked about. So in this year’s Thanksgiving piece, I wrote about something else.
-Michael Cembalest
-Nov 15, 2021
 Show more
 Oh, The Places We Could Go
 Contains audio.
@@ -756,6 +755,13 @@ Tracking the market risk unwind; Supply chain update; Ukraine; Invasion of the C
 Michael Cembalest
 Feb 15, 2022
 Show more
+Now You Can See Everything
+Contains video.
+Economy & Markets
+Now You Can See Everything
+For the last couple of years, investors have wondered how voters would respond to the unorthodoxies of the second Trump…
+Michael Cembalest
+Nov 4, 2026
 Califoreboding
 Contains video.
 Economy & Markets
@@ -1080,7 +1086,7 @@ Economy & Markets
 New York, Just Like I Pictured It
 A comparison of NYC to 21 other US cities with respect to urban recovery, commercial real estate, mass transit, crime,…
 Michael Cembalest
-Oct 15, 2023
+Oct 16, 2023
 What was I made for: Large Language Models in the Real World
 Contains video.
 Economy & Markets
@@ -1115,7 +1121,7 @@ Economy & Markets
 Too Long at the Fair
 Time to retire the US/Emerging Markets barbell for a while.
 Michael Cembalest
-May 22, 2023
+May 23, 2023
 Oh, The Places We Could Go
 Contains audio.
 Economy & Markets
@@ -1191,7 +1197,7 @@ On CPI, S&P, GHG and the IRS
 Three topics in this month’s Eye on the Market.
 First, an update on the Fed, inflation and corporate profits since we believe…
 Michael Cembalest
-Sep 5, 2022
+Sep 6, 2022
 Independence Days
 Contains audio.
 Economy & Markets
@@ -1204,7 +1210,7 @@ Economy & Markets
 Dearly beloved
 Dearly Beloved: some comments on Jamie’s hurricane reference last week regarding the US economy, and a eulogy for unprofitable…
 Michael Cembalest
-Jun 6, 2022
+Jun 7, 2022
 Bear Market Barometers
 Contains audio.
 Economy & Markets
@@ -1274,20 +1280,6 @@ Manchin and the reconciliation bill
 You have all seen the news articles by now. The short version: Pelosi encouraged House Democrats to pass a bill that Manchin…
 Michael Cembalest
 Dec 20, 2021
-2021 Holiday Eye on the Market: The Middle Ages
-Contains audio.
-Economy & Markets
-2021 Holiday Eye on the Market: The Middle Ages
-On equity markets, the Lombards, SPAC investors, Bone-setters, George Washington, COVID bots and Omicron
-Michael Cembalest
-Dec 5, 2021
-Thanksgiving Eye on the Market: “The Thing”
-Contains audio.
-Economy & Markets
-Thanksgiving Eye on the Market: “The Thing”
-Some things just cannot be talked about. So in this year’s Thanksgiving piece, I wrote about something else.
-Michael Cembalest
-Nov 15, 2021
 Show more
 Not That 70's Show
 Contains video.
@@ -1302,7 +1294,7 @@ Economy & Markets
 New York, Just Like I Pictured It
 A comparison of NYC to 21 other US cities with respect to urban recovery, commercial real estate, mass transit, crime,…
 Michael Cembalest
-Oct 15, 2023
+Oct 16, 2023
 The Rasputin Effect: Global resilience to higher rates
 Contains video.
 Economy & Markets
@@ -1351,7 +1343,7 @@ On CPI, S&P, GHG and the IRS
 Three topics in this month’s Eye on the Market.
 First, an update on the Fed, inflation and corporate profits since we believe…
 Michael Cembalest
-Sep 5, 2022
+Sep 6, 2022
 The second gear of the Manchin-Schumer bill
 Policy & Law
 The second gear of the Manchin-Schumer bill
@@ -1400,7 +1392,7 @@ Economy & Markets
 New York, Just Like I Pictured It
 A comparison of NYC to 21 other US cities with respect to urban recovery, commercial real estate, mass transit, crime,…
 Michael Cembalest
-Oct 15, 2023
+Oct 16, 2023
 The ARC and the Covenants 4.0
 Economy & Markets
 The ARC and the Covenants 4.0
