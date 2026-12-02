@@ -1,1076 +1,1413 @@
 INVESTMENT STRATEGY
-As markets anniversary the fourth year of the equity bull market,
-investors are dealing with the complexities of this transformational AI
-investment cycle. Capex has continued apace, albeit at a peaking rate
-of change, as demand for compute outstrips supply. But spending
-increasingly relies on capital issuance, which has been accompanied by
-wider credit spreads and higher costs of capital. Meanwhile, restraints
-around timing of contract delivery are tightening amid surging
-memory chip costs, power shortages and the local politics of data
-centers.
-We view these brakes placed on excessive exuberance as healthy and disciplined,
-noting that they have fostered improved valuations. Certainly, no one likes to see
-market pullbacks, and the Nasdaq Composite Index’s roughly 8% decline since its
-Oct. 6 all-time high marks the third “mini correction” this year. But market action is
-occurring against a solid backdrop, with leadership rotating and broadening. To wit,
-the S&P 500 Index is down only 3.3% from its all-time closing high, and nearly 60%
-of its components are above their 50-day moving average, while index proﬁt growth
-is tracking at 32% year over year. Even more important, earnings forecasts are still
-trending higher on better-than-expected economic growth, investment,
-consumption and manufacturing activity. The US Treasury market is also
-cooperating again, as extreme oversold conditions have given way to modest
-retracement. The 10-year yield, having climbed to a 24-year high, has declined
-approximately 40 basis points. This has come amid growing conﬁdence that the
-Warsh-led Federal Reserve will move in a data-driven manner and at a measured
-pace, and that inﬂation, while sticky, will not become unanchored from long-term
-expectations.
-Against this backdrop, risks around both domestic politics and geopolitics continue
-to loom large, necessitating recalibration of expectations. That said, this is when
-diversiﬁed portfolios should shine, as we transition from a “rising tide lifts all boats”
-scenario to increased bifurcation between winners and losers. Stay the course, and
-rebalance to strategic asset allocation targets. ■
-Middle Innings Are Tougher but Rewarding Lisa ShalettChief Investment Ofﬁcer
+It’s been a challenging two months for the AI-centric equity markets.
+While November ended on a brighter note, with the S&P 500 Index
+within 6% of its all-time high, it has been a wrenching time for the
+bullish narrative of the capex-driven tech transformation as it enters
+its ﬁfth year. 
+A conﬂuence of factors—midterm elections, controversy at the helm of a
+Magniﬁcent-Seven company central to the AI ecosystem and a raft of
+software/cybersecurity-patching-related outages—sent markets into a tailspin. The
+worst moments suggested a correction in the broad benchmark and a bear market
+in tech stocks. Excessive leverage and crowded positioning, unwound through
+systematic trading, produced extreme volatility and exacerbated anxiety.
+Separating the signal from the noise, the pricing reset was healthy, in our view, as it
+helped acknowledge that earnings-growth rates, capex growth and positive earnings
+revisions all likely peaked in 2026, with next year’s proﬁt expansion potentially
+proceeding at roughly half this year’s pace. Perhaps most importantly, the
+skepticism that emerged in the sell-off has contextualized several challenges and
+questions that the AI ecosystem still needs to address: What is the path to
+monetization? What are the long-run returns on capex? What will the productivity
+dividends be, when will they be generated and who in the ecosystem will capture
+them with a sustainable competitive moat? Can the capital markets continue to
+fund the global build-out? As the AI trade enters adolescence, these are all natural
+questions.
+That said, with investor positioning now light, equity valuations near multiyear lows
+and risks around Federal Reserve hikes priced into rates, investors should feel
+comfortable squaring up positions and adding new cash to both stocks and bonds—
+recognizing that they are being compensated for risks. Broadening and
+strengthening of the global economy remain positive catalysts, while slowing
+around its edges should deliver a 2027 backdrop that is neither too hot nor too
+cold, as inﬂation ﬁnally moderates. ■
+   
+The AI Cycle Enters Adolescence Lisa Shalett Chief Investment Ofﬁcer
 Head of the Global Investment Ofﬁce
 Morgan Stanley Wealth Management
 Daniel Skelly
 Senior Investment Strategist
 Morgan Stanley Wealth Management
 TABLE OF CONTENTS
-2 Elections Near and Far
-Markets are weighing the implications of
-elections in the US and across the globe.
-3 Trick or Trend: Is Growth Outpacing
-Restraint?
-If US economic growth becomes more
-demand-driven, the case for Fed rate hikes
-should strengthen.
-5 Autonomous Trucking: Time to Get Real
-After a decade of technology development,
-the debate shifts to commercialization.
-7 Data Center Capacity: Tracking the
-Shortfall
-Demand for compute is likely to outpace
-supply for years to come.
-8 Short Takes
-We explore the equity momentum factor,
-bitcoin and Brazil.
-9 Gold: More Than a Rates Trade
-For the precious metal, the reason why
-rates are rising matters.
-11 AI Financing: The Quality Divide
-Credit strength, collateral and structure
-may increasingly shape AI-related debt
-dynamics.
-12 What Would It Take to Unlock the US
-Housing Market?
-Morgan Stanley & Co.’s James Egan
-discusses mortgage rates and what’s next
-for the bifurcated housing market.
-Global Investment Committee | November 2026
+2 Embracing Risk
+Tracing the contours of our global
+outlooks, we enter 2027 broadly positive
+on risk.
+3 Global Economics: Powered by AI, Tested
+by Oil
+Growth should edge higher, despite a
+murkier inﬂation path.
+6 US Economics: Resilient Growth,
+Reluctant Disinﬂation
+Look for the US expansion to continue as
+the Fed takes a measured approach.
+8 Global Equities: Risk vs. Reward Is
+Favorable
+Favorable earnings trends, the capex
+supercycle and attractive entry points
+could drive strong performance in 2027.
+12 Global Credit: Quality Back in Vogue
+The outlook is healthy for high-quality
+credit but mixed for weaker companies
+facing higher rates.
+14 Commodities: Gold Preferred, Oil Still a
+Geopolitical Story
+Major buyers have returned to gold, while
+building oil supplies paint a mixed picture.
+16 Foreign Exchange: Modest Strength for
+the US Dollar
+Demand for higher-yielding currencies
+continues to support the greenback.
+18 Sleep Better: Buy Munis
+Record-setting demand could lead to
+tighter valuations and strong returns.
+Global Investment Committee | December 2026
 On the Markets
 Morgan Stanley Wealth Management is the trade name of Morgan Stanley Smith Barney LLC, a registered broker-dealer in the United States. This
 material has been prepared for informational purposes only and is not an offer to buy or sell or a solicitation of any offer to buy or sell any
 security or other ﬁnancial instrument or to participate in any trading strategy. Past performance is not necessarily a guide to future performance.
 Please refer to important information, disclosures and qualiﬁcations at the end of this material.
 GLOBAL MACRO
-Elections Near and Far
-Seth B. Carpenter, Global Chief Economist and Head of Macro
-Research, Morgan Stanley & Co. LLC
-Elections have consequences, as the saying goes, and markets
-are weighing the consequences of elections past, present and
-future. The recent election in Brazil and the elections in
-France next year put ﬁscal policy front and center. In the UK,
-markets have been focused on the ﬁrst budget under a new
-prime minister. The US midterms are both informed by and
-will likely inform domestic policies and geopolitics. Each
-election has interesting implications.
-The US midterm elections take place this week. Polls point to
-divided government, and if that outcome materializes, we
-expect the macro impulse from federal policy to remain
-broadly unchanged. Tariffs, trade and immigration have all
-generated uncertainty over time, but these are areas where
-the executive branch exercises authority without needing new
-legislation. A change in control of Congress most likely will
-not bring changes in how those powers are exercised.
-Although AI has become a political topic, we do not think
-federal policies will change materially, so the election results
-will likely only hint at state and local involvement in
-permitting, access to the grid and electricity pricing, and
-support for intervention does not fall neatly along party lines.
-But with a big enough swing in House and Senate majorities,
-we do think some domestic spending cuts could be reversed,
-adding a modest boost to growth, and military spending
-might be restrained, pushing in the other direction.
-Markets have clearly anticipated a much larger shift in the
-case of Brazil. Lula da Silva’s election was followed by
-substantial market volatility from a reassessment of ﬁscal
-prospects. But our Brazil team had highlighted before the
-election that stabilizing the ﬁscal outlook would be difﬁcult
-regardless of the winner. More than 91% of spending is
-mandatory, so that meaningful ﬁscal adjustment requires
-Congress, not just the president, to act.
-Politics aside, we expect the Brazilian economy to face a
-moderately restrictive credit cycle next year, which the
-Central Bank of Brazil has begun to highlight in
-communication but we suspect the market has not fully
-appreciated. So while the election matters for speciﬁc ﬁscal
-policies, we do not think it has fundamentally changed the
-underlying economic risks.
-France’s elections are still some ways off but are in focus
-because of the developments in the government bond (OATs)
-market and the protests across that country. Higher
-borrowing costs make difﬁcult ﬁscal arithmetic even harder,
-and growth is not sufﬁcient to offset those costs.
-Negotiations for the 2027 budget will likely come in late
-November and December. Current proposals would merely
-stabilize the deﬁcit. Higher taxes could inhibit growth,
-offsetting at least some of the ﬁscal narrowing. Spending cuts
-tend to be politically difﬁcult to deliver and also risk slowing
-growth. The choices appear difﬁcult heading into the election.
-For markets, one key question is whether we would see
-spillovers. Spain, Greece and Italy could all face election-
-related risks in 2027, broadening volatility in sovereign debt
-markets. Broader ﬁnancial friction could prompt an ECB
-response, but that outcome is not in our baseline.
-So where does this leave us? In the US, markets have
-relatively high conviction about the political outcome, but the
-economic and market implications are either modest or
-unclear. In Brazil, an unexpected political outcome generated
-volatility, but we have always said the ﬁscal situation
-depended less on the election than markets believed, and the
-credit cycle has not been fully priced. In France, political
-uncertainty is high, but the ﬁscal challenges are already clear,
-regardless of who ultimately governs.
-Elections usually have consequences, but sorting them out is
-not always straightforward. The US midterms are this week.
-Polls suggest a divided government, and if they are right, our
-base case for the macro impulse from federal policy is very
-little change in the status quo. For other countries, the ﬁscal
-consequences are likely greater, and that is part of what is
-driving markets. ■
-This article was excerpted from the Nov. 1 Morgan Stanley &
-Co. Research report, “Elections Near and Far.” For a copy of
-the full report, please contact your Financial Advisor.
-ON THE MARKETS
-Please refer to important information, disclosures and qualiﬁcations at the end of this material. Morgan Stanley Wealth Management  2
-US ECONOMICS
-Trick or Trend: Is Growth Outpacing
-Restraint?
-Michael T. Gapen, Chief US Economist, Morgan Stanley & Co. LLC
-Despite resilient growth and strong spending, there
-is little evidence of overheating. If growth becomes
-more demand-driven, however, the case for
-additional rate hikes would likely strengthen.
-The ﬁnal week of October highlighted the main tension in the
-monetary-policy outlook: Growth in economic activity
-remains resilient, raising doubts about how quickly—some
-might say “whether”—inﬂation will return to the Federal
-Reserve’s 2% target. Growth accelerated in the third quarter,
-household spending was robust and business investment
-continued to surge. While the Fed opted to leave rates
-unchanged at its Federal Open Market Committee (FOMC)
-meeting, there was little in the week’s data to suggest its task
-is done.
-The question is how much monetary-policy restraint to
-provide. The answer, in our view, depends on the source of
-growth. Demand and supply shocks both argue for higher real
-rates, but demand-driven growth would likely require higher
-nominal and real rates to deliver on the inﬂation mandate. To
-date, we ﬁnd little evidence of overheating and forecast a
-measured pace of policy-rate ﬁrming: We expect 25-basis-
-point hikes in December and March, implying a terminal
-target range of 4.25% to 4.5%. If the labor market were to
-begin tightening, our view would likely shift toward more
-hikes.
-US GDP: ANOTHER STRONG QUARTER. Third-quarter GDP
-growth accelerated to 3.4%, with the expansion continuing to
-be investment-led (see chart). Business spending on
-equipment remained exceptionally strong, reﬂecting ongoing
-AI-related capex and a broader investment cycle that has so
-far proved resilient to higher rates and geopolitics. Equipment
-spending rose at a 20.9% annualized pace in the quarter,
-boosted by a 37.3% increase in information processing
-equipment. Spending on data centers was up 127%.
-The consumer also pitched in, despite elevated energy prices
-and slow growth in real income. Real personal consumption
-spending rose 3.8% for the second consecutive quarter.
-Services rose 4.1%, while strength in goods moderated
-somewhat, rising 3.0%. The slowdown came in durable goods,
-which rose 2.3%.
-The September personal income and spending data reinforces
-our view that consumption will likely moderate in coming
-quarters. Personal spending rose 0.5%, while personal income
-increased 0.2%, pushing the savings rate down to 3.8%. The
-decline in the savings rate suggests households are still
-willing to spend despite elevated prices and borrowing costs,
-which likely indicates continued support from asset markets
-in sustaining demand. However, household spending is
-running faster than income, suggesting that the consumer
-cannot indeﬁnitely maintain the recent pace of growth by
-drawing further down on savings. Household spending is
-likely to remain resilient but at a more sustainable pace of
-spending. This likely points to some slowing ahead.
-US Real GDP Has Been Boosted by Robust Business
-and Consumer Spending
-Source: Morgan Stanley & Co. Research estimates, Morgan Stanley Wealth
-Management Global Investment Ofﬁce as of Oct. 29, 2026
-SUPPLY OR DEMAND GROWTH? The immediate question
-facing the Fed is whether inﬂation is moving in the right
-direction quickly enough, with the risk being whether it is
-moving in the right direction. The ultimate answer, in our
-view, depends on the sources of US growth. If growth
-resilience is primarily supply-side-driven, then appropriate
-policy still calls for higher rates, but the Fed can probably
-hike more slowly and may end at a lower terminal rate than
-feared. Supply-driven growth can keep inﬂation on a
-downward path while limiting overheating. This is the
-“measured recalibration” of monetary policy embedded in our
-baseline forecast. Our decomposition of potential growth into
-its component parts continues to point to faster growth in
-output per hour, consistent with a signiﬁcant supply-side
-impulse.
-However, if demand forces begin to dominate because AI
-spending spills into other parts of the economy, then
-demand-side price pressures could replace prior supply-side
-factors, preventing inﬂation from decelerating—or worse,
-causing inﬂation to ﬁrm. This outcome would necessitate
-higher nominal and real rates than we anticipate, as
-appropriate monetary policy would require more restriction
-to moderate demand and put inﬂation on a downward trend.
-How do we know the difference between supply- and
-demand-driven growth? Conventional economics would say
-to look at the unemployment rate as a high-frequency, broad-
-based measure of resource utilization. If the AI-investment
-ON THE MARKETS
-Please refer to important information, disclosures and qualiﬁcations at the end of this material. Morgan Stanley Wealth Management  3
-boom is spilling into the rest of the economy through
-complementary business spending or consumer spending
-making its way into stronger employment growth, then the
-unemployment rate would likely decline. That’s not the case
-currently. Employment growth has averaged about 51,000
-per month over the past three months, the unemployment
-rate has remained stable, near 4.2%, and wage growth is
-decelerating.
-AI-related spending, with its high import content of
-computers and peripherals, is likely creating positive output
-gaps abroad, particularly in Asia. This could mean ﬁrm
-inﬂation through import prices, but that would still probably
-call for fewer rate hikes than a story of domestic overheating.
-MORE RATE HIKES, BUT A GRADUAL PACE. We think we
-heard support for our measured-recalibration baseline at the
-FOMC meeting, with several factors pointing to fewer hikes
-than ﬁnancial markets have in place. These include the
-committee’s actions to hike in September and hold in October
-and guidance during the intermeeting period. Chair Warsh’s
-remarks about AI spending’s sensitivity to tighter monetary
-policy, the belief that ﬁnancial conditions have tightened and
-growth underpinning supply more than demand are also
-important considerations.
-We think the committee is prepared to hike again in
-December. With only one inﬂation report between now and
-then, it would take a large surprise to change the Fed’s plan.
-A major correction in asset markets could do it, but we think
-an equity market decline would need to be larger than people
-think, e.g., greater than 10%. ■
-This article was excerpted from the Oct. 30 Morgan Stanley &
-Co. Research report, “Trick or Trend? Is Growth Outpacing
-Restraint?” For a copy of the full report, please contact your
-Financial Advisor.
-ON THE MARKETS
-Please refer to important information, disclosures and qualiﬁcations at the end of this material. Morgan Stanley Wealth Management  4
-US EQUITIES
-Autonomous Trucking: Time to Get
-Real
-Ravi Shankar, Equity Analyst, Morgan Stanley & Co. LLC
-After a decade of technology development, the
-debate around autonomous trucking has shifted to
-commercialization. As we enter the ﬁnal 12–18
-months before the start of serial production, it’s
-time for key stakeholders to agree on major
-aspects of how it will all work.
-When we initiated coverage of the trucking industry in 2026,
-one of the pillars of our constructive thesis was the
-transformative potential of autonomous trucking. While the
-path has been a winding one—plenty has transpired as we
-anticipated, and even more has played out differently—we
-believe we’ve arrived at a key inﬂection point. In our view, the
-debate around the technological aspects has been settled, as
-questions regarding regulation and scale have also been
-addressed. With that, we now approach a ﬁnal hurdle: Can it
-be commercialized?
-In some ways, the commercialization hurdle is the easiest to
-clear—effectively the dotting of i’s and crossing of t’s for a
-technology already shown to work in select use-cases. But it’s
-also tricky, because for the ﬁrst time in the technology’s 10-
-year history, the burden of proof and execution has shifted
-from the autonomous tech companies to more conservative
-stakeholders in the value chain. Understandably, many of
-them do not want the pursuit of big gains from a new
-technology to disrupt their existing models of service
-reliability, unit economics and liability.
-TACKLING THE QUESTIONS. As such, we see the next 12
-months as a critical period when all four groups of
-stakeholders—tech providers, original equipment
-manufacturers (OEMs), carriers/ﬂeet operators and shippers
-—need to hash out commercial deployment details and
-answer basic questions about how this is all going to work.
-Some of the friction points may be resolved by more
-transparent communication, and some still need to be
-investigated, but doing so should help put the industry on
-track toward its ultimate goal: the start of serial commercial
-production in 2027.
-Notably, the unprecedented supply-side squeeze, which has
-already pushed our truckload freight index to a record, is a
-reminder of the structural driver shortage and wage inﬂation
-that the US economy faces if it maintains its current
-trajectory. There appear to be very few sustainable solutions
-to these issues outside of autonomous trucks, which should
-bring critical demand-pull for the technology, in addition to
-supply-push—a big difference versus the passenger robotaxi
-space, where we consider the demand-pull to be determined.
-In an effort to kickstart the communication process, we
-surveyed 146 carriers and shippers regarding their views on
-autonomous trucking. We also interviewed ﬁrms across
-multiple areas of the Morgan Stanley & Co. Research
-coverage universe. The results reveal three main areas of
-uncertainty restraining ﬂeets from fully embracing the
-promise of autonomous trucks: 1) network coverage/number
-of operable lanes; 2) conﬁrmation of unit economics (see
-charts), especially the potential need for ﬁrst- and last-mile
-drivers at both ends of a highway move; and 3) general
-maintenance, reliability and warranty questions.
-The ﬁrst and third issues are considered surmountable, and
-ﬂeets believe they will be resolved with more work and
-information, perhaps as early as the start of serial commercial
-production in 2027. The second, however, is viewed as a
-potentially more fatal problem, albeit one we think is
-misunderstood. For example, around 60% of survey
-respondents said that less than 10% of their freight would be
-compatible with autonomous trucking if there were the need
-to use ﬁrst- and last-mile drivers at both ends of highway
-drop-off points, despite one-third of carriers and shippers
-indicating that at least 75% of line-haul miles are point to
-point and on-highway within their network.
-However, according to our proprietary AlphaWise geolocation
-analysis, which looked at 10,000-plus major commercial
-locations across more than 100 of the largest commercial
-shippers in the US, the average facility is approximately 2.6
-miles from the nearest highway ramp point (and around one
-mile from the nearest main road ramp point). Furthermore,
-autonomous trucks can drive at least seven to 10 miles on
-surface streets, which many ﬂeet operators may not realize.
-Finally, our updated total-cost-of-ownership (TCO) analysis
-shows that even if ﬁrst-/last-mile drivers are needed at both
-ends, autonomous trucks’ unit economics would be around
-11% cheaper than in the case of human drivers today, with
-signiﬁcant utilization gains on top of that. Other friction
-points, including the need for local drivers for yard
-movement, treatment at weight scales and fuel stations, can
-largely be solved with technology.
-INVESTMENT IMPLICATIONS. We see investors increasingly
-focusing on the stock implications here. In fact, autonomous
-trucking has been a top-three incoming client topic for us this
-year. Our total addressable market (TAM) assumptions show
-that the opportunity remains signiﬁcant, ranging from $0.5
-billion to $1.1 trillion in the US alone, while our TCO analysis
-indicates that anticipated return on invested capital (ROIC)
-remains very attractive (approximately 20% net cost savings,
-meaning an autonomous ﬂeet should be roughly 7.5 times as
-proﬁtable as a human-driven ﬂeet today).
-ON THE MARKETS
-Please refer to important information, disclosures and qualiﬁcations at the end of this material. Morgan Stanley Wealth Management  5
-The Economics of Autonomous Trucking
-Note: Human-driven cost of $2.76/mile is the average of the ATRI cost per mile with fuel indexed to current prices and the KNX 2Q26 Trucking all-in cost per
-company-operated mile is an estimate of cost per mile incl. allocated net interest and excl. purchased transportation. Tech partner fee of $0.85 per driverless
-highway mile (AV technology provider latest estimate; incl. AV hardware, system maintenance, remote assistance, mapping and mission control). AV savings:
-insurance −50% (savings fully scaled from Insurance Insight), maintenance −10%, fuel −13% (low end of Aurora's 13–32% range). The owned AV case carries a 10%
-capital premium on tractor ownership for redundant braking, steering and electrical systems not covered by the driverless fee. Lane proﬁle is a 1,000-mile
-Phoenix–Fort Worth sample with 5-mile ﬁrst/last-mile legs at each end. All ﬁgures excl. overhead, purchased transportation and depreciation tax beneﬁts.  
-Source: ATRI, DAT, company data, Morgan Stanley & Co. Research, Morgan Stanley Wealth Management Global Investment Ofﬁce as of Sept. 11, 2026
-Apart from the direct implications for autonomous tech
-providers, investors are focused on second- and third-
-derivative winners among the other stakeholders, like truck
-OEMs, carriers and shippers, as well as on potentially
-challenged verticals like railroads and freight brokers, where
-autonomous trucking could present signiﬁcant risk over time.
-Even if the ramp-up is slow and steady, the market is likely to
-extrapolate its trajectory to the end-destination and reﬂect
-that in price/earnings multiples for the winners and risk-
-exposed companies in the short term.
-Despite the growing investor interest, unlike other areas of
-tech disruption in non-tech industries (especially AI),
-transportation companies are playing their cards very close to
-the chest for the time being. Some of the reticence to talk
-about future beneﬁts stems from the risk of potentially
-alienating existing driver bases in the near term, especially
-when the truck market is so tight. While this is
-understandable, it is merely kicking the can down the road,
-because the labor issue during the transition period will need
-to be addressed eventually. We think management teams are
-waiting for the commercial production launch of these trucks
-before speaking out about potential for transformation, given
-the risk of being an evangelist too early if there are more
-delays. This “bird-in-hand” approach also applies to
-communications with investors and the equity market.
-Some of the reluctance to go public is also driven by
-competitive factors, as companies look to establish an initial
-beachhead, especially given what is likely to be very limited
-supply of autonomous trucks in the early years. ■
-This article was excerpted from the Sept. 11 Morgan Stanley &
-Co. Research report, “Autonomous Trucking: It’s Time to Get
-Real.” For a copy of the full report, please contact your
-Financial Advisor
-ON THE MARKETS
-Please refer to important information, disclosures and qualiﬁcations at the end of this material. Morgan Stanley Wealth Management  6
-ARTIFICIAL INTELLIGENCE
-Data Center Capacity: Tracking the
-Shortfall
-Cameron McVeigh, CFA, Equity Analyst, Morgan Stanley & Co. LLC
-Our updated forecast for global data center
-capacity, featuring a 23% compound annual growth
-rate, implies a 49-gigawatt power shortfall by
-2028. It also suggests greater opportunity for well-
-positioned players in the AI-infrastructure build-
-out. 
-Amid evolving debates around the unprecedented AI-capex
-build-out and potential changes to its pace and scale, we
-recently updated our data center capacity models. The
-analysis meaningfully informs our outlook regarding supply
-and demand dynamics, supporting our conclusion that
-demand for compute is likely to signiﬁcantly exceed supply
-for years to come.
-Leveraging a bottom-up build by operator, along with a top-
-down capacity forecast, we now expect a 23% compound
-annual growth rate (CAGR) for global data center
-information  technology (IT) capacity between 2026 and
-2030. In our base case, we expect approximately 180
-gigawatts (GW) of IT capacity to come online by 2030, for a
-total of 316 GW (IT). 
-We note that our GW (IT) forecasts refer to power delivered
-directly to computing hardware and that GW (utility) refers
-to total gross electricity pulled from the power grid to run
-the entire data center. Matched against expected demand, our
-forecasts imply a 49-GW (utility) global shortfall by 2028,
-based on 327 GW (utility) of data center demand versus 278
-GW (utility) of supply (see chart).
-We Forecast Signiﬁcant Growth in the Data Center
-Capacity Shortfall by 2028
-Note: Conversion from GW (IT) to GW (Utility) assumes 1.27 PUE in 2026E and
-1.24 PUE in 2028E 
-Source: Company data, Morgan Stanley & Co. Research estimates, Morgan
-Stanley Wealth Management Global Investment Ofﬁce as of Oct.26, 2026
-INVESTMENT IMPLICATIONS. The accelerating demand for
-compute is accompanied by increasingly difﬁcult conditions to
-bring capacity online, given tight supply chains, inﬂating labor
-costs and access to capital. That said, we remain bullish on
-companies enabling the AI-infrastructure build-out,
-particularly “time-to-power” providers—ﬁrms that focus on
-reducing the time it takes to connect customers such as AI
-data centers to a reliable electricity source.
-Within our data center operator/developer coverage, we
-expect colocation data centers to perform well as cost
-inﬂation and supply constraints, including moratoriums and
-permitting delays, should further strengthen pricing power.
-Colocation’s smaller facilities and critical functionality offer
-greater insulation from community opposition than large AI
-campuses. In their typically smaller facilities, third-party
-colocation data centers provide power, cooling and related
-services for other ﬁrms’ servers and networking equipment.    
-We see outsized beneﬁts of the supply-constrained
-environment accruing to established colocation operators
-with scale and access to power. In addition, open-weight
-model-share gains should beneﬁt colocation data centers as
-enterprises look to deploy their own AI models on their
-private infrastructure. We expect the percent of companies
-using open-weight models to roughly double over the next
-three years, with the retail and tech sectors potentially
-experiencing the largest increases.
-SURVEY SUPPORT. Our favorable stance is supported by
-results from Morgan Stanley & Co.’s proprietary AlphaWise
-surveys. In particular, we note that the average price for data
-center capacity contracts signed in the past three months has
-risen by 11% versus a year ago. Nearly all respondents
-reported price increases and 56% cited gains above 10%,
-suggesting sustained pricing strength alongside expectations
-for continued capacity demand growth. 
-There has also been a rising trend toward preleasing capacity,
-with the average respondent preleasing 43% in advance.
-Results indicate that hyperscaler cloud-service providers and
-enterprise customers have the highest percent of capacity
-preleased. ■
-This article was excerpted from the Oct. 26 Morgan Stanley &
-Co. Research report, “Data Center Capacity Model: ~20%
-CAGR to Over 300 GW by 2030E; EQIX Top Pick.” For a copy
-of the full report, please contact your Financial Advisor.
-ON THE MARKETS
-Please refer to important information, disclosures and qualiﬁcations at the end of this material. Morgan Stanley Wealth Management  7
-Short Takes
-Source: Bloomberg, Morgan Stanley & Co., Morgan Stanley Wealth Management
-Global Investment Ofﬁce as of Oct. 30, 2026
-Source: Morgan Stanley Wealth Management Global Investment Ofﬁce, FactSet,
-Bloomberg as of Nov. 6, 2026
-Source: Morgan Stanley Wealth Management Global Investment Ofﬁce as of Sept.
-30, 2026
-Tech Momentum Volatility Surges
-Factor volatility has characterized 2026. Given large
-movements in “AI beneﬁciaries” and the “AI disrupted,”
-the momentum factor—a measure of price strength—has
-been especially volatile. This has been most acute in tech,
-where investors have sharply distinguished between
-semiconductors and software. The Morgan Stanley US
-TMT Momentum Basket—a group of tech stocks with
-strong price trends—has experienced almost twice as
-many 5%-plus daily moves as at the peak of the 2000
-tech bubble. Long- and short-momentum baskets have
-become increasingly negatively correlated: They have
-moved more than 1% in opposite directions on 28 trading
-days this year—over four times the average since 2022.
-This matters because hedge funds often pair long
-positions with shorts.—Kevin Demers, CFA
-Brazilian Equities: Oil—Friend or Foe?
-In the week after Brazil’s presidential runoff, the MSCI Brazil
-Index fell nearly 24% in US dollar terms—its worst week in
-almost 26 years, excluding the Great Financial Crisis. Of the
-six elections since 2002, three produced above-average
-returns over the following six months. Two of the three
-disappointments—2014 and 2022—coincided with falling oil
-prices. Brazilian equities have historically been correlated
-with oil, reﬂecting their energy exposure. Since the Iran
-conﬂict erupted in February, however, that relationship has
-turned sharply negative, reaching its weakest level in over
-two decades. This suggests investors fear inﬂation could
-delay Brazilian rate cuts and pressure equity multiples.
-Policy clarity may support a rebound, but normalized oil
-prices could help, too.—Alfredo Pinel, CAIA
-Bitcoin Turns 18
-If bitcoin had a birthday, it would be Oct. 31. On that day,
-18 years ago, its introductory white paper was published.
-As the foremost cryptocurrency reaches graduation age, it
-is increasingly being considered alongside more
-established investment types. Some of the largest
-ﬁnancial ﬁrms now provide client access to bitcoin-linked
-futures, exchange-traded products and spot trading.
-Lenders accept bitcoin as collateral, while research
-analysts publish return assumptions and opine on position
-sizes. As ﬁnancial ﬁrms try to ﬁgure out where bitcoin ﬁts,
-how to employ it and who might beneﬁt from it, not
-everyone needs to “hire” the crypto. But in our view,
-bitcoin’s evolving resume is worth understanding.—
-Denny Galindo, CFA
-ON THE MARKETS
-Please refer to important information, disclosures and qualiﬁcations at the end of this material. Morgan Stanley Wealth Management  8
-COMMODITIES
-Gold: More Than a Rates Trade
-Amy Gower (Amy Sergeant), CFA, Commodities Strategist, Morgan Stanley &
-Co. International plc+
-Gold’s resilience suggests structural demand is
-offsetting macro headwinds. From here, easing
-yields and/or falling oil prices could bring upside,
-but gold may also prove resilient if rising yields
-reﬂect ﬁscal concerns. Morgan Stanley & Co.
-Research expects gold to rise to $5,000 per ounce
-by mid-2027.
-Despite the Federal Reserve’s rate hike in September, a
-stronger US dollar and elevated global bond yields around
-the world, gold has fallen just 15% from August’s high to hold
-around $4,000 per ounce (see chart).
-Gold Holds Around $4,000
-Source: Bloomberg, Morgan Stanley Wealth Management Global Investment
-Ofﬁce as of Oct. 30, 2026.
-In contrast, if the inverse relationship between gold and real
-yields that applied in March–July had held, gold would
-already be under $3,000 per ounce—about 25% lower than
-it is now. Strong central bank buying and ETF inﬂows are
-helping offset these macro headwinds, suggesting the
-precious metal is becoming less dependent on a supportive
-rates environment.
-DEMAND BOUNCES BACK. Gold’s two largest buyers—
-central banks and ETFs—have unexpectedly resumed buying
-after a weak start in 2026. Central banks purchased 289
-tonnes in the second quarter, equivalent to an annualized
-1,155 tonnes, versus 860 in 2025 and our expectation for 800
-in 2026. Early indications suggest momentum remained
-strong in the third quarter. For example, the People’s Bank of
-China (PBOC) has purchased 103 tonnes so far this year, the
-most since 2023—60% of this in the third quarter (see
-chart).
-China’s Central Bank Has Added the Most Gold Since
-2023
-Source: Bloomberg, Morgan Stanley Wealth Management Global Investment
-Ofﬁce as of Oct. 30, 2026
-Poland remains on track to be the largest central bank buyer
-again in 2026, with gold reserves rising to 673 tonnes.
-Elsewhere, the Democratic Republic of the Congo (DRC)
-plans to lift its reserves from three to ﬁve tonnes by the end
-of the year, and Serbia has also recently added gold.
-Chinese demand beyond central bank buying also looks
-robust. China’s gold imports reached 1,100 tonnes through
-August, the highest annualized pace since at least 2017. This
-is more than 10 times higher than PBOC additions, suggesting
-good demand elsewhere in China, with weak property and
-equity markets likely pushing investors toward alternatives
-such as gold.
-STRONGEST QUARTER FOR ETFS. Much of the strength in
-gold prices last year was driven by the 800 tonnes worth of
-ETF inﬂows when the Fed started to deliver rate cuts. But
-inﬂows this year have been slower, at the equivalent of just
-250 tonnes, which makes sense given the more challenging
-macro backdrop, including rising oil prices amid the Middle
-East conﬂict and higher bond yields. Recently, however, ETF
-inﬂow data has looked more encouraging (see chart).
-ETF Gold Holdings Rise and Diverge from Gold Price
-Source: World Gold Council, Morgan Stanley Wealth Management Global
-Investment Ofﬁce as of Oct. 30, 2026
-ON THE MARKETS
-Please refer to important information, disclosures and qualiﬁcations at the end of this material. Morgan Stanley Wealth Management  9
-Global gold ETFs recorded their strongest quarterly inﬂows
-on record in US dollar terms in the third quarter, at $31
-billion, accounting for approximately 220 of the 250 tonnes
-of additions so far this year. The strong inﬂows came despite
-the Fed’s September rate hike, which would ordinarily have
-the opposite effect. On top of that, European inﬂows
-exceeded those in the US for the ﬁrst time since 2021.
-GOLD AND BOND YIELDS. Rising rates and bond yields
-typically weigh on gold because they can make bonds more
-attractive to investors than non-interest-bearing assets like
-gold. But this is not always the case: The reason yields are
-rising matters.
-Following September’s Fed hike, US short-term yields eased
-and long-term yields resumed their rise, steepening the
-Treasury yield curve. As the US ﬁscal deﬁcit approaches $2
-trillion, growing debt issuance and competition from long-
-dated AI-related corporate borrowing are pressuring  long-
-term yields, potentially reﬂecting investors’ desire for greater
-compensation for taking greater risk. As the World Gold
-Council noted in its September report on ETF ﬂows, this can
-reﬂect "concerns over inﬂation uncertainty, ﬁscal
-sustainability and sovereign bond market risks." Such
-concerns, in turn, could encourage diversiﬁcation toward gold,
-which carries no issuer or credit risk. This may already be
-playing out, with ETF inﬂows remaining strong despite rising
-yields.
-In a speech on Oct. 5, Bundesbank President Joachim Nagel
-made a similar argument in favor of central bank gold buying:
-"The recent rise in global government bond yields has
-boosted the relative attractiveness of debt securities again. At
-the same time, rising debt levels have increased concerns
-about the credit risk of these assets. Furthermore,
-geopolitical risks are likely to continue to shape reserve
-management decisions. Taken together, the case for further
-diversiﬁcation into gold remains signiﬁcant." We note that
-Germany holds the world’s second-largest gold reserves.
-IMPACT OF RATE EXPECTATIONS. Falling rates and bond
-yields typically reduce the opportunity cost of holding gold
-and can encourage renewed ETF inﬂows and speculative
-buying—and we would expect that to happen if rate
-expectations ease going forward. MS & Co. Research
-economists expect just two more Fed hikes through the end
-of 2027, compared with around 2.5 hikes priced by the
-market. If inﬂation pressures ease, allowing the Fed to deliver
-fewer hikes than the market expects, this could support ETF
-inﬂows into gold. The MS & Co. economics team also sees the
-US 10-year Treasury yield reaching 4.7% by the third quarter
-of 2027, from around 5% currently.
-GOLD AND OIL PRICES. Gold has come under pressure as oil
-prices have rallied, particularly since late August: Brent crude
-has risen from $90 to $115 per barrel, while gold has fallen
-from $4,650 to $3,925 per ounce. In the near term, a jump in
-oil prices might bring further downside pressure to gold,
-particularly if it is used as a source of liquidity.
-However, we think investors should consider buying the dips
-in gold, even if oil prices stay higher for longer. A sustained
-period of elevated oil prices would raise the risk of
-stagﬂation, with energy costs feeding through to broader
-inﬂation, while squeezing household incomes, business
-margins and growth. As growth weakens, central banks may
-ﬁnd it increasingly difﬁcult to justify further tightening, and a
-pause in rate hikes while inﬂation stays elevated should
-support gold, all else equal.
-A stagﬂation environment also tends to weigh on equities and
-bonds together, which strengthens gold’s role as a portfolio
-diversiﬁer. Stagﬂation has historically been associated with
-periods of strong gold performance.
-A BRIGHT OUTLOOK. Putting all this together, we see gold
-showing resilience against an increasingly challenging macro
-backdrop, supported by strong central bank demand and ETF
-inﬂows. We think this reﬂects growing appetite for gold as a
-hedge against geopolitical risks and concerns over
-government debt sustainability. With prices repeatedly
-ﬁnding support around $4,000 per ounce, we see an
-attractive risk-reward scenario from here and target $5,000
-by the second quarter of next year.
-Lower yields offer the clearest route higher for gold. Falling
-bond yields, oil prices or both could ease Fed tightening
-expectations, reduce gold’s opportunity cost and encourage
-renewed investment inﬂows. However, further increases in
-long-term yields need not be bearish for the precious metal if
-driven by ﬁscal sustainability concerns, encouraging
-diversiﬁcation toward real assets like gold, which has no
-credit risk. Similarly, while rising oil prices could initially
-weigh on gold through higher rate expectations, sustained
-strength in oil could eventually shift market concerns toward
-growth and stagﬂation, creating an alternative source of
-support. ■
-This article was excerpted from the Oct. 13 Morgan Stanley &
-Co. Research report, “Gold: More Than a Rates Trade.” For a
-copy of the full report, please contact your Financial Advisor.
-ON THE MARKETS
-Please refer to important information, disclosures and qualiﬁcations at the end of this material. Morgan Stanley Wealth Management  10
-ARTIFICIAL INTELLIGENCE
-AI Financing: The Quality Divide
+Embracing Risk
 Vishwanath Tirupattur, Chief Fixed Income Strategist and Director of
 Quantitative Research, Morgan Stanley & Co. LLC
-Vishwas Patkar, Head of US Corporate Credit Strategy, Morgan Stanley & Co.
-LLC
-Sharply higher rates and credit spreads have
-recently raised the question of whether the
-increased cost of borrowing threatens the AI build-
-out. We think it will proceed apace, but with
-ﬁnancing terms increasingly shaped by credit
-strength, collateral and structure.
-AI infrastructure, and how it gets ﬁnanced, has been the
-deﬁning market theme of 2026, particularly in credit. The
-sheer scale of investment has drawn in hyperscalers,
-semiconductor makers, data center developers, neoclouds
-(cloud-computing service providers) and virtually every
-channel of public and private credit. Just as the need for
-capital is accelerating, higher interest rates and wider spreads
-are raising borrowing costs. Here, we analyze what elevated
-borrowing costs could mean for the pace of investment and
-the volume and composition of credit issuance needed.
-Our core premise remains unchanged: Demand for compute
-vastly exceeds supply, and that imbalance is likely to persist
-for years. Combined with demonstrable progress in AI
-adoption and monetization, this imbalance continues to drive
-AI-infrastructure-capex projections higher. Our equity
-research colleagues now estimate that total capex for the
-four largest hyperscalers will rise by more than 50% in 2027
-versus 2026. These projections reﬂect strong conviction that
-the highest-quality players in the AI ecosystem have a line of
-sight to returns on invested capital (ROIC) of 25% or more.
-Against that return potential, the question is whether
-borrowing costs have risen enough to materially alter the
-economics of the next dollar of AI investment.
-HIGH-QUALITY HYPERSCALERS. The answer varies across
-the AI ecosystem. First consider the four high-quality
-hyperscalers—Alphabet, Amazon, Meta and Microsoft. With
-average credit ratings of roughly AA, average market
-capitalizations exceeding $3 trillion, diversiﬁed businesses and
-long track records of proﬁtability, they have ample capacity
-to issue more debt. Their high initial ratings also provide a
-meaningful cushion, creating additional balance-sheet
-ﬂexibility. Weighed against prospective ROIC of 25%-plus,
-higher borrowing costs alone are unlikely to materially alter
-their commitment to AI-related capex.
-For these issuers, we expect price to adjust before quantity:
-with wider spreads but not meaningfully lower issuance. This
-distinction matters for the aggregate outlook. As these four
-hyperscalers directly or indirectly account for more than 75%
-of expected AI-related capex, we think a rise in borrowing
-costs from here is unlikely to meaningfully slow the bulk of
-the AI build-out.
-MOVING DOWN THE QUALITY SPECTRUM. The calculus
-changes materially further down in quality. Lower-rated
-hyperscalers, neoclouds and other participants lack the
-ratings cushion, market capitalization and, in many cases, the
-long track records of proﬁtability of the higher-quality
-players. These vulnerabilities have surfaced in recent weeks,
-as some issuers have faced more limited capital market access
-and sharp declines in their bond prices. For them, higher
-funding costs can become a binding constraint. As borrowing
-costs rise, both AI-related capex and the credit issuance
-required to ﬁnance it from lower-rated players are likely to
-become more sensitive to price.
-MARKETS STARTING TO DIFFERENTIATE. Through the recent
-volatility, the credit markets have been notably discerning.
-Sharp price declines have been concentrated in unsecured AI-
-related debt from lower-quality issuers, while the reaction in
-loans secured by chips or lease payments from high-quality
-hyperscalers has been far more contained. At the same time,
-unsecured bond spreads for the highest-quality hyperscalers
-have remained relatively stable—unlike over the summer
-when they led the widening. The market is differentiating not
-only among issuers, but also by credit quality, collateral and
-ﬁnancing structure.
-This differentiation has two important implications. First,
-lower-quality issuers may increasingly need to rely more on
-secured, asset-level ﬁnancing. Second, accessing that
-ﬁnancing may require greater credit support from the highest-
-quality participants in the AI ecosystem, including highly rated
-semiconductor companies, through contractual commitments,
-backstops or other forms of support. Higher funding costs,
-therefore, may not just affect how much these issuers invest
-in capex but also reshape how that investment is ﬁnanced.
-THE NEW DIVIDE. The bottom line is that higher borrowing
-costs are unlikely to derail the AI infrastructure build-out, but
-they will increasingly determine who ﬁnances it and how. For
-the highest-quality participants, strong balance sheets, ratings
-ﬂexibility and prospective returns well above borrowing costs
-mean that price is likely to adjust before quantity.
-Further down the credit spectrum, higher funding costs can
-constrain both capex and market access, forcing borrowers
-into secured structures and greater reliance on support from
-stronger counterparties. As the AI capital cycle matures,
-credit quality, collateral and structure will matter more, not
-less. The capital will be there, but increasingly on different
-terms for different borrowers. ■
-This article was excerpted from the Oct. 25 Morgan Stanley &
-Co. Research report, “AI Financing: The Quality Divide.” For a
+Serena W. Tang, Strategist, Morgan Stanley & Co. LLC
+Every year, our economists and strategists around the world
+step back from the daily ﬂow of data and market moves to
+debate what comes next. Our year-ahead outlooks distill their
+collective judgment. In 2026, geopolitical shocks have
+reshaped the global economy and monetary policy, while AI-
+infrastructure investment has remained a deﬁning theme
+across markets. In 2027, an AI-capex cycle we view as intact, a
+resilient global economy and solid earnings growth extending
+into 2027 provide a constructive foundation.
+With major risk catalysts behind us and risk assets having
+cheapened over the past six months, we enter 2027 with a
+broadly positive stance on risk. Here, we trace the contours of
+our outlook for the global economy and markets.
+ECONOMIC RESILIENCE, INFLATIONARY RISKS. Our
+economists see a resilient global economy confronting a more
+difﬁcult inﬂation backdrop. Growth has modestly exceeded
+their midyear expectations, led by US strength and an
+investment cycle that is broadening globally. AI capex is
+critical for growth in the US and globally through exports.
+Despite policy uncertainty following the US midterm
+elections, our equity analysts have maintained their baseline
+investment projections. The energy shock, however, has
+renewed price pressures, complicating the policy response as
+central banks balance inﬂation risks against the costs of
+tighter policy. We expect global growth to soften modestly in
+2027 before returning to its 2026 pace in 2028, as energy
+headwinds recede. Our expectation of a brief tightening cycle
+assumes that relief materializes, while persistent inﬂation
+remains the key risk.
+Against that backdrop, regional drivers differ. The US remains
+the principal engine of global growth. Accelerating AI-
+infrastructure investment and robust consumer spending
+supported by wealth and full employment sustain the growth
+momentum in the US and contain downside risks to global
+growth. German ﬁscal support and growth in the periphery
+underpin Europe’s moderate expansion, while a gradually
+fading deﬂationary cycle leaves China's growth modest.
+Across Asia, industrial investment is broadening and the cycle
+is becoming more durable.
+THE ENERGY CHALLENGE. Energy is the principal
+complication and a clear challenge to our global economic
+outlook. Wide spreads between crude and reﬁned products,
+alongside differences in delivered prices across regions, mean
+crude prices alone offer an incomplete gauge of inﬂation.
+Combined with food and supply chain pressures, energy costs
+could feed into core inﬂation, prompting tighter policy even
+where growth is vulnerable—particularly in emerging
+markets. We expect these headwinds to recede by year-end
+2027, but more-persistent inﬂation crimping growth is a clear
+risk that we contemplate in our downside scenario.
+CONSTRUCTIVE ON GLOBAL EQUITIES. Continued strong
+earnings growth underpins our constructive stance on global
+equities. AI remains central to this outlook, as infrastructure
+investment and accelerating adoption support revenue
+growth and productivity gains. But elevated funding costs and
+record borrowing needs call for a quality bias. In US equities,
+our strategists favor strong balance sheets, durable proﬁt
+margins and cash generation—even the expected shift toward
+cyclicals remains a rotation within quality.
+QUALITY BIAS EXTENDS TO CREDIT. We raise US investment
+grade to equal-weight, cut high yield to underweight and
+move up in quality within both hard-currency emerging
+market sovereigns and securitized credit. Credit markets
+should also play a larger role in funding AI capex in 2027,
+bridging the gap between investment and monetization. High-
+quality issuers retain access to multiple ﬁnancing channels
+and can absorb higher borrowing costs. Lower-rated
+participants increasingly rely on asset-backed ﬁnancing, often
+with support from higher-rated counterparties. As ﬁnancing
+needs grow, these differences will matter more.
+DIVERSIFICATION REMAINS ESSENTIAL. Alongside our
+maximum overweight in global equities, we retain a neutral
+allocation to US Treasuries, maintaining duration precisely
+because our equity exposure is high. With uncertainty and tail
+risks still signiﬁcant, a constructive stance on risk strengthens
+the case for portfolio hedging.
+2026 was a difﬁcult year to navigate, and our stance on risk
+assets in 2027 does not imply an easy ride. The challenges
+ahead look different: fewer macro shocks in our base case,
+but greater weight on shifts beneath the surface, with
+increasing focus on evidence of returns from AI capex in
+hyperscaler earnings and broader AI adoption. ■
+This article was excerpted from the Nov. 15 Morgan Stanley &
+Co. Research report, “Sunday Start: 2027 Outlook: Embracing
+Risk.” For a copy of the full report, please contact your
+Financial Advisor.
+ON THE MARKETS
+Please refer to important information, disclosures and qualiﬁcations at the end of this material. Morgan Stanley Wealth Management  2
+GLOBAL ECONOMICS
+Global Economics: Powered by AI, 
+Tested by Oil
+Seth Carpenter, Chief Global Economist, Morgan Stanley & Co. LLC
+Growth has been modestly outpacing expectations,
+but the inﬂation path has turned murky. Our view
+of a brief tightening cycle depends on energy prices
+continuing to fall, while the US—driven by AI capex
+and consumer spending—helps to insulate the rest
+of the world from downside risks.
+In our baseline global economic outlook, energy and
+commodity markets drive monetary policy choices in the
+short run, while the pace of AI investment and adoption
+deﬁnes growth through 2028. Global growth remains
+relatively stable, supported by continued US demand, even as
+higher energy costs and restrictive monetary policy weigh on
+activity (see table).
+Across the G4 economies of the US, Japan, Germany and the
+United Kingdom, growth edges higher during the forecast
+period, despite modest softening from energy costs at the
+turn of 2027–2028. Emerging markets face a more
+meaningful slowdown due to tighter ﬁnancial conditions and
+higher energy prices. As the latter decline, growth recovers,
+supported by the continued US AI boom, which provides a key
+support for emerging markets, especially the main exporters,
+helping to offset adverse energy shocks.
+While higher energy prices continue to push up headline
+inﬂation, the extent and persistence of its pass-through to
+core inﬂation differ across economies. We expect global
+disinﬂation to proceed only gradually in 2027, becoming more
+ﬁrmly established in 2028. In Europe, higher energy costs
+pass through to wages and services, supporting underlying
+inﬂation even after headline inﬂation peaks. In the US,
+resilient demand and gradual improvement in productivity
+should allow inﬂation to moderate, but not quickly enough to
+prevent additional monetary tightening. Against this
+backdrop, the convergence toward neutral policy rates that
+we previously envisaged is pushed further into 2028.
+US GROWTH AND INFLATION. We expect economic growth
+in the US to be supported by AI-driven capex and resilient
+household consumption, particularly in the case of higher-
+income consumers. Growth stays robust across our outlook
+horizon, with AI-related investment a key driver.
+We see the labor market staying in a "slow-hire, slow-ﬁre"
+equilibrium, with the unemployment rate rising modestly but
+staying below 4.5%. Slow but steady US employment growth
+should keep consumption growth near trend. We forecast
+productivity growth to rise approximately 20 basis points
+each year from 2026 through 2028. That allows for stronger
+economic growth, but we do not see a notable change in our
+inﬂation forecast in our baseline outlook. The disinﬂation in
+our forecast comes more from the ebbing effects of energy
+and tariffs.
+Morgan Stanley & Co. Global GDP, Inﬂation and Monetary Policy Rate Forecasts
+    GDP (YoY)   Headline CPI (%Y)   Monetary Policy Rate (% p.a.)
+    2026E 2027E 2028E   2026E 2027E 2028E   2026E EOP 2027E EOP 2028E EOP
+Global   3.5 3.4 3.4   2.7 2.7 2.1   - - -
+G10   1.7 1.8 1.8   3.2 2.9 2.0   - - -
+US   2.4 2.5 2.6   3.5 2.7 2.1   4.125 4.375 3.625
+Eurozone^^   1.1 1.2 1.1   3.1 3.4 1.9   2.75 3.00 2.25
+Japan*   0.9 0.5 0.8   2.0 2.0 1.3   1.50 1.75 1.75
+UK   1.6 1.4 1.8   3.2 3.6 2.0   4.25 4.50 3.75
+Emerging Markets   4.9 4.6 4.4   2.4 2.5 2.3   - - -
+China**   4.6 4.4 4.3   0.8 0.7 1.1   1.25 1.25 1.25
+India   8.0 7.0 7.0   4.5 5.2 4.1   5.75 6.25 5.50
+Brazil   1.8 0.9 1.5   4.5 5.8 4.2   13.75 13.75 11.75
+Mexico   1.7 1.9 2.1   3.8 3.9 3.7   6.25 6.00 6.00
+Note: Global and regional aggregates are GDP-weighted averages, using PPP weights. CPI ﬁgures represent period averages. *Japan headline inﬂation includes
+VAT and free education impact. Japan's core CPI excludes energy and fresh food, and ex VAT and free child education impact. Policy rate indicated is the BOJ's
+uncollateralized overnight call rate upper limit. ^^ECB deposit facility rate. **Overnight reverse repo rate. Turkey, Egypt and Argentina are excluded when
+calculating global and EM aggregates. Hong Kong and Saudi Arabia are excluded for Core CPI aggregates. 
+Source: Haver Analytics, IMF, Morgan Stanley & Co. Research and Morgan Stanley Wealth Management Global Investment Ofﬁce (GIO) as of Nov. 15, 2026
+ON THE MARKETS
+Please refer to important information, disclosures and qualiﬁcations at the end of this material. Morgan Stanley Wealth Management  3
+AI capex is critical to US growth, as well as to global growth
+through exports. That said, our equity analysts have not
+lowered their baseline projections despite recent uncertainty
+following the US midterm elections. The adjustment to their
+AI-capex forecast entails a shift of ﬁve gigawatts from 2028
+to 2029, which likely smooths supply-demand rebalancing.
+For GDP, the timing is further complicated by the allocation
+of investment.
+The implications for GDP growth in the US and the world are
+subtle and complicated. The distinction between real and
+nominal is important. Pricing for semiconductor chips and
+related goods has gone up notably, implying that the parsing
+of nominal versus real GDP growth is challenging. The type of
+investment has different implications for trade. The pre-
+construction aspects of data centers are heavily oriented to
+domestic spending. For the US, however, many of the chips
+and related computer and communications equipment are
+imported, which drives exports elsewhere.
+As we detail further below, in our baseline US view, the
+Federal Reserve pushes short-term rates to 4.25%–4.5% by
+the ﬁrst quarter of 2027 and holds steady before cutting in
+2028 when inﬂation approaches its target late in the forecast
+period. Markets are grappling with the murky inﬂation
+outlook and will continue to reprice expectations for policy
+tightening. We think most central banks are wary of
+overtightening, so a few consecutive months of receding
+inﬂation may sufﬁce to stay their hands from additional hiking
+after it peaks in the ﬁrst quarter of 2027. In the US, the path
+will likely be particularly opaque, given the historical residual
+seasonality that pushes inﬂation up in the ﬁrst quarter. But
+we do expect inﬂation to trend down over the course of next
+year, keeping the Fed on hold after March. Inﬂation makes a
+more concerted move lower, reaching just above target by
+the fourth quarter of 2028. We see the Fed cutting rates by
+the second quarter of 2028 as the path to its inﬂation target
+becomes clear.
+REST-OF-WORLD GROWTH AND INFLATION. Although the
+transmission varies considerably across regions, inﬂation and
+growth remain particularly sensitive to energy prices in the
+rest of the world. Europe faces the strongest inﬂation
+persistence, with headline readings peaking above 4% in early
+2027 in our baseline, and core inﬂation remaining above
+target until mid-2028. Nevertheless, we see exports and
+public spending supporting growth before private demand
+strengthens in 2028. In Japan, higher energy prices and tighter
+ﬁnancial conditions are likely to constrain consumption and
+residential investment, although ﬁscal measures cushion
+household income and structural investment demand remains
+resilient. We expect inﬂation to fall below 2% from the
+second half of 2027 as the energy impulse fades.
+China remains relatively insulated from imported inﬂation,
+but weak household demand, property-sector adjustment and
+ﬁscal consolidation constrain growth. We expect export
+strength to continue to offset domestic weakness, while
+underlying disinﬂation limits nominal growth and the scope
+for a broader recovery.
+GLOBAL MONETARY POLICY. We see global monetary policy
+peaking in the ﬁrst quarter of 2027 before easing in 2028 as
+inﬂation pressures recede. The cycle is viewed as a modest
+adjustment, with a particular focus on the persistence of
+inﬂation in the current environment, where there is a
+heightened risk of noncore inﬂation moving to core.  
+As noted, we expect the Fed to raise rates in December and
+March, taking them to 4.25%–4.5% by the ﬁrst quarter of
+2027 and then remaining on hold through 2027 before easing
+in the second quarter of 2028 as the path to its inﬂation
+target becomes clearer. We think the European Central Bank
+will hike in December 2026 and March 2027—taking rates to
+3%—and then maintain a restrictive stance until June 2028,
+when improving disinﬂation should allow quarterly cuts to
+2.25% by year-end. We see the Bank of England raising rates
+in December 2026 and February 2027 and maintaining a
+restrictive stance through 2027 before easing begins in the
+second quarter of 2028. We also expect the Bank of Japan to
+raise rates twice, reaching 1.75% in March 2027, before
+pausing through 2028. China's policy rates will likely remain
+unchanged as policymakers rely on targeted credit and
+liquidity support rather than broad-based easing.
+Across emerging markets, the picture remains mixed. We see
+India's strong domestic growth and elevated food inﬂation
+prompting the Reserve Bank of India to raise rates to 6.25%
+by April 2027 before easing in 2028. Brazil continues its
+easing cycle only in 2028 as inﬂation expectations and ﬁscal
+uncertainty constrain policy ﬂexibility in the near term.
+Mexico eases to 6% by early 2027 before remaining on hold
+as persistent services inﬂation limits further reductions.
+Growth in Mexico recovers as USMCA-related uncertainty
+fades, while Brazil's recovery is delayed until 2028 by
+restrictive ﬁnancial conditions and weaker household
+demand.
+ALTERNATIVE SCENARIOS. We model four alternative
+scenarios highlighting key risks and market debates. In the
+ﬁrst of these—AI Productivity Upside—the productivity gains
+that our baseline assumes will spread across the economy via
+gradual AI adoption are larger and come sooner. The US
+experiences the biggest gains, but other economies see gains
+as well. Growth in the US is boosted and labor demand
+increases, leaving the labor market broadly stable, as
+disinﬂation nevertheless continues.
+ON THE MARKETS
+Please refer to important information, disclosures and qualiﬁcations at the end of this material. Morgan Stanley Wealth Management  4
+The Fed allows the faster growth without tightening policy
+further, but the strong growth also prevents easing.
+Productivity improvements also beneﬁt Europe and Japan,
+although the effects vary across economies and materialize
+gradually. China experiences stronger real growth but limited
+nominal improvement as productivity gains reinforce
+disinﬂation.
+In our Aggregate Demand Upside scenario, US investment and
+consumption strengthen meaningfully from recent levels,
+with improvement broadening across income groups. The
+unemployment rate falls to 3.5%, while inﬂation stays just
+over 3%, as stronger demand fosters renewed overheating.
+The Fed responds by hiking to 5.625%, just above its 2023
+peak. Stronger US and global demand lift exports and
+investment elsewhere, particularly in Europe and export-
+oriented Asian economies, but also generate additional
+inﬂation pressures, requiring more restrictive monetary
+policy. Unlike the productivity upside, stronger growth comes
+at the cost of materially higher interest rates.
+Noting that that energy price shocks have driven central
+banks to tighten, our Rates and Oil Downside scenario
+considers conditions deteriorating again in the Persian Gulf.
+We envision a situation where oil prices rise to $125–$150 per
+barrel and central banks tighten further to contain inﬂation,
+compounding the hit to real incomes and investment. The Fed
+raises rates to 5.375%, contributing to a mild US recession in
+late 2027, while European activity contracts as higher energy
+costs and interest rates squeeze demand. Inﬂation continues
+to rise until enough slack opens up in the economy. As a
+result, central bank easing is delayed until 2028.
+In our AI Investment Downside scenario, AI-driven capex falls
+short of expectations, resulting in a correction in both
+economic activity and asset prices, with weaker investment
+and negative wealth effects reducing US growth.
+Unemployment rises to 5.1% and the Fed cuts rates
+aggressively to 1.375%. The slowdown spills over to Europe
+and Asia through weaker technology demand and exports,
+while lower inﬂation creates room for monetary easing. ■
+This article was excerpted from the Nov. 15 Morgan Stanley &
+Co. Research report, “Powered by AI, Tested by Oil.” For a
 copy of the full report, please contact your Financial Advisor.
 ON THE MARKETS
+Please refer to important information, disclosures and qualiﬁcations at the end of this material. Morgan Stanley Wealth Management  5
+US ECONOMICS
+US Economics: Resilient Growth,
+Reluctant Disinﬂation
+Michael T. Gapen, Chief US Economist, Morgan Stanley & Co. LLC
+Look for US expansion to remain resilient through
+2027, with AI-related capex and wealth effects
+underpinning upper-income consumption. Cyclical
+factors are less supportive, as ﬁscal stimulus fades
+and tighter monetary policy weighs on rate-
+sensitive activity. Inﬂation moderates reluctantly,
+keeping the Fed focused on measured recalibration.
+The US enters 2027 enjoying structural support but facing
+cyclical headwinds. AI investment, related wealth spillover
+and improving productivity offset elevated energy prices,
+tighter policy, fading ﬁscal stimulus and restrictive
+immigration. Our baseline forecast calls for real GDP growth
+of 2.5% on a fourth-quarter-over-fourth-quarter basis in 2027
+—little changed from 2.6% in 2026—and a modest pickup to
+2.7% in 2028, with an investment-led expansion and resilient
+but less buoyant consumption (see table).
+Morgan Stanley & Co. US Economic Forecast
+  2025 2026E 2027E 2028E
+Real GDP (% Q4/Q4) 2.0 2.6 2.5 2.7
+Private Consumption 2.1 2.4 2.0 2.3
+Gross Fixed Investment 6.0 9.3 6.9 8.4
+Government Consumption -0.6 2.8 3.0 2.0
+GDP Contribution (percentage points)        
+Final Domestic Demand 2.4 2.9 3.1 3.3
+Net Exports -0.3 -0.3 -0.8 -0.6
+Inventories -0.1 -0.1 0.2 0.0
+CPI (% Q4/Q4) 2.7 3.9 2.1 2.1
+Core PCE* (% Q4/Q4) 2.8 3.2 2.6 2.2
+Policy Rate** (%) 3.625 4.125 4.375 3.625
+Unemployment Rate (% labor force)** 4.5 4.2 4.3 4.4
+Labor Force Participation Rate (%)** 62.5 61.8 61.6 61.4
+General Govt. Balance (% of GDP) -5.4 -6.2 -5.9 -6.1
+Gross Govt. Debt (% of GDP) 125.2 124.6 124.2 124.6
+Current Account Balance (% of GDP) -3.8 -3.6 -5.0 -6.3
+*Personal Consumption Expenditures Index **End of Period  
+Source: Bureau of Economic Analysis, Bureau of Labor Statistics, Morgan
+Stanley & Co. Research, Morgan Stanley Wealth Management GIO as of Nov.
+15, 2026
+AI REMAINS CENTRAL. Having risen 9.3% in 2026, we expect
+nonresidential ﬁxed investment to increase by 6.9% in 2027.
+Hyperscaler capex should continue to rise rapidly, with some
+moderation in growth, but the domestic GDP impulse is
+smaller than gross spending suggests, as much AI equipment
+is imported. AI's contribution to growth should peak around
+2027 before the cycle rotates from build-out toward broader
+adoption from 2028.
+Outside AI, we expect investment to be weaker. Notably,
+higher rates and energy costs interrupt the recovery in non-AI
+business spending, while residential investment stays ﬂat,
+with mortgage rates near 7% and in line with the lock-in
+effect. Trade subtracts about 0.6 percentage points from
+GDP growth in 2027 and 2028 as AI capex sustains capital-
+goods imports, and evidence of genuine reshoring continues
+to be limited.
+SLOWER REAL CONSUMPTION GROWTH. Supported by
+wealth, and despite weak real income growth, consumer
+spending has been resilient. Household net worth reached
+roughly $195 trillion in the second quarter of 2026, about $55
+trillion above ﬁve years ago. We estimate that the wealth
+effect added around 0.6 percentage points to real
+consumption growth over the four quarters through the third
+quarter of 2026. Our estimate of slowing real consumption
+growth (from 2.4% in 2026 to 2.0% in 2027) largely derives
+from soft real income growth and fading ﬁscal support. The
+savings rate is already trending lower, real income growth is
+forecast to recover only gradually and ﬁscal policy is
+expected to turn into a drag as support from the One Big
+Beautiful Bill Act (OBBBA) fades and cuts to the SNAP food
+aid program and Medicaid begin. Upper-income households
+are likely to remain supported by wealth, while low- and
+middle-income households drive the slowdown. Stronger real
+wages allow consumption to broaden again by 2028.
+LABOR MARKET. In our view, the labor market is likely to
+stay "slow hire, slow ﬁre." Restrictive immigration and
+demographics have cut the payroll breakeven level to around
+50,000 per month, while tighter policy, uncertainty and AI
+substitution keep hiring muted. We expect payrolls to average
+about 35,000 per month in 2027 and 2028, with
+unemployment rising from 4.2% at the end of 2026 to 4.3%
+in 2027 and 4.4% in 2028. Decelerating wage growth
+indicates little sign of labor market overheating.
+AI displacement is more visible but has been a micro rather
+than a macro story. Employment is weaker in highly exposed
+industries and among younger workers, but the broader
+market has absorbed the losses. We see AI lifting productivity
+mainly through capital deepening rather than broad labor
+substitution, with trend productivity growth at about 2.1%
+and rising, supporting solid growth without labor-market
+overheating.
+INFLATION. Our outlook entails inﬂation declining in 2027,
+but slowly. We expect core personal consumption
+expenditures (PCE) inﬂation to decline from 3.2% at the end
+of 2026 to 2.6% at the end of 2027, with the headline level at
+2.3%. Tariff payback, softer airfares, and easing shelter
+support disinﬂation, but energy and transportation costs,
+ON THE MARKETS
+Please refer to important information, disclosures and qualiﬁcations at the end of this material. Morgan Stanley Wealth Management  6
+sticky health care inﬂation and AI-related demand for goods,
+power and commodities limit progress. The result is a period
+of disinﬂation, but one that seems reluctant.
+MONETARY POLICY. We expect the Fed to pursue measured
+recalibration rather than an aggressive hiking cycle: Hikes of
+25 basis points in December and March take the range to
+4.25%–4.50%, then the Fed goes on hold through 2027. With
+our real neutral rate estimate up to around 1.5%, there is less
+room for eventual easing than before the COVID pandemic.
+With that in mind, we expect 75 basis points of cuts in 2028,
+to 3.50%–3.75%. Balance sheet reform may become more
+prominent, with a smaller Fed footprint under an ample-
+reserves framework.
+FISCAL POLICY. Fiscal policy remains supportive in level
+terms but provides additional impetus in 2027. We expect the
+federal deﬁcit to narrow only modestly, from 6.2% of GDP in
+2026 to 5.9% in 2027, as rising federal receipts are largely
+offset by higher defense, Social Security and interest
+spending. Fiscal policy should be roughly neutral for growth
+in 2027 after adding around 40 basis points to growth in
+2026.
+TWO-SIDED RISKS. The source of any surprise matters for
+inﬂation and the Fed. Stronger demand could lift growth
+above 3% and keep inﬂation near 3%, requiring substantially
+more tightening, while a faster AI-productivity dividend would
+allow stronger growth with faster disinﬂation. On the
+downside, renewed Middle East escalation, with oil at $125–
+$150 per barrel, could bring stagﬂation and a mild recession,
+and an abrupt AI-investment slowdown would hit capex, asset
+prices and consumption, prompting aggressive Fed easing. ■
+This article was excerpted from the Nov. 15 Morgan Stanley &
+Co. Research report, “Powered by AI, Tested by Oil.” For the
+full article, please contact your Financial Advisor.
+ON THE MARKETS
+Please refer to important information, disclosures and qualiﬁcations at the end of this material. Morgan Stanley Wealth Management  7
+GLOBAL EQUITIES 
+Global Equities: Risk vs. Reward Is
+Favorable
+Michael Wilson, Chief Investment Ofﬁcer and Chief US Equity
+Strategist, Morgan Stanley & Co. LLC
+Marina Zavolock, Chief European Equity Strategist, Morgan Stanley & Co.
+International plc+
+Jonathan Garner, Chief Asia and Emerging Market Equity Strategist, Morgan
+Stanley Asia (Singapore) Pte+
+Favorable earnings trends, leverage to the capex
+supercycle and more attractive entry points could
+drive strong returns across major regions in 2027,
+while potential for greater-than-anticipated
+monetary-policy tightening and an elongated AI-
+capex cycle lead us to set wider bull/bear spreads.
+Our constructive outlook features three common threads: 1)
+our belief that the strong earnings-growth trend should
+continue, given our baseline global growth outlook and listed
+equities’ leverage to the secular capex and innovation themes;
+2) the likelihood that signiﬁcant derating of valuation
+multiples, amid tighter liquidity, will stop being a headwind in
+2027; and 3) our contention that recent sharp declines set
+most markets up for an attractive entry point.
+Our base-case index target returns from mid-November
+through 2027 range from 13% for emerging markets (EM) to
+22% for Japan’s TOPIX. Our bull-case targets, meanwhile,
+offer considerably more upside if 2028 earnings trend toward
+meeting or beating bottom-up consensus forecasts and
+valuations rerate back toward levels from 12 to 18 months
+ago (see table).
+Global Equity Index Forecast Summary
+Index 
+December 2027 Index
+Target
+MS & Co. Base-Case EPS
+Forecast, Year Over Year
+(%)
+Bull Base Bear 2026 2027 2028
+S&P 500 10,000 8,700 6,000
+369 420 458
+34% 14% 9%
+MSCI Europe 3,450 3,030 2,030
+168 181 189
+22% 8% 5%
+TOPIX 6,000 4,800 3,000
+246 278 300
+20% 13% 8%
+MSCI
+Emerging
+Markets
+2,340 1,760 940
+150 175 185
+70% 17% 6%
+Note: Price data as of Nov. 12, 2026. 
+Source: FactSet, IBES, Morgan Stanley & Co. Research forecasts, Morgan
+Stanley Wealth Management GIO as of Nov. 15, 2026
+That said, the constructive overall setup could be challenged
+by two main factors from two directions in 2027: 1)
+reacceleration of inﬂation and further monetary-policy
+tightening beyond the two additional US hikes our
+economists expect; and 2) the longevity of the AI-capex cycle
+and its potentially disruptive effects on corporate and
+household-spending patterns. We therefore set unusually
+wide bull/bear spreads, anticipating a repeat of this year's
+volatility.
+We also anticipate deceleration in earnings-per-share (EPS)
+growth, though this appears more than priced. Globally, we
+expect EPS growth for the benchmark MSCI ACWI Index to
+decelerate from a remarkable estimated 37% in 2026 to 13%
+in 2027 and 8% in 2028. While still healthy, that puts our
+forecasts 9% below the bottom-up consensus by year-end
+2028. We think the market, from a top-down perspective, has
+been pricing something worse than this deceleration during
+the corrective phase since ACWI’s mid-August high point.
+Higher real rates and concerns around the earnings outlook
+have recently driven the forward price/earnings (P/E) ratio for
+ACWI down to its lowest level since 2023.
+From an equity investor perspective, for most major markets,
+the key feature of the past four years has been increasing
+return on equity (ROE), which has been rewarded by higher
+price/book valuations. This has been most evident in the US,
+Japan, Taiwan and Korea but has also been a feature of
+European Union (EU) equities and those of key smaller
+markets and geographies, such as Singapore, Latin America
+and the EEMEA countries (Emerging Europe, Middle East and
+Africa). In our view, this is not just the result of favorable
+overall nominal growth, which has prevailed despite
+turbulence from factors such as tariffs; more importantly,
+listed equities are leveraged to structural changes in the
+global economy, including the ongoing capex supercycle.
+China, India and Australia have been notable laggards from an
+ROE perspective, each for different reasons. Korean
+valuations appear to be discounting much more rapid ROE
+mean reversion than we consider likely over the next year.
+US: MIDCYCLE PERSISTS. We were early in identifying the
+earnings recovery that followed the end of the rolling
+recession in April 2025. The median Russell 3000 Index
+component is delivering mid-teens EPS growth, validating the
+breadth of that recovery. Building on the call we made in July,
+we see a midcycle backdrop persisting in 2027, as growth
+remains healthy but its rate of change moderates, the initial
+operating-leverage beneﬁt matures and the Federal Reserve
+normalizes toward less-accommodative policy. We reiterate
+our preference for quality and believe the next phase of
+margin expansion will shift toward efﬁciency gains through AI
+adoption.
+Recent price action sets up an attractive entry point. Our view
+has been that the correction would conclude with the S&P
+ON THE MARKETS
+Please refer to important information, disclosures and qualiﬁcations at the end of this material. Morgan Stanley Wealth Management  8
+500 catching down to narrow breadth. That said, the index
+(see chart) recently reached levels where there is valuation,
+trendline and retracement support. This adjustment should
+provide a springboard for the next leg higher toward our new
+8,700 base case. Healthy EPS growth—even as it decelerates
+from this year’s pace—lower oil prices, more stable interest
+rates and contained bond volatility support the 2027
+backdrop. Broadening AI adoption and an ongoing AI-capex
+cycle provide additional tailwinds.
+The S&P 500 Recently Reached Levels With Valuation
+Support
+Source: Bloomberg, Morgan Stanley Wealth Management GIO as of Nov. 25,
+2026
+We have raised our 12-month S&P 500 price target to 8,700
+(19 times forward EPS of $458). We see 2026 EPS of $369
+(34% growth), 2027 EPS of $420 (14% growth) and 2028
+EPS of $458 (9% growth). Healthy nominal sales growth and
+a broadening contribution from AI adoption should support
+further margin expansion as the initial operating-leverage
+recovery matures. Earnings growth remains our target’s
+primary driver, with modest valuation expansion providing
+additional upside as ﬁnancial conditions stabilize. The main
+risk to our constructive call is more hawkish monetary policy
+than expected, through both the policy rate and the balance
+sheet, resulting in renewed tightening of ﬁnancial conditions
+that pressures multiples.
+We continue to favor strong balance sheets, durable margins
+and cash generation but expect leadership within quality to
+become more cyclical as ﬁnancial conditions stabilize into
+next year and clearing events pass. Industrials is our top
+sector pick, supported by improving earnings revisions,
+broadening backlogs and more attractive valuations after the
+correction. Parts of ﬁnancials and consumer discretionary also
+look attractive given what is already priced, with the latter
+positioned to beneﬁt from lower oil prices and stabilizing
+rates. Hyperscalers also look attractive within the AI-enabler
+complex. We remain neutral on small versus large caps. AI
+adopters remain a core theme, with our latest work showing
+that 44% of S&P 500 companies recently cited at least one
+quantiﬁable beneﬁt from AI adoption, up from 32% a year
+ago, alongside stronger EPS revisions among companies
+reporting measurable beneﬁts from AI adoption.
+EUROPE: THE GREAT DIVERSIFIER. Despite cautious investor
+sentiment toward Europe throughout much of 2026, as year-
+end approaches, European equities’ performance (see chart)
+has been broadly in line with that of the S&P 500. In fact,
+since the start of 2025, European equities have seen a break
+in the prior 10 years' fairly consistent underperformance
+versus the US. Across various bouts of market uncertainty—
+tariffs, currency debasement, AI disruption, and more
+recently, AI-cycle fears—European equities have emerged as
+“the great diversiﬁer.” Even the Iran conﬂict, while tactically
+constraining European inﬂows, did not negatively impact
+aggregate European earnings. In contrast, earnings and
+margins climbed as European companies proved highly
+resilient, having learned many lessons in 2022. From Jan. 1,
+2026, European equities broke out of their structurally
+widening discount range versus the US. Since then, the
+discount has narrowed steadily. The history of such breakouts
+suggests this pattern will continue into 2027.
+European Equity Performance Has Been Broadly in Line
+With the S&P 500
+Source: Bloomberg, Morgan Stanley Wealth Management GIO as of Nov. 25,
+2026
+Anticipating decelerating headline earnings growth but an
+increasing valuation multiple into 2027, our year-end 2027
+MSCI Europe Index target is 3,030. Estimated 2026 MSCI
+Europe EPS has grown nearly 22%, with 760 basis points
+from the energy sector, which accounts for a 10% weight in
+Europe's earnings pie. Ex-energy earnings growth stands at
+15%, supported by AI capex and high exposure to real assets
+and banks, which beneﬁt from inﬂation and higher rates.
+Weaker-growth industry sectors, such as autos, have shrunk
+and hence are not dragging down aggregate earnings to the
+extent they used to. The challenge for 2027, however, is the
+potential for oil prices to fall more materially on any US-Iran
+deal. Historically, energy-spike years have tended to drive high
+European headline earnings growth and lower multiples.
+Years that follow have experienced the opposite—lower
+growth on a materially negative energy contribution but with
+ON THE MARKETS
+Please refer to important information, disclosures and qualiﬁcations at the end of this material. Morgan Stanley Wealth Management  9
+the non-energy majority of the index seeing a marked
+rerating. Our new 16 times next-12-months P/E target
+assumes that the European P/E discount versus the US will
+continue to narrow, leading the multiple to recover to pre–
+Iran conﬂict levels.
+Europe is highly exposed to any resolution in the Strait of
+Hormuz and the shift toward AI-adopter returns. First, from a
+sentiment standpoint, Europe is the most exposed major
+region to Middle East disruptions, and any sustained
+resolution to the Iran conﬂict could drive material additional
+rerating. Second, European equities are highly skewed toward
+“pure” AI-adoption exposure, with over 60% of the MSCI
+Europe Index weighted to pure adopters (ex enablers and the
+disrupted) versus 30% for the S&P 500. Our recent analysis
+of European companies’ quantiﬁcation of AI-adoption beneﬁts
+points to steady recent earnings outperformance for leading
+AI-adoption return-on-investment (ROI) quantiﬁers. Scaling of
+this theme could drive more earnings upside than we
+currently project in our base case. Finally, 2027 is another
+year of elections in Europe. France has received the most
+focus from investors, but we believe risk-reward is skewed
+positively following the recent sell-off.
+ASIA/EM: PREFER JAPAN. We continue to prefer capex versus
+consumer, and Japan (see chart) versus emerging markets and
+China, noting that valuations have derated signiﬁcantly in the
+past six months.
+At ﬁrst glance, it looks very late in the cycle for Asia/EM
+equities. Extended earnings and margins, higher discount rates
+and a surge in primary and secondary market issuance might
+suggest a difﬁcult 2027. For the MSCI Asia Paciﬁc Index, a
+rolling 12-month-forward index of EPS stands 60% above its
+10-year log linear trend. In November 2007, just ahead of the
+major downturn in 2008, EPS was only 37% above trend. Net
+income margins are 42% above trend, only slightly below the
+44% peak in June 2007. However, real yields were at current
+levels or higher throughout the late 1990s information and
+communication technology boom, and investment grade
+spreads are contained, consistent with the view that funding
+is intact. In their base case, our economists expect the global
+capex cycle to remain robust to 2030, which suggests the
+above-trend environment for earnings and margins should
+continue at least through the next 12 to 18 months.
+Earnings revisions remain strong; valuations look cheap in
+both Japan and EM in aggregate. The capex supercycle is
+keeping estimate revisions persistently strong in aggregate.
+Our new forecast for TOPIX EPS growth in calendar-year
+2027, at 13%, is in line with consensus. For EM, we forecast
+17%, below consensus at 29%, mainly due to our more
+cautious view on MSCI China EPS. In that sense, EM equities
+(see chart) appear to be pricing in a high degree of skepticism
+about the achievability of consensus earnings growth
+estimates in 2027.
+We Continue to Favor Japanese Equities
+Source: Bloomberg, Morgan Stanley Wealth Management GIO as of Nov. 25,
+2026
+EM Equities Appear to Be Pricing Skepticism Regarding
+Earnings-Growth Estimates
+Source: Bloomberg, Morgan Stanley Wealth Management GIO as of Nov. 25,
+2026
+2027 is unlikely to bring meaningful performance rotation
+away from the 2026 leaders—Japan, Korea and Taiwan tech
+—and toward the three major laggards—Australia, China and
+India. Among our key market calls for 2027, we recommend
+overweighting Japan, Korea, Singapore and Thailand. We
+suggest equal-weighting Taiwan but with a continued
+preference for tech versus non-tech. Our equal-weight call on
+China includes a focus on A-shares and emerging-frontiers
+industrial exposure versus consumer. We also suggest equal-
+weighting India, looking for a sustained decline in the price of
+oil and structural reform as catalysts. We are underweight
+Australia, with a preference for energy and materials over
+ﬁnancials and consumer. We are also underweight EEMEA in
+aggregate, while in Latin America, we are equal-weight Brazil
+and Mexico.
+Since our May 19, 2024, Blue Paper on Japan's ROE and
+productivity journey, “A Revitalized Japan,” we have
+emphasized the bullish intersection of broad reﬂation, a
+private capex cycle and corporate governance, as well as
+shareholder-friendly buybacks and dividend payouts. Japan
+equities have persistently outperformed the rest of our
+coverage so far this decade. A secular bull market in equities
+ON THE MARKETS
+Please refer to important information, disclosures and qualiﬁcations at the end of this material. Morgan Stanley Wealth Management  10
+and a bear market in bonds are likely to continue in 2027, as
+nominal GDP growth and listed equities' ROE improve hand in
+hand. We expect sector contribution to EPS growth to
+broaden further over the next two years.
+CHINA: THE DEFLATION CHALLENGE. The MSCI China Index
+has been in a secular bear market relative to global equities
+and domestic bonds since February 2021, and the country is
+at a completely different point in the macro and market cycle
+from the rest of the world. Bonds are in a secular bull market
+and earnings growth has been depressed, as nominal GDP
+growth has fallen. Our economists expect China's
+deﬂation-combatting policy measures to remain incremental.
+Noting that we expect low equity valuations to persist, we
+continue to recommend a focus on A-shares and stock
+selection for industrial/technology names geared to the
+emerging-frontiers industrial-upgrade theme. ■
+This article was excerpted from the Nov. 15 Morgan Stanley &
+Co. Research report, “Embracing Risk.” For a copy of the full
+report, please contact your Financial Advisor.
+ON THE MARKETS
 Please refer to important information, disclosures and qualiﬁcations at the end of this material. Morgan Stanley Wealth Management  11
-Q&A
-What Would It Take to Unlock the
-US Housing Market?
-After the Federal Reserve raised interest rates in September,
-the 30-year mortgage rate climbed above 7%. Combined with
-high home prices and the lowest housing turnover in decades,
-higher mortgage rates have cast a pall over the US housing
-market. “Early this year, we were being asked what mortgage
-rate would unlock the housing market. Now we’re being
-asked what rate would break it,” notes James Egan, the US
-housing strategist for  Morgan Stanley & Co. Research. He
-recently discussed the market’s complexities and his outlook
-with Morgan Stanley Wealth Management investment
-strategist Sarah Wolfe. Below is an edited version of their
-conversation on Oct. 26.
-Sarah Wolfe (SW): Let’s start with mortgage rates. We saw
-the 30-year rate dip below 6% back in February and home
-affordability improve to its highest level since 2022. Now
-mortgage rates are above 7%, and the monthly payment on
-the median-price home has risen 15%. What’s driving up
-mortgage rates and where do you think they’re headed?
-James Egan (JE): There are a lot of components to the
-mortgage rate, but two stand out currently. The ﬁrst is the
-selloff in US Treasury bonds between the ﬁrst quarter of this
-year and now.  At one point, the ﬁve-year Treasury yield was
-up 150 basis points, and the 10-year was up 125 basis points.
-So, that was the biggest driver.
-Another component on the investment side is wider spreads
-on mortgage-backed securities. We have gone from a market
-that was pricing in multiple Fed rate cuts to one that’s now
-pricing in several more hikes. Mortgage investors are
-inherently short rate volatility, and amid this backdrop they
-want to be compensated for the added risk.
-In terms of where we’re going from here, volatility could
-decline if the market coalesces around a path for Fed rates,
-and then we could see some improvement in mortgage-
-backed security spreads—but if that happens, the
-improvement might only be in the neighborhood of a quarter
-point. For any material drop in mortgage rates, the ﬁve- and
-10-year part of the Treasury yield curve would need to move
-lower.
-SW: Higher mortgage rates appear to have brought the
-housing market to a standstill:  Purchase applications were
-down 11% year over year, existing home sales look depressed,
-and new housing inventory has risen to more than eight
-months of supply. Do you expect activity to pick up?
-JE: If mortgage rates stay where they are, we expect more
-softness in sales volumes. We already saw a pullback in the
-third quarter. However, there is a certain amount of housing
-activity that has to occur regardless of where mortgage rates
-are and where affordability is—call it the “life happens” rate.
-For instance, some number of people will need to move for
-work reasons. We have been near this “ﬂoor” of activity for
-some time, and I don’t anticipate much change now that
-affordability has fallen again.
-Lack of affordability has been constraining demand for
-housing since 2022 and 2023, when mortgage rates rose to
-more than 8% and home-price growth hit a record. By the
-fourth quarter of 2023, existing home sales volume as a
-percentage of the housing stock fell to the lowest level in 40
-years. Although affordability has improved since then, existing
-home sales have not really recovered—they’ve been
-bouncing along that 40-year low. There was an uptick in late
-2025 and early 2026, but there wasn’t a true breakout in
-demand.
-So, looking at the latest rise in mortgage rates, we frame it
-this way: The probability of upside risk—much stronger sales
-volumes than expected—continues to come down. However,
-the probability of dramatically weaker sales has not gone up
-because we have already reached that activity ﬂoor.
-SW: Could you break down the existing home versus the new
-home market?
-JE: Existing and new home sales are incredibly different
-markets right now. What’s driven the wedge between them is
-the “lock-in” effect in the existing home space.
-Essentially, a homeowner who purchased or reﬁnanced their
-home before 2022 locked in a much lower mortgage rate. So
-they are not incentivized to sell their home, pay off that
-mortgage and take out a new one at a much higher rate to
-buy a much more expensive house. To put some numbers
-around that, the effective rate on the outstanding mortgage
-universe is around 4.3% versus the recent prevailing rate—
-about 7.4%.
-News headlines make it sound like affordability has
-deteriorated for all homeowners. But in reality, if you bought
-your home in 2016 and reﬁnanced in 2020 or 2021 at record-
-low mortgage rates, and your income has been growing at the
-same pace as median household income, your monthly
-mortgage payment as a share of your income is probably
-around 7%. But if you’re buying a home today for the ﬁrst
-time, your monthly payment as a share of your income is
-probably closer to 25%. That’s what’s driven existing home
-inventories down and protected existing home prices.
-In the new home market, the lock-in effect does not exist
-because there is no in-place homeowner beholden to a lower
-mortgage rate. Single-family home-starts climbed throughout
-2020 and 2021 to local highs. Units under construction
-swelled, peaking in 2023, and now these new homes are
-completed and available for sale—in fact, new home
+GLOBAL CREDIT
+Global Credit: Quality Back in Vogue
+Vishwas Patkar, Head of US Corporate Credit Strategy, Morgan Stanley & Co.
+LLC
+Aron Becker, Head of European Credit Strategy, Morgan Stanley & Co.
+International plc+
+Kelvin Pang, Head of Asia Credit Strategy, Morgan Stanley Asia Limited+
+Low index-level volatility has masked bifurcation
+between AI-ecosystem players, which have been
+insensitive to macro events, and weaker companies
+challenged by higher rates and idiosyncratic risks.
+The 2027 set-up looks healthy for high-quality
+credit but mixed for below investment grade.
+In a year of very low volatility for the indexes, a lot has
+happened under the surface of the credit markets. Investors
+are witnessing one of the biggest bond booms in years: In
+2026, investment grade supply hit $2 trillion for the ﬁrst
+time, driven by a wave of hyperscaler issuance and new
+ﬁnancing structures for data centers and GPUs (see chart).
+Lower down in the quality spectrum, CCC bonds widened to
+over 1,000 basis points—a level usually seen in an economic
+downturn. Yet, credit indexes have traded in their narrowest
+range in over two decades.
+Global Credit Issuance Has Risen Sharply in 2026,
+Driven by the AI Complex
+Source: Dealogic, Morgan Stanley & Co. Research, Morgan Stanley Wealth
+Management GIO as of Nov. 15, 2026
+Index stability thus masks a growing bifurcation. The AI
+ecosystem has increasingly moved to its own rhythm, driven
+by capex expectations, deal sizes and new-issue pricing. The
+CCC sector has faced a combination of higher rates,
+idiosyncratic and secular risks and positioning pressures,
+while volatility across the rest of the market has remained
+subdued.
+Understanding how these segments evolve—and interact—
+will be critical to navigating credit markets in 2027. In our
+view, the set-up for high-quality credit looks healthy, but it is
+mixed for below investment grade credit. And within the AI
+ecosystem, value has emerged in some segments.
+MACRO REMAINS ROBUST. Morgan Stanley & Co.
+economists forecast global growth above 3% through 2028
+and US growth above potential, driven by strong business
+investment and resilient consumer spending. Sticky inﬂation
+has brought policy tightening back to the table, and we
+expect two more hikes from the Federal Reserve and the
+European Central Bank before a pause. But the economy is
+not overheating, and the incentive for central banks to tighten
+aggressively is low. Further, our equity strategists expect
+earnings growth next year to remain robust, at 14% year over
+year in the US and 9% in the European Union. Our rates
+strategists expect yields to be only modestly lower than
+current levels.
+THE TOLL OF HIGHER RATES. Higher rates don't come
+without consequences, of course. Current yields are hardly
+restrictive for a AA-rated hyperscaler, but they can be
+prohibitive for a highly leveraged company that needs to
+reﬁnance debt. For leveraged capital structures and weaker
+borrowers, higher rates affect free cash ﬂow materially and
+raise reﬁnancing concerns. While fundamentals for sub-
+investment grade companies are also healthy, the range of
+outcomes has broadened in a higher-funding-cost regime. The
+competition for capital from a signiﬁcant uptick in chip
+ﬁnance deals is also an important variable to consider.
+AI CREDIT: MORE NUANCED. MS & Co. equity research
+analysts expect another year of strong capex growth for the
+hyperscalers in 2027—more than 70% year over year.
+Meanwhile, free cash ﬂow should become more negative and
+funding needs higher. Given the sheer magnitude of that
+increase, we expect AI-related debt supply to keep growing.
+However, there are many counterbalances to consider when
+thinking about the impact of AI-linked issuance on credit
+spreads.
+Expectations for capex are now better anchored and
+reﬂected in wider spreads.
+Capex is expected to shift signiﬁcantly to short-dated
+assets, which should mean a bigger skew to front-end
+issuance. So, while nominal issuance rises, the total
+duration that the market has to absorb shouldn't grow as
+much.
+MS & Co. equity analysts expect 2027 to be the year of
+peak capital intensity. Return on invested capital should
+ramp up sharply into 2028 and reduce reliance on the debt
+market. Importantly, hyperscalers have been willing to
+raise equity capital in size, which reduces funding pressure
+on credit and means that debt issuance will likely rise less
+than capex.
 ON THE MARKETS
 Please refer to important information, disclosures and qualiﬁcations at the end of this material. Morgan Stanley Wealth Management  12
-inventory is the highest since 2008. To move the inventory,
-builders are incentivizing potential homebuyers by offering
-“rate buy-downs,” in which a homebuyer gets a lower
-mortgage rate and thus a more affordable monthly payment.
-Today, though, even with these incentives, new home prices
-have been falling and are below existing home prices for the
-ﬁrst time in decades.
-SW: Where are home prices at the national level? Is there a
-scenario where we actually see home price depreciation?
-JE: Median new home prices are down—but that is very
-different from saying that home prices overall are down. In
-fact, as mortgage rates have increased, listing growth for
-existing homes has slowed. With fewer existing homes on the
-market, national home price appreciation has increased
-recently from 70 or 80 basis points year over year to 1.9%.
-While home prices are coming down in some areas, to see
-them truly depreciate nationally, you need motivated sellers.
-And we struggle to ﬁnd that. Mortgage lending standards and
-the quality of mortgage products have remained so robust
-that we don’t foresee delinquencies, defaults or foreclosures
-getting to the point where homeowners would need to sell
-and national home prices would depreciate as a result.
-Could we see things get softer as affordability remains this
-challenged? Sure, and we will be closely watching existing
-home listings for signs that homeowners are becoming more
-willing to sell.
-SW: How do geographic differences ﬁt in? The Northeast and
-the Midwest, for example, have been seeing the strongest
-price gains, whereas areas in the Sunbelt, Florida and Texas
-have had more inventory growth and weaker prices. Do you
-expect that dynamic to continue?
-JE: The short answer is yes.
-As we look at different places, we have found one variable
-that is highly correlated to home-price performance: how
-many homes are listed for sale right now versus how many
-were listed for sale in 2019. Back then, before anybody knew
-what COVID was, listed inventory was close to historic lows.
-But then the pandemic happened, the lock-in effect became
-more severe than ever and listed inventory plummeted to an
-all-time low. While listed inventory has increased, it’s still 17%
-below those historic lows in 2019 on a national basis.
-However, if you look at big metropolitan areas in Texas,
-Florida and other parts of the Southeast, listed inventories
-are up 20% to 50% versus 2019. And looking at places in
-Connecticut, New York, Pennsylvania and Ohio, inventory
-levels are 45% to 70% below where they were in 2019. That’s
-driven a material difference in pricing.
-In a world in which affordability pressures are going to keep
-demand soft, those inventory differentials are going to
-matter: They still speak to outperformance in the Northeast
-and the Midwest versus the Southeast.
-SW: Switching to the supply side, what is the environment
-like for homebuilders?
-JE: From a holistic standpoint, inﬂation, tariffs, the higher cost
-of inputs and labor shortages have been issues in the home
-building space for some time. Homebuilders are also facing
-increased pressure from the regulatory side. And now, on top
-of all that, there is eight and a half months of supply.
-We could talk about which headwind is the most or least
-surmountable, but I think the important point is that there
-are so many headwinds right now. It’s weighed on
-homebuilder conﬁdence, which is the lowest in 14 years.
-In our view, until we get affordability improvement that can
-clear the backlog of homes for sale and see a path toward a
-healthier demand environment that would then incentivize
-more building, it’s going to be a challenging backdrop for
-housing starts and for building volumes.
-SW: Do you see policy levers that could alleviate the lack of
-affordability effectively—for example, mortgage product
-innovation or checks for ﬁrst-time homebuyers?
-JE: The housing market is a very complicated mechanism, and
-so it’s very difﬁcult to ﬁnd a silver bullet that ﬁxes everything.
-Checks to ﬁrst-time homebuyers, for example, would certainly
-increase sales volumes and home prices. But in our view, it
-would simply pull demand forward, and affordability would
-deteriorate as that happened. So, it would be a short-term
-beneﬁt for medium- or longer-term issues.
-A different mortgage product could help. One reason for the
-lock-in effect is that the housing market is so over-indexed to
-30-year ﬁxed-rate mortgages. Over 90% of the outstanding
-mortgage universe, by balance or by count, is ﬁxed-rate right
-now. We’ve started to see an increase in adjustable-rate
-mortgage (ARM) applications, and we think that a larger,
-more liquid ARM market would help with affordability on the
-margins.
-Also, we recognize that nationally, housing supply is low, and
-more building volume would help with affordability. But there
-are regulatory hurdles and rules on what can be built where.
-Although some proposals in the Road to Housing Act passed
-earlier this year attempt to incentivize more building, they are
-going to take time to implement. So, this is not something
-that can change overnight. ■
+Overall, we forecast US investment grade issuance of $2.4
+trillion next year, up around 12% from this year, including a
+subset of chip ﬁnancing needs expected to hit the public
+market.
+SPREADS VS. YIELDS. A persistent debate among credit
+investors in recent years has been that spreads are tight, but
+yields are good. So, what gives? In our view, all-in yields
+remain a supportive driver for valuations, especially given the
+growth in sponsorship from insurance companies over the
+past few years. Steep yield curves and positive real rates
+mean that the appetite for ﬁxed income should remain
+healthy, especially in light of demographic trends.
+THEMES BY REGION. In the US, the macro environment
+should remain supportive, and high all-in yields are likely to
+keep demand strong. M&A activity should rise sequentially,
+but higher rates could put animal spirits somewhat in check.
+We see modest tightening in US investment grade spreads to
+80 basis points, and combined with our rates forecasts, solid
+total returns that outpace inﬂation (see table). In the sub-
+investment grade space, total returns will likely look better
+for loans than for high yield. We see defaults rising to 4.5% in
+high yield and 4.8% in loans in 2027.
+Key 2027 Forecasts: Spreads, Returns and Default
+Rates
+  Spread to Govt. Debt 2027
+Total
+Return
+2027
+Default
+Rate  Current
+Year-End 2027
+Estimate
+US Investment
+Grade 94 80 8.3% --
+US High Yield 356 310 7.9% 4.5%
+US Leveraged
+Loans 446 430 9.0% 4.8%
+Europe
+Investment Grade 105 85 5.9% --
+Europe High Yield 372 350 6.5% 3.5%
+Asia Investment
+Grade 95 85 6.5% --
+Note: Pricing as of Nov. 23, 2026: US IG (HY) and leveraged loan spreads
+forecast for the Bloomberg US Corporate IG (HY) Bond and PitchBook LSTA
+Leveraged Loan indexes. Leveraged loan default rate includes hard defaults and
+distressed exchanges. 
+Source: Bloomberg, Dealogic, PitchBook LCD, Morgan Stanley & Co. Research
+forecasts, Morgan Stanley Wealth Management GIO
+Relative to the US, Europe has more favorable valuations and
+less overhang from AI-related issuance. Spreads have moved
+closer to their long-run median, euro credit appears cheap to
+the US dollar on a currency-hedged basis, and yield carry and
+the price gain as the bond ages and rolls down the yield curve
+remain close to decade highs. The central bank tightening
+cycle should peak in the ﬁrst quarter, while election-related
+risk premiums should fade and European growth should
+gather momentum as the year progresses. This backdrop
+would be supportive for high-quality credit, but default rates
+for high yield and loans will likely remain elevated, near
+3.5%–4% through 2027.
+In the Asia-Paciﬁc region, high US dollar funding costs should
+keep net supply negative for a sixth consecutive year in 2027,
+supporting modest further tightening. Corporates should
+continue shifting toward local-currency markets, where global
+issuers led by US hyperscalers are likely to expand their
+presence, while Chinese hyperscalers and Japanese
+corporations provide pockets of US dollar issuance.
+BULL AND BEAR CASES. In our bull scenario, AI capex
+continues, while concurrently driving signiﬁcant productivity
+upside. In this scenario, growth remains robust and above
+trend globally, but inﬂation comes down, stabilizing interest
+rates. Here, we could see spreads approach historically tight
+levels, as technicals and fundamentals would both be very
+strong.
+In our bear case, stagﬂationary data drives a sharp tightening
+cycle from the Fed, just as capital needs are accelerating.
+Sharp outﬂows and softening growth might coincide with
+heavy AI-related issuance, which is macro-insensitive, and
+could drive a sharp repricing in spreads to our bear-case
+levels. ■
+This article was excerpted from the Nov. 15 Morgan Stanley &
+Co. Research report, “Embracing Risk.” For a copy of the full
+report, please contact your Financial Advisor.
+ 
+ 
+ 
 ON THE MARKETS
 Please refer to important information, disclosures and qualiﬁcations at the end of this material. Morgan Stanley Wealth Management  13
-Global Investment Committee
-Tactical Asset Allocation
+COMMODITIES
+Commodities: Gold Preferred, Oil
+Still a Geopolitical Story
+Martijn Rats, Equity Analyst and Global Commodities Strategist, Morgan
+Stanley & Co. International plc+
+Amy Gower, Commodities Strategist, Morgan Stanley & Co. International
+plc+
+Charlotte Firkins, Commodities Strategist, Morgan Stanley & Co.
+International plc+
+Higher oil prices, inﬂation and interest rates have
+created a challenging macro environment for
+commodities overall. However, we see several
+routes for gold to reach $5,000 per ounce by mid-
+2027, making it our top commodity pick. Look for
+Brent crude oil to gradually decline to $75 per
+barrel.
+The price of Brent crude oil is best considered as a ﬂoor set
+by physical supply and demand plus a risk premium to
+account for supply uncertainty. Now, both are falling.
+Physical oil markets have been increasingly well supplied
+recently. Crude oil exports from the Middle East have
+gradually improved since the start of September and are
+close to pre-conﬂict levels. At the same time, supply from
+other countries has ramped up, and demand has fallen in
+response to higher prices earlier this year. After prior deﬁcits,
+our global crude balance shows a surplus of 1.4 million
+barrels per day for the fourth quarter of 2026.
+It will take some time for fundamental data to conﬁrm this,
+but physical oil market conditions clearly point in this
+direction. For example, over seven straight trading sessions
+from Oct. 27 to Nov. 4, a major oil company offered the same
+cargo of high-quality crude oil—one of the grades in the
+Brent benchmark—each time at a lower price. In the end,
+there were no bidders, and the cargo was not offered again.
+Then, the same company began cutting the price for a second
+cargo over three sessions while the ﬁrst was still unsold. This
+type of anecdotal evidence is consistent with a market that is
+well supplied.
+At the same time, the perceived likelihood of a return to
+military confrontation in the Middle East has been shrinking.
+As recently as the last week of October, this still appeared to
+be a major risk. However, comments from the US president as
+well as other White House ofﬁcials, particularly since the
+midterm elections, have pointed in a different direction. In our
+view, this lowers the probability of future supply disruptions,
+resulting in a lower risk premium.
+Over the past few years, we have estimated that $70–$75 per
+barrel is a reasonable long-term anchor price for Brent crude
+oil (see table). In the period ahead, depleted oil inventories
+will need to be rebuilt, and some residual risk premium likely
+remains. Therefore, we have been forecasting that Brent will
+eventually, but not immediately, trend down to this level.
+The pace at which this happens is uncertain. Notwithstanding
+comments from US politicians from both parties expressing a
+stronger intention to bring the Middle East conﬂict to an end,
+several important issues remain unresolved. We therefore
+have been forecasting $100 per barrel for the ﬁrst quarter of
+2027 and leave that unchanged for now.
+Oil and Metals: Price Targets for Year-End 2027
+Source: Morgan Stanley & Co. Research forecasts, Morgan Stanley Wealth
+Management GIO as of Nov. 15, 2026
+GOLD: VOLATILITY AHEAD BUT STRUCTURAL DRIVERS
+INTACT. Gold has pulled back signiﬁcantly from its record
+high reached in January 2026, as the effects of the Middle
+East conﬂict have weighed on prices. This is consistent with
+our analysis that gold works better as a “safe haven” in
+demand shocks than supply shocks, with gold facing
+headwinds from inﬂation fears and rising expectations of
+interest rate hikes.
+Gold had been holding up well relative to macro factors in
+recent months as strong physical demand from central banks
+and ETFs has helped support it. However, market action in
+mid-November showed that this has limits when there is a
+broad selloff in risk assets; gold’s price action was consistent
+with liquidity-driven selling and likely some new short
+positions. Gold’s correlation with the S&P 500 is rising, and it
+has moved out of the recent trend channel versus real yields.
+We see several scenarios from here that could support gold.
+The clearest route higher would be a de-escalation in the
+Middle East conﬂict, reducing oil prices and rate expectations,
+as lower interest rates and bond yields reduce the
+opportunity cost of holding gold. If yields rise further on
+ﬁscal sustainability concerns, investors may increasingly look
+to real assets with no credit risk, which would also keep gold
+resilient. We have seen strong European ETF ﬂows in recent
+months, for example. Meanwhile, higher oil prices may not
+necessarily be bearish as sustained strength could shift
+market focus toward growth and stagﬂation risks—an
+environment where gold can also beneﬁt.
+ON THE MARKETS
+Please refer to important information, disclosures and qualiﬁcations at the end of this material. Morgan Stanley Wealth Management  14
+Gold remains our top commodity pick: We target $5,000 by
+the second quarter of 2027. However, with short-term macro
+headwinds versus support from structural factors, our
+expected bullish outlook for gold may take longer to play out,
+with volatility likely to continue in the very short term. We
+expect silver to lag amid challenges to industrial demand.
+BASE METALS: MACRO VS. MICRO. The current macro
+backdrop challenges the base metals environment, with
+higher oil prices, inﬂation and interest rates providing
+headwinds to key demand sectors across the complex.
+However, idiosyncratic drivers for various metals may create
+opportunities.
+In copper, near-term physical indicators are pointing to
+tightening availability: The US continues to bring in metal,
+London Metals Exchange (LME) time spreads have risen
+sharply and Chinese physical premiums are at a record high
+(see chart).
+US Stockpiling of Copper Has Had a Big Impact on
+Markets
+Source: Bloomberg, Morgan Stanley & Co. Research, Morgan Stanley Wealth
+Management GIO as of Nov. 15, 2026
+Meanwhile, mine supply remains very tight, with limited
+scope for meaningful recovery next year. Tariff policy is the
+main uncertainty for copper in 2027; phased tariffs would
+potentially accelerate US imports, while an immediate ﬂat
+tariff or the removal of tariff risks could loosen ex-US
+balances and weigh on prices.
+AGRICULTURE: TIGHT SUPPLIES, EL NINO UNCERTAINTY.
+Food-price risks look asymmetric into early 2027: Tight
+inventories and peak El Niño uncertainty leave prices more
+likely to rise before they fall, while oil-price normalization
+should provide a growing offset later in the year.
+We remain constructive on grain prices into 2027 as global
+inventories tighten and supply growth struggles to keep pace
+with demand. Agricultural supply growth has slowed after
+several years of relatively low commodity prices, rising
+production costs and increasingly restrictive funding
+conditions. At the same time, demand remains resilient,
+supported by food and feed consumption and continued
+growth in biofuels. We therefore expect tighter global
+balances to provide a ﬂoor for soybean and corn prices,
+although the upside from current levels appears more
+measured assuming normal weather conditions (see table).
+Agriculture: Price Scenarios for Year-End 2027
+Source: Morgan Stanley & Co. Research, Morgan Stanley Wealth Management
+GIO as of Nov. 15, 2026
+Demand remains strong, leaving inventories increasingly
+exposed to production disappointments and weather. Feed
+consumption remains solid, while biofuel demand has
+beneﬁted from elevated energy prices. Global corn
+inventories are already expected to decline materially in
+2026–2027, and uncertainty around the ﬁnal US crop remains
+substantial.
+South America is the next major supply swing factor, with
+very strong El Niño conditions increasing production risk in
+Brazil, partly offset by potentially more favorable rainfall in
+Argentina. With inventories already tightening, a crop
+disappointment could have an outsized impact on prices.
+This article was excerpted from the Nov. 15 Morgan Stanley &
+Co. Research report, “Embracing Risk.” For a copy of the full
+report, please contact your Financial Advisor.
+ON THE MARKETS
+Please refer to important information, disclosures and qualiﬁcations at the end of this material. Morgan Stanley Wealth Management  15
+FOREIGN EXCHANGE
+Foreign Exchange: Modest Strength
+for the US Dollar
+Matthew Hornbach, Global Head of Macro Strategy, Morgan Stanley & Co.
+LLC
+Lack of volatility in interest rate differentials has
+increased demand for carry. We expect this “carry
+regime,” characterized by higher real rates and
+buoyant risk appetite, to continue. The US dollar
+should strengthen modestly while the euro and
+British pound underperform.
+If we were asked to summarize the foreign exchange (FX)
+market for 2026 thematically, two key words would come to
+mind: carry and commodities. Indeed, the performance of G10
+currencies this year has been chieﬂy explained by carry, which
+frequently involves holding a high-yielding currency while
+taking a short position in a low-yielding one. Currencies that
+offered elevated returns and/or boosts from positive terms of
+trade—which admittedly, often went hand in hand—
+outperformed, while those that offered neither tended to
+underperform.
+Investor demand for carry has remained robust. While
+volatility in interest rates has been meaningful this year,
+volatility in interest rate differentials has been much more
+subdued, reﬂecting the common shock impacting economies
+around the globe: energy. The low volatility in rate
+differentials has corresponded with low FX volatility, which in
+turn ampliﬁes carry demand.
+THE CARRY REGIME. FX performance has been broadly and
+thematically consistent with the carry regime in our four-
+regime framework for the US dollar (see chart). The regime
+includes higher real rates alongside buoyant risk appetite, the
+outperformance of commodity currencies, underperformance
+of low-yielding funding currencies and lower FX volatility.
+The cross-cutting forces of higher real rates, which are
+positive for the US dollar, and supported risk appetite, which
+is typically dollar-negative, fosters mixed performance, where
+the US dollar gains versus low-yielding currencies like the
+Japanese yen and the euro but weakens versus risk- and
+commodity-sensitive currencies like the Australian dollar and
+emerging market currencies.
+MORE TO COME. Morgan Stanley & Co.’s interest rate
+analysts forecast that long-end real rates are likely to remain
+supported, and our equity strategists continue to hold a
+constructive view on risk assets, so we broadly expect the
+global carry regime to continue. In FX, the carry regime and
+continued limited changes in rate differentials should lead to
+muted—but tradable—currency moves.
+The US Dollar Has Strengthened in a “Carry Regime”
+Source: Bloomberg, Morgan Stanley Wealth Management GIO as of Nov. 25,
+2026
+Morgan Stanley & Co. Foreign Exchange Forecasts
+Source: Morgan Stanley & Co. Research, Morgan Stanley Wealth Management GIO as of Nov. 15, 2026 
+ON THE MARKETS
+Please refer to important information, disclosures and qualiﬁcations at the end of this material. Morgan Stanley Wealth Management  16
+US DOLLARS VS. PEERS. We forecast a modest US dollar
+rally from here, with the ICE US Dollar Index (DXY) expected
+to rise to 105, reﬂecting the carry regime dynamics, a further
+modest widening in US dollar versus rest-of-world rate
+differentials and the status of the US as an attractive
+investment destination. This would continue the DXY’s recent
+uptrend, and the index should return to the middle of its
+post-COVID range.
+We expect the euro to remain an underperformer, thanks to
+modest widening in rate differentials with the US dollar and a
+further increase in the euro-negative risk premium ahead of
+the French presidential election in spring 2027. The result
+should be a front-loaded decline to 1.08 for the euro versus
+the US dollar, before stabilization around that level toward
+the end of 2027.
+The exchange rate between the Japanese yen and the US
+dollar should see further upside to 162. The yen is caught
+between the positive effect of the convergence of US and
+Japanese front-end rates on the one hand and the negative
+impact of global risk appetite, terms of trade and the carry
+regime on the other. Ultimately, we expect that the carry
+regime will have the largest effect, in part because we think
+the market will continue to see the Bank of Japan as behind
+the curve in raising rates, limiting the yen-positive effect of
+higher local rates.
+We see the British pound as a key underperformer, falling to
+1.27 against the US dollar by year-end. Our rates strategists
+argue that the markets are overpricing hawkishness from the
+Bank of England, and a compression in front-end UK rates
+should amplify the downtrend stemming from a stronger US
+dollar. Against the euro, the pound should see initial stability
+as its weakness is counterbalanced by the euro’s increased
+risk premium ahead of the French election, though the euro
+should rise to 0.85 versus the pound by year-end, reﬂecting a
+widening rate differential.
+DOLLAR BLOC. The Australian dollar and the New Zealand
+dollar should broadly outperform in the G10 thanks to their
+risk- and commodity-sensitivity, but we expect leadership to
+transition from the Australian currency to that of New
+Zealand as underpriced rate cuts from the Reserve Bank of
+Australia in the second half of 2027 begin to reduce the
+currency’s luster at the margin. We see the Australian dollar
+peaking at 0.73 versus the US dollar before ending 2027 at
+0.72, while we see a steadier rise in the New Zealand dollar
+against the US currency to 0.58. Strength in the Canadian
+dollar from the carry regime should be counterbalanced by a
+surprisingly patient Bank of Canada relative to market pricing,
+which would keep the US dollar versus the Canadian dollar
+hovering around 1.40.
+EM: A TOUCH NEGATIVE. Currencies in emerging markets will
+enter 2027 having performed well despite headwinds. As a
+result, valuations are not cheap. With the MS & Co. rates
+team expecting US Treasury yields to stabilize at a high level
+and the US currency to strengthen, a broad emerging markets
+FX rally looks unlikely.
+Expected index spot returns versus the US dollar are a touch
+negative through 2027, though total returns should be
+attractive if funded in the euro and the yen—consistent with
+our long-running theme of emerging versus developed market
+outperformance. Risk appetite should stay strong. ■ 
+This article was excerpted from the Nov. 15 Morgan Stanley &
+Co. Research report, “Embracing Risk.” For a copy of the full
+report, please contact your Financial Advisor.
+ON THE MARKETS
+Please refer to important information, disclosures and qualiﬁcations at the end of this material. Morgan Stanley Wealth Management  17
+MUNICIPALS
+Sleep Better: Buy Munis
+Mark T. Schmidt, CFA, Head of Municipal Strategy Research, Morgan Stanley
+& Co. LLC
+Gowtami P. Pyla, Strategist, Morgan Stanley India Company Private Limited+
+We expect very strong technicals for municipal
+bonds in 2027. Portfolio derisking and rebalancing
+will likely drive record-setting muni demand while
+supply rises modestly. The result should be tighter
+valuations and strong returns.
+After a bumpy 2026 (see chart), we expect a refreshingly
+uneventful 2027 for munis. It would be hard to ﬁnd a
+negative catalyst for the bond market that hasn't already
+happened this year. From a more hawkish Federal Reserve to
+an oil shock, rising inﬂation and a surprise uptick in municipal
+bond supply, munis “took it on the chin.” Yet, they are still set
+for positive total returns in 2026 and strong performance in
+2027.
+FLOWS FOLLOWING RETURNS. Muni portfolios have been
+offering attractive tax-equivalent yields, especially long-
+duration munis, and we expect $230 billion to $260 billion of
+inﬂows to the muni market in 2027. ETFs, with about $100
+billion of inﬂows, should remain neck and neck for much of
+the year with separately managed accounts (SMAs), at about
+$120 billion, by our estimate.
+Muni Bonds Have Experienced a Bumpy 2026
+Source: Bloomberg, Morgan Stanley Wealth Management GIO as of Nov. 30,
+2026
+SUPPLY: NOT AS HIGH AS HOPED. This hearty demand
+should meet healthy supply of $205 billion to $230 billion in
+net issuance (or $610 billion to $640 billion gross, which
+includes reﬁnancings). Supply tailwinds and headwinds look
+balanced. Governments have ﬁscal room to borrow, and
+projects cost more. But reﬁnancing is harder due to higher
+rates, and voters have soured on bond ballots.
+As demand outpaces net supply, we expect ratios between
+muni yields and US Treasury yields to rally, which, in turn,
+should persuade some insurance companies and banks to sell
+munis. We see ratios tightening three to four percentage
+points from current levels in 10- and 30-year maturities,
+driving outperformance of about 1%.
+MACRO AND MUNIS. In the absence of existential market
+risks—tax reform or major headline credit risk—muni ratios
+relative to Treasuries tend to get tighter as rates move higher.
+The prospects for comprehensive tax reform appear low for
+the next several years. But we could start to hear about
+proposals from the new majority in Congress to raise
+marginal income tax rates. All else equal, this favors tighter
+muni valuations.
+In addition, we have relatively high conﬁdence in a quiet year
+ahead for headline credit risks. Nominal GDP growth of 5% to
+6% is a rising tide that lifts all budgets—and tends to keep
+belt-tightening talk in Washington at bay.
+Tax collections look likely to rise about 6% from New York to
+California, as the capital-markets wave has yet to crest. State
+budgets are running above expectations for this ﬁscal year,
+and our equity analysts’ outlook suggests that income tax
+collections should outperform next year as well. Fiscal year
+2029 could be more difﬁcult if the stock markets eventually
+pause, but it is too soon to call that; in addition, if a deal is
+struck in Washington on rescinding cuts to SNAP food
+beneﬁts and Medicaid, that could offset the impact of softer
+capital gains for the states.
+A more mixed outlook for local governments may drive the
+credit rating upgrade-to-downgrade ratio slightly lower next
+year, to 0.75–1.0 from about 1.0 this year, which is in line with
+our 2026 forecast.
+INVESTMENT IMPLICATIONS. We forecast a total return of
+around 5% in 2027 in our base case for munis. We expect
+ratios of muni to Treasury yields to reach 63% in the 10-year
+maturity and 85% in the 30-year. Overall, we prefer
+investment grade—single-A or higher—over high yield and
+suggest owning munis across the maturity spectrum, staying
+neutral on duration. Among sectors, we favor housing, prepay
+energy and transportation bonds. ■
+This article was excerpted from the Nov. 15 Morgan Stanley &
+Co. Research report, “Embracing Risk” and the Nov. 16 report,
+“Sleep Better: Buy Munis.” For copies of the full reports,
+please contact your Financial Advisor.
+ON THE MARKETS
+Please refer to important information, disclosures and qualiﬁcations at the end of this material. Morgan Stanley Wealth Management  18
+Global Investment Committee Tactical Asset Allocation
 The Global Investment Committee provides guidance on asset allocation decisions through its various allocation models. The
 ﬁve models below include allocations to traditional assets, real assets and hedged strategies. They are based on an increasing
 scale of risk (expected volatility) and expected return.
 Source: Morgan Stanley Wealth Management GIC as of July 1, 2026
 ON THE MARKETS
-Please refer to important information, disclosures and qualiﬁcations at the end of this material. Morgan Stanley Wealth Management  14
+Please refer to important information, disclosures and qualiﬁcations at the end of this material. Morgan Stanley Wealth Management  19
 The Global Investment Committee provides guidance on asset allocation decisions through its various allocation models. The
 ﬁve models below include allocations to traditional assets and alternative investments, including privates, and are
 recommended for investors with over $10 million in investable assets. They are based on an increasing scale of risk (expected
 volatility) and expected return.
 Source: Morgan Stanley Wealth Management GIC as of July 1, 2026
 ON THE MARKETS
-Please refer to important information, disclosures and qualiﬁcations at the end of this material. Morgan Stanley Wealth Management  15
+Please refer to important information, disclosures and qualiﬁcations at the end of this material. Morgan Stanley Wealth Management  20
 Tactical Asset Allocation Reasoning
-Global Equities Weight Relative toModel Benchmark  
+Global Equities
+Weight Relative to
+Model Benchmark  
 US Overweight
-The productivity-boom thesis catalyzed by the GenAI-capex build-out, along with aggressive
-ﬁscal and regulatory stimulus, has become very much consensus. Forecasts are ambitious and
-embed an expectation for cyclical broadening that takes "S&P 493" earnings growth from 6%–
-8% in 2025 to 24%–26% in 2026. In a market that is already expensive, concentrated and
-complacent, this suggests the aperture for upside surprise is narrow, and markets are apt to be
-quite brittle in the face of exogenous shocks. With midterm-election-related policy already
-hitting a fever pitch, potential for these undiscounted events to occur is rising. Thus, while we
-are bullish (with MS & Co.'s 2Q2027 S&P 500 Index target at 8,300), we prefer stock-picking
-to simply owning the cap-weighted index. Favor ﬁnancials, health care, select industrials and
-energy.
-International Equities  (Developed
-Markets) Underweight
+The productivity-boom thesis catalyzed by the AI-capex build-out and accompanied by
+aggressive ﬁscal and regulatory stimulus has very much become consensus. Forecasts are
+ambitious and embed an expectation for cyclical broadening that takes "S&P 493" earnings
+growth from 6%–8% in 2025 to 24%–26% in 2026. In a market that is already expensive,
+concentrated and complacent, this suggests the aperture for upside surprise is narrow, and
+markets are apt to be quite brittle in the face of exogenous shocks. Thus, while we are bullish
+(with MS & Co.'s 4Q2027 S&P 500 Index target at 8,700), we prefer stock-picking to simply
+owning the cap-weighted index. Favor ﬁnancials, health care, select industrials and energy.
+International Equities
+(Developed Markets) Underweight
 Fiscal stimulus, a response to the "America First" agenda, has helped to drive recent
 outperformance. This is creating rest-of-world (ROW) opportunities that may simultaneously
 enjoy monetary, ﬁscal and currency-related stimulus. The outlook is improving in Japan, as
 corporate restructuring occurs alongside a reﬂationary surge three decades in the making.
 Emerging Markets Overweight
-The "new Monroe Doctrine" creates opportunities not only for pro-business political stability in
-Latin America, but also for direct investment. For Asia, strategic realignment opportunities
+The "new Monroe Doctrine" creates opportunities not only for pro-business political stability
+in Latin America, but also for direct investment. For Asia, strategic realignment opportunities
 continue to surface, as the US turns away and the US-China trade conﬂict has effectively
 reached a one-year truce, fostering opportunities. India remains a recommended secular
-growth long. The GIC reduced its oveweight after a signiﬁncant rally in semiconductor names,
+growth long. The GIC reduced its overweight after a signiﬁcant rally in semiconductor names,
 which skewed index composition.
-Global Fixed Income Weight Relative toModel Benchmark  
+Global Fixed Income
+Weight Relative to
+Model Benchmark  
 US Investment Grade Underweight
 The GIC maintains close-to-neutral views in investment grade. In the ﬁrst half of 2026, solid
-growth, supported by ﬁscal stimulus, and inﬂationary pressures supported a higher-for-longer
-interest rate environment. Should the Fed maintain a "hold" versus enacting a hike as its next
-move, investors could ﬁnd some value in IG. As a point of caution, we do anticipate a surge in
-IG corporate issuance, on the back of increasing capex and rising M&A deal activity. Given the
-picture, we recommend limited short-duration exposure and moving toward the “belly of the
-curve” to capture decent coupons with lower price volatility. We see the long end continuing
-to be plagued by structural imbalances that show up as widening term premiums.
+growth, which was bolstered by ﬁscal stimulus, and inﬂationary pressures supported a
+higher-for-longer interest rate environment. As a point of caution, we do anticipate a surge in
+investment grade corporate issuance, on the back of increasing capex and rising M&A deal
+activity. Given the picture, we recommend limited short-duration exposure and moving
+toward the “belly of the curve” to capture decent coupons with lower price volatility. We see
+the long end continuing to reﬂect widening term premiums.
 Opportunistic 
 Fixed Income Market-Weight
 High yield is competing effectively, with better liquidity, greater transparency and more
 favorable credit quality than private credit. In ROW and emerging market debt, yields are
-decent, and there may be modest room for spread tightening, as economic growth improves.
-Alternative Investments Weight Relative toModel Benchmark  
+decent. Spreads have widened from cycle tights but offer modest value at best.
+Alternative
+Investments
+Weight Relative to
+Model Benchmark  
 Real Assets Overweight
 We expect higher stock-bond correlations, which place a premium on the diversiﬁcation
 beneﬁts of investing in real assets. Nevertheless, with real interest rates positive and services
@@ -1079,16 +1416,16 @@ broadly. We are focused on industrial metals, energy infrastructure and interest
 opportunities aimed at solving the residential housing shortage.
 Hedged Strategies Overweight
 We added to equity hedged positions early in 2026, noting the pickup in idiosyncratic risk and
-rising stock level dispersion. The current environment appears constructive for hedge fund
+rising stock-level dispersion. The current environment appears constructive for hedge fund
 managers, who are frequently good stock-pickers and can use leverage and risk management
 to potentially amplify returns. We prefer very active and fundamental strategies, especially
 high-quality, low-beta, low-volatility and absolute return/market neutral strategies.
 Note: Opportunistic Fixed Income includes Inﬂation-Linked Securities, High Yield Fixed Income, International Fixed Income and Emerging Market Fixed Income. The
 GIC asset allocation models’ benchmarks do not include exposure to Opportunistic Fixed Income. Real Assets includes Real Estate/REITs, Commodities and Energy
 Infrastructure/MLPs. Hedged Strategies include Absolute Return Assets, Equity Hedge Assets and Equity Return Assets. 
-Source: Morgan Stanley Wealth Management GlC as of July 1, 2026
+Source: Morgan Stanley Wealth Management GlC as of Nov. 23, 2026
 ON THE MARKETS
-Please refer to important information, disclosures and qualiﬁcations at the end of this material. Morgan Stanley Wealth Management  16
+Please refer to important information, disclosures and qualiﬁcations at the end of this material. Morgan Stanley Wealth Management  21
 Disclosure Section
 Important Information
 The Global Investment Committee (GIC) is a group of seasoned investment professionals from Morgan Stanley & Co. and Morgan Stanley
@@ -1099,10 +1436,10 @@ reports and broadcasts.
 This material is primarily authored by, and reﬂects the opinions of, Morgan Stanley Smith Barney LLC (Member SIPC), as well as identiﬁed
 guest authors. Articles contributed by employees of Morgan Stanley & Co. LLC (Member SIPC) or one of its afﬁliates are used under license
 from Morgan Stanley.
-Seth B. Carpenter, Kevin Demers, James Egan, Denny Galindo, Michael T. Gapen, Amy Gower, Cameron McVeigh, Vishwas Patkar, Alfredo Pinel,
-Ravi Shankar and Sarah Wolfe are not members of the Global Investment Committee and any implementation strategies suggested have not
-been reviewed or approved by the Global Investment Committee
-For index, indicator and survey deﬁnitions referenced in this report please visit the following:https://www.morganstanley.com/wealth-
+Serena W. Tang, Seth Carpenter, Michael T. Gapen, Michael Wilson, Marina Zavolock, Jonathan Garner, Vishwas Patkar, Aron Becker, Kelvin Pang,
+Martijn Rats, Amy Gower, Charlotte Firkins, Mark T. Schmidt and Gowtami P. Pyla are not members of the Global Investment Committee and
+any implementation strategies suggested have not been reviewed or approved by the Global Investment Committee.
+For index, indicator and survey deﬁnitions referenced in this report please visit the following: https://www.morganstanley.com/wealth-
 investmentsolutions/wmir-deﬁnitions
 The views and opinions and/or analysis expressed in the Q&A section are those of the MSREI team as of the date of preparation of this material
 and are subject to change at any time without notice due to market or economic conditions and may not necessarily come to pass.
@@ -1113,9 +1450,10 @@ Forecasts and/or estimates provided herein are subject to change and may not act
 returns and market outlooks is based on the research, analysis and opinions of the authors or the investment team. These conclusions are
 speculative in nature, may not come to pass and are not intended to predict the future performance of any speciﬁc strategy or product the
 Firm offers. Future results may differ signiﬁcantly depending on factors such as changes in securities or ﬁnancial markets or general economic
-conditions. This material has been prepared on the basis of publicly available information, internally developed data and other third-party
-sources believed to be reliable. However, no assurances are provided regarding the reliability of such information and the Firm has not sought
-to independently verify information taken from public and third-party sources.
+conditions.
+This material has been prepared on the basis of publicly available information, internally developed data and other third-party sources believed
+to be reliable. However, no assurances are provided regarding the reliability of such information and the Firm has not sought to independently
+verify information taken from public and third-party sources.
 This material is a general communication, which is not impartial and all information provided has been prepared solely for informational and
 educational purposes and does not constitute an offer or a recommendation to buy or sell any particular security or to adopt any speciﬁc
 investment strategy.
@@ -1137,18 +1475,15 @@ security moves, either up or down, the other security will move in lockstep, in 
 means that if one security moves in either direction the security that is perfectly negatively correlated will move in the opposite direction. If the
 correlation is 0, the movements of the securities are said to have no correlation; they are completely random. A correlation greater than 0.8 is
 generally described as strong, whereas a correlation less than 0.5 is generally described as weak. 
-Earnings revision breadth is deﬁned as the number of positive analyst revisions minus the number of negative analyst revisions divided by the
-total number of revisions. 
 Equity risk premium is the excess return that an individual stock or the overall stock market provides over a risk-free rate. The risk-free rate
 represents the interest an investor would expect from an absolutely risk-free investment over a speciﬁed period of time.
-Term premium is the excess yield that investors require to commit to holding a long-term bond instead of a series of shorter-term bonds.
 Price to forward earnings calculates the price-to-earnings ratio that uses projected future earnings.
-ON THE MARKETS
-Morgan Stanley Wealth Management  17
 Real Gross Domestic Product (GDP) is the GDP of the country measured at current market prices and adjusted for inﬂation or deﬂation.
-Volatility This is a statistical measure of the dispersion of returns for a given security or market index. Volatility can either be measured by using
-the standard deviation or variance between returns from that same security or market index. Commonly, the higher the volatility, the riskier the
-security.
+Volatility This is a statistical measure of the dispersion of returns for a given security or market index. Volatility can either be measured by
+ON THE MARKETS
+Morgan Stanley Wealth Management  22
+using the standard deviation or variance between returns from that same security or market index. Commonly, the higher the volatility, the
+riskier the security.
 Hedged Strategy Deﬁnitions
 Absolute return: This type of investing describes a category of investment strategies and mutual funds that seek to earn a positive return over
 time—regardless of whether markets are going up, down, or sideways—and to do so with less volatility than stocks.
@@ -1203,11 +1538,11 @@ tax structures and delays in distributing important tax information, are not sub
 charge high fees which may offset any trading proﬁts, and in many cases the underlying investments are not transparent and are known only to
 the investment manager.
 Hedge Funds of Funds and many funds of funds are private investment vehicles restricted to certain qualiﬁed private and institutional investors.
-ON THE MARKETS
-Morgan Stanley Wealth Management  18
 They are often speculative and include a high degree of risk. Investors can lose all or a substantial amount of their investment. They may be
 highly illiquid, can engage in leverage and other speculative practices that may increase volatility and the risk of loss, and may be subject to
 large investment minimums and initial lockups. They involve complex tax structures, tax-inefﬁcient investing and delays in distributing important
+ON THE MARKETS
+Morgan Stanley Wealth Management  23
 tax information. Categorically, hedge funds and funds of funds have higher fees and expenses than traditional investments, and such fees and
 expenses can lower the returns achieved by investors. Funds of funds have an additional layer of fees over and above hedge fund fees that will
 offset returns.
@@ -1266,10 +1601,10 @@ inﬂation by tracking the consumer price index (CPI). While the real rate of re
 return of TIPS is linked to inﬂation, TIPS may signiﬁcantly underperform versus conventional U.S. Treasuries in times of low inﬂation.
 Ultrashort-term ﬁxed income asset class is comprised of ﬁxed income securities with high quality, very short maturities. They are therefore
 subject to the risks associated with debt securities such as credit and interest rate risk.
-ON THE MARKETS
-Morgan Stanley Wealth Management  19
 Although they are backed by the full faith and credit of the U.S. Government as to timely payment of principal and interest, Treasury Bills are
 subject to interest rate and inﬂation risk, as well as the opportunity risk of other more potentially lucrative investment opportunities.
+ON THE MARKETS
+Morgan Stanley Wealth Management  24
 Principal is returned on a monthly basis over the life of a mortgage-backed security. Principal prepayment can signiﬁcantly affect the monthly
 income stream and the maturity of any type of MBS, including standard MBS, CMOs and Lottery Bonds. Yields and average lives are estimated
 based on prepayment assumptions and are subject to change based on actual prepayment of the mortgages in the underlying pools.  The level
@@ -1325,17 +1660,12 @@ responsible for monitoring the total amount held with each CD depository. All de
 capacity will be aggregated for the purposes of the applicable FDIC insurance limit, including deposits (such as bank accounts) maintained
 directly with the depository and CDs of the depository. For more information visit the FDIC website at www.fdic.gov.
 Equity securities may ﬂuctuate in response to news on companies, industries, market conditions and general economic environment.
-Derivative instruments. Options, futures contracts, options on futures contracts, forward contracts, swaps and structured products are
-examples of derivative instruments. Risks of derivative instruments include imperfect correlation between the value of the instruments and the
-ON THE MARKETS
-Morgan Stanley Wealth Management  20
-underlying assets; risks of default by the other party to certain transactions; risks that the transactions may result in losses that partially or
-completely offset gains in portfolio positions; and risks that the transactions may not be liquid. Please see the fund’s prospectus for additional
-information.
 Investing in smaller companies involves greater risks not associated with investing in more established companies, such as business risk,
 signiﬁcant stock price ﬂuctuations and illiquidity.
 Stocks of medium-sized companies entail special risks, such as limited product lines, markets, and ﬁnancial resources, and greater market
 volatility than securities of larger, more-established companies.
+ON THE MARKETS
+Morgan Stanley Wealth Management  25
 Companies paying dividends can reduce or cut payouts at any time.
 Value investing does not guarantee a proﬁt or eliminate risk. Not all companies whose stocks are considered to be value stocks are able to turn
 their business around or successfully employ corrective strategies which would result in stock prices that do not rise as initially expected.
@@ -1353,13 +1683,76 @@ by the Firm for your use is subject to such limitations, including but not limit
 always verify the results of any AI-generated output.
 Rebalancing does not protect against a loss in declining ﬁnancial markets. There may be a potential tax implication with a rebalancing strategy.
 Investors should consult with their tax advisor before implementing such a strategy.
-Annuities are long term tax-deferred retirement savings vehicles.   Annuities are generally subject to surrender charges.  A surrender charge is a
-penalty you have to pay if you sell or withdraw money from an annuity before it matures. The time before an annuity’s maturity is called the
-surrender period and usually lasts for several years after purchase. Surrender charges reduce the value of your annuity and its returns. Early
-withdrawals will reduce the death beneﬁt and cash surrender value.
-Under current law, a nonqualiﬁed annuity that is owned by an individual is generally entitled to tax deferral. IRAs and qualiﬁed plans—such as
-401(k)s and 403(b)s—are already tax-deferred. Therefore, a deferred annuity should be used only to fund an IRA or qualiﬁed plan to beneﬁt
-from the annuity’s features other than tax deferral. These include lifetime income and death beneﬁt options.
+Virtual Currency Products (Cryptocurrencies)
+Buying, selling, and transacting in Bitcoin, Ethereum or other digital assets (“Digital Assets”), and related funds and products, is highly
+speculative and may result in a loss of the entire investment. Risks and considerations include but are not limited to:
+Digital Assets have only been in existence for a short period of time and historical trading prices for Digital Assets have been highly
+volatile. The price of Digital Assets could decline rapidly, and investors could lose their entire investment.
+Certain Digital Asset funds and products, allow investors to invest on a more frequent basis than investors may withdraw from the
+fund or product, and interests in such funds or products are generally not freely transferrable. This means that, particularly given the
+volatility of Digital Assets, an investor will have to bear any losses with respect to its investment for an extended period of time and
+will not be able to react to changes in the price of the Digital Asset once invested (for example, by seeking to withdraw) as quickly as
+when making the decision to invest. Such Digital Asset funds and products, are intended only for persons who are able to bear the
+economic risk of investment and who do not need liquidity with respect to their investments.
+Given the volatility in the price of Digital Assets, the net asset value of a fund or product that invests in such assets at the time an
+investor’s subscription for interests in the fund or product is accepted may be signiﬁcantly below or above the net asset value of the
+product or fund at the time the investor submitted subscription materials.
+Certain Digital Assets are not intended to function as currencies but are intended to have other use cases. These other Digital Assets
+may be subject to some or all of the risks and considerations set forth herein, as well as additional risks applicable to such Digital
+Assets. Buyers, sellers and users of such Digital Assets should thoroughly familiarize themselves with such risks and considerations
+before transacting in such Digital Assets.
+The value of Digital Assets may be negatively impacted by future legal and regulatory developments, including but not limited to
+increased regulation of such Digital Assets. Any such developments may make such Digital Assets less valuable, impose additional
+burdens and expenses on a fund or product investing in such assets or impact the ability of such a fund or product to continue to
+operate, which may materially decrease the value of an investment therein.
+Due to the new and evolving nature of digital currencies and the absence of comprehensive guidance, many signiﬁcant aspects of the
+tax treatment of Digital Assets are uncertain.  Prospective investors should consult their own tax advisors concerning the tax
+consequences to them of the purchase, ownership and disposition of Digital Assets, directly or indirectly through a fund or product,
+under U.S. federal income tax law, as well as the tax law of any relevant state, local or other jurisdiction.
+Over the past several years, certain Digital Asset exchanges have experienced failures or interruptions in service due to fraud, security
+breaches, operational problems or business failure. Such events in the future could impact any fund’s or product’s ability to transact in
+Digital Assets if the fund or product relies on an impacted exchange and may also materially decrease the price of Digital Assets,
+thereby impacting the value of your investment, regardless of whether the fund or product relies on such an impacted exchange.
+Although any Digital Asset product and its service providers have in place signiﬁcant safeguards against loss, theft, destruction and
+inaccessibility, there is nonetheless a risk that some or all of a product’s Digital Asset could be permanently lost, stolen, destroyed or
+inaccessible by virtue of, among other things, the loss or theft of the “private keys” necessary to access a product’s Digital Asset.
+Investors in funds or products investing or transacting in Digital Assets may not beneﬁt to the same extent (or at all) from “airdrops”
+with respect to, or “forks” in, a Digital Asset’s blockchain, compared to investors who hold Digital Assets directly instead of through a
+fund or product. Additionally, a “fork” in the Digital Asset blockchain could materially decrease the price of such Digital Asset.
+Digital Assets are not legal tender, and are not backed by any government, corporation or other identiﬁed body, other than with
+respect to certain digital currencies that certain governments are or may be developing now or in the future. No law requires
+companies or individuals to accept digital currency as a form of payment (except, potentially, with respect to digital currencies
+developed by certain governments where such acceptance may be mandated). Instead, other than as described in the preceding
+sentences, Digital Asset products’ use is limited to businesses and individuals that are willing to accept them. If no one were to accept
+digital currencies, virtual currency products would very likely become worthless.
+Platforms that buy and sell Digital Assets can be hacked, and some have failed. In addition, like the platforms themselves, digital
+wallets can be hacked, and are subject to theft and fraud. As a result, like other investors have, you can lose some or all of your
+holdings of Digital Assets.
+Unlike US banks and credit unions that provide certain guarantees of safety to depositors, there are no such safeguards provided to
+Digital Assets held in digital wallets by their providers or by regulators.
+ON THE MARKETS
+Morgan Stanley Wealth Management  26
+Due to the anonymity Digital Assets offer, they have known use in illegal activity, including drug dealing, money laundering, human
+trafﬁcking, sanction evasion and other forms of illegal commerce. Abuses could impact legitimate consumers and speculators; for
+instance, law enforcement agencies could shut down or restrict the use of platforms and exchanges, limiting or shutting off entirely the
+ability to use or trade Digital Asset products.
+Digital Assets may not have an established track record of credibility and trust. Further, any performance data relating to Digital Asset
+products may not be veriﬁable as pricing models are not uniform.
+Investors should be aware of the potentially increased risks of transacting in Digital Assets relating to the risks and considerations,
+including fraud, theft, and lack of legitimacy, and other aspects and qualities of Digital Assets, before transacting in such assets.
+The exchange rate of virtual currency products versus the USD historically has been very volatile and the exchange rate could
+drastically decline. For example, the exchange rate of certain Digital Assets versus the USD has in the past dropped more than 50% in a
+single day. Other Digital Assets may be affected by such volatility as well.
+Digital Asset exchanges have limited operating and performance histories and are not regulated with the same controls or customer
+protections available to more traditional exchanges transacting equity, debt, and other assets and securities. There is no assurance that
+a person/exchange who currently accepts a Digital Asset as payment will continue to do so in the future.
+The regulatory framework of Digital Assets is evolving, and in some cases is uncertain, and Digital Assets themselves may not be
+governed and protected by applicable securities regulators and securities laws, including, but not limited to, Securities Investor
+Protection Corporation coverage, or other regulatory regimes.
+Morgan Stanley Smith Barney LLC or its afﬁliates (collectively, “Morgan Stanley”) may currently, or in the future, offer or invest in
+Digital Asset products, services or platforms. The proprietary interests of Morgan Stanley may conﬂict with your interests.
+The foregoing list of considerations and risks are not and do not purport to be a complete enumeration or explanation of the risks
+involved in an investment in any product or fund investing or trading in Digital Assets.  
 The indices are unmanaged. An investor cannot invest directly in an index. They are shown for illustrative purposes only and do not represent
 the performance of any speciﬁc investment. The indices are not subject to expenses or fees and are often comprised of securities and other
 investment instruments the liquidity of which is not restricted. A particular investment product may consist of securities signiﬁcantly different
@@ -1384,8 +1777,6 @@ to change without notice
 Disclosures
 Morgan Stanley Wealth Management is the trade name of Morgan Stanley Smith Barney LLC, a registered broker-dealer in the United States.
 This material has been prepared for informational purposes only and is not an offer to buy or sell or a solicitation of any offer to buy or sell any
-ON THE MARKETS
-Morgan Stanley Wealth Management  21
 security or other ﬁnancial instrument or to participate in any trading strategy.  Past performance is not necessarily a guide to future
 performance. The author(s) (if any authors are noted) principally responsible for the preparation of this material receive compensation based
 upon various factors, including quality and accuracy of their work, ﬁrm revenues (including trading and capital markets revenues), client
@@ -1399,10 +1790,13 @@ information would contain material information not contained herein and to which
 on public information as of the speciﬁed date, and may be stale thereafter.  We have no obligation to tell you when information herein may
 change.  We make no representation or warranty with respect to the accuracy or completeness of this material.  Morgan Stanley Wealth
 Management has no obligation to provide updated information on the securities/instruments mentioned herein.
-The summary at the beginning of the report may have been generated with the assistance of artiﬁcial intelligence (AI).
+Certain images and/or content included in this report may have been generated or created, in whole or in part, using artiﬁcial intelligence (AI)
+technology.
 The securities/instruments discussed in this material may not be appropriate for all investors. The appropriateness of a particular investment or
 strategy will depend on an investor’s individual circumstances and objectives.  Morgan Stanley Wealth Management recommends that investors
 independently evaluate speciﬁc investments and strategies, and encourages investors to seek the advice of a ﬁnancial advisor. The value of and
+ON THE MARKETS
+Morgan Stanley Wealth Management  27
 income from investments may vary because of changes in interest rates, foreign exchange rates, default rates, prepayment rates,
 securities/instruments prices, market indexes, operational or ﬁnancial conditions of companies and other issuers or other factors. Estimates of
 future performance are based on assumptions that may not be realized. Actual events may differ from those assumed and changes to any
@@ -1441,6 +1835,6 @@ liability for any damages of any kind relating to such data.
 This material, or any portion thereof, may not be reprinted, sold or redistributed without the written consent of Morgan Stanley Smith Barney
 LLC.
 © 2026 Morgan Stanley Smith Barney LLC. Member SIPC.
-RSI1793741754418 11/2026
+RSI1796155997466 12/2026
 ON THE MARKETS
-Morgan Stanley Wealth Management  22
+Morgan Stanley Wealth Management  28
