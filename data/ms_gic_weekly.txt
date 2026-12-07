@@ -1,349 +1,324 @@
 INVESTMENT STRATEGY
-Key technicals broke last week, with the S&P 500 trading below its
-200-day moving average for just the third time since 2023. The two
-prior episodes—Liberation Day and the start of military action in Iran
-—were genuine shocks with material economic implications. While
-markets are behaving as if the US midterm elections, ouster of a high-
-proﬁle AI-ecosystem CEO and uptick in infrastructure outages
-constitute a similar shock, we disagree. We think markets have
-become victims of negative sentiment, as tighter ﬁnancial conditions,
-rebounding real rates and deleveraging are mistaken for something
-more fundamental. Speciﬁcally, the foundations of economic growth
-are broadening amid consumer resilience and market indicators of
-more-benign inﬂation. We also push back on fears of a Fed policy
-mistake. While a 50-basis-point hike in December would be a surprise,
-it would not be out of line with the consensus for tightening through
-2027. Liquidity- and earnings-related concerns are harder to dismiss,
-but they are natural outgrowths of the transition to the mid-to-late
-innings of the cycle. Looking beyond year-end volatility, we see
-opportunities to add to stocks and bonds, with the expectation that
-rotational extremes will rebalance toward quality large-cap growth
-and select tech names. Consider balancing active and passive US
-equity exposure, noting that we are buyers of hyperscalers, select
-software makers and power providers. Tax-sensitive ﬁxed income
-investors should add to municipals, while taxable accounts should
-maintain exposure to rates and IG credit, focusing on quality. We still
-like EM and Japan. Diversiﬁcation can also be provided by hedge
-funds, real assets, asset-backed lending in private credit and middle
-market buyouts in private equity.
-From a broad perspective, the S&P 500 Index has had difﬁculty making sustained
-progress since August, with violent sector rotations characterizing most of the
-range-bound churn. But the AI-centric sell-off from the Oct. 6 all-time high took an
-inauspicious technical turn last week when the benchmark broke below its 200-day
-moving average on plummeting breadth, leaving it at its lowest level since April and
-Cold Feet? Lisa Shalett Chief Investment Ofﬁcer
+Since Nov. 20, when equities troughed on capitulatory, AI-related
+stress, the market narrative has partially recentered around perceived
+Fed hawkishness and the monetary tightening path. Strong economic
+data and traditional reads on inﬂation well above the Fed’s 2% target
+suggest policy remains accommodative, while optimism about the AI-
+productivity dividend implies the neutral rate could reset higher. US
+Treasuries, meanwhile, have been repricing a hiking cycle since
+midsummer. But more hawkish Fed rhetoric amid tighter ﬁnancial
+conditions has investors worried we are headed for a policy mistake.
+We have some sympathy for this view. After all, in their speeches,
+policymakers have put little weight on disinﬂationary developments
+like plummeting energy prices and US dollar strength. They have also
+seemingly ignored more benign market-based inﬂation forecasts. That
+said, while the dissonance between “Fed speak” and market-based
+metrics may be disconcerting, both stocks and bonds are fairly pricing
+the most likely scenario: a further 75–100 basis points of hikes to
+around 4.6%. The Fed is doing what it should be doing—talking tough
+for credibility but looking in the rearview mirror. We see incoming
+data cooling, driving a ﬁrst quarter policy pivot, with the pause a key
+positive catalyst. We also expect solid 2027 returns for both stocks
+and bonds. Consider balancing active and passive US equity exposure
+as leadership evolves. Tax-sensitive ﬁxed income investors should add
+to municipals, while taxable accounts should maintain exposure to
+rates and IG credit, focusing on quality. We still like EM (Brazil, India,
+Mexico and China) and Japan. Diversiﬁcation can also be provided by
+hedge funds, real assets, asset-backed lending in private credit and
+middle market buyouts in private equity.
+US markets entered December on edge. While year-to-date returns remain solid,
+with the S&P 500 Index up 6.6%, and the median stock, represented by the equal-
+weighted index, up approximately 14%, November brought extreme volatility to the
+AI trade central to the bull market narrative. Over the past month, investors have
+moved beyond generic concerns about peaking AI-capex growth, decelerating
+Shadow Boxing Lisa Shalett Chief Investment Ofﬁcer
 Head of the Global Investment Ofﬁce
 Morgan Stanley Wealth Management
 Lisa.Shalett@morganstanley.com
 Upcoming Catalysts
-November 23
-S&P Global US Manufacturing PMI
-S&P Global US Services PMI
-November 24
-Conf. Board Consumer Conﬁdence Index
-Richmond Fed Manufacturing Survey
-November 25
-US durable goods orders
-US durable goods ex transportation
-US personal income
+December 08
+China exports
+NFIB Small Business Optimism Index
+US import prices
+US export prices
+December 09
+US existing home sales
+Japan PPI
+December 10
+US CPI
+US core CPI
 US initial jobless claims
 US continuing claims
-US core PCE Price Index
-November 27
-US wholesale inventories
-Global Investment Committee | November 23, 2026
+US real average weekly earnings
+Global Investment Committee | December 07, 2026
 The GIC Weekly
 Morgan Stanley Wealth Management is the trade name of Morgan Stanley Smith Barney LLC, a registered broker-dealer in the United States. This
 material has been prepared for informational purposes only and is not an offer to buy or sell or a solicitation of any offer to buy or sell any
 security or other ﬁnancial instrument or to participate in any trading strategy. Past performance is not necessarily a guide to future performance.
 Please refer to important information, disclosures and qualiﬁcations at the end of this material.
-down 11.9% from the high. For most of this equity bull
-market, which began in late 2022, technical breaks below the
-200-day moving average have been associated with big
-shocks carrying potentially regime-shifting implications—like
-Liberation Day in 2025 and the start of the Iran conﬂict
-earlier this year. Both those technical breaks proved to
-discount overly bearish scenarios and were ultimately
-overcome. Could the events of the past six weeks—pertaining
-in part to the midterm elections and ouster of an iconic CEO
-at the heart of the AI narrative—truly rise to the level of a
-geopolitical trade shock or a military conﬂict?
-While we understand the emotional shock, as we noted in
-The GIC Weekly of Nov. 16, “Big Picture Is ‘Broadening,’” the
-shift in sentiment seems overdone. Speciﬁcally, we pointed
-out that evidence for a growth scare in 2027 is just not
-apparent—either in the AI ecosystem or among the broader
-macro data. In fact, the extent of the market rotation in favor
-of defensive stocks over cyclicals has been more in line with
-an environment of recession fears than one characterized by
-recent highs in the Citi US Economic Surprise Index (see Chart
-of the Week). We asserted, rather, that recent developments
-are a healthy “tapping of the brakes” that reduces the
-probability of a boom/bust scenario, better ensures that
-supply and demand grow at manageable rates and elongates
-the cycle while decreasing pressures from inﬂation and credit-
-market indigestion. To wit, in the past week, events already
-catalyzed the tightening of US technology export controls,
-which could ultimately help US “compute” providers. (See the
-Nov. 19 Morgan Stanley & Co. Research report, “Export
-Controls & the DC Bottleneck: Investment Implications.”)
-While our view remains that the AI bull market is not over, to
-be vigilant, we must explore other potential sources of
-investor concern.
-Chief among additional hand-wringing topics have been
-inﬂation, hawkish Federal Reserve rhetoric and potential for a
-monetary-policy mistake. In fact, as the Fed’s latest meeting
-minutes conﬁrmed, policymaker commitment to the central
-bank’s 2% inﬂation target has intensiﬁed, and markets have
-been discounting nearly a 10% probability of a jumbo 50-
-basis-point hike at the December FOMC meeting. We don’t
-think equity investors should be spooked by this (the bond
-market certainly isn’t, given that the nominal two-year US
-Treasury yield was actually down on the week). Furthermore,
-a 50-basis-point move would not be wildly out of consensus.
-In fact, consensus recently reﬂected projections of 50 to 100
-basis points of tightening through December 2027, and the
-two-year Treasury yield has recently been discounting levels
-near the high end of that scenario.
-Financial conditions have already tightened to reﬂect live
-market pricing, while equity valuations have come in
-signiﬁcantly. On headline inﬂation itself, readings could easily
-peak by March 2027, as reﬂected in the one-year inﬂation
-swap, which has declined to 1.95%. Notably, oil has fallen
-more than 20% from autumn highs, and other major areas,
-like industrial metals and soft agricultural commodities, are
-down 12%–18%. US dollar strength, per the currency’s recent
-19-month high, will also add to disinﬂationary forces by
-reducing import-price pressures in the quarters ahead. As we
-note in Fixed Income Insight, the conﬂuence of falling
-commodity prices, lower inﬂation breakevens, a strong dollar
-and hawkish Fed policy do imply resurgent real rates; across
-the yield curve, however, they remain below their cycle highs,
-which were registered just as stocks peaked in early October.
-Weakness in gold conﬁrms ﬁrmer real rates but not the type
-of economic weakening that defensive stock outperformance
-connotes.
-Beyond ﬁnancial conditions themselves is the matter of how
-tightening is showing up in credit markets and whether there
-are any hints of a credit crisis. Here too, market dynamics are
-not especially provocative. Yield spreads for the lowest-rated
-CCC corporate debt are near their widest point of the cycle,
-given an average option-adjusted spread of around 1,125 basis
-points over equivalent-maturity Treasuries, and the CCC/BBB
-spread has continued to widen, as investment grade credit
-remains reasonably well contained. With all the tumult
-around neocloud ﬁnancing, however, related credit default
-swaps are pricing tighter spreads than two months ago, and
-high-quality investment grade debt has also been
-experiencing ﬁrmer pricing amid spread narrowing. With
-speculative assets like bitcoin down 33% from its September
-high, global liquidity does appear to be tightening; as such, it
-bears watching on a tactical basis.
-If there is a risk on which we are laser-focused, it is that
-pertaining to 2027 earnings achievability. The positive
-earnings-revision trend has been one of the most dominant of
-2026 and the most important factor supporting equity
-valuations. The bottom-up consensus calls for S&P 500
-earnings to grow by 15%–17% next year, to more than $425
-per share—a scenario that assumes another 250 basis points
-of operating margin expansion to an all-time high. If AI
-adoption costs and cybersecurity “ﬁxes” run over budget, with
-lagging productivity improvement, earnings disappointments
-could pop up, limiting next year’s earnings-driven gains.
-Bottom Line. Recent news events have understandably
-shaken risk appetites, as last week’s breakdown in market
-technicals potentially signaled a more structural regime
-shift, like those of Liberation Day and the Iran war, despite
-several constructive fundamentals. Unpacking scenarios that
-could potentially undermine the bull market—a growth
-scare, an inﬂation scare, a Fed policy mistake and a credit
-crisis—we are unconvinced. Not only is economic growth
-broadening, but events around the AI ecosystem represent
-an appropriate “tapping of the brakes.” Market-implied
-inﬂation measures are cooling amid a bear market in key
-THE GIC WEEKLY
-Please refer to important information, disclosures and qualiﬁcations at the end of this material. Morgan Stanley Wealth Management  2
-commodities. While driving a rebound in real rates, hawkish
-Fed rhetoric appears fully priced. And despite some stress
-among the lowest-quality names, credit generally remains
-well behaved. There are reasons to be vigilant regarding
-liquidity and earnings-revision momentum, but we think the
-sentiment-driven alarm is overdone. Healthy repricing and
-repositioning, especially as the bull market enters the mid to
-late innings, indicate a wringing out of complacency. Watch
-earnings revisions and breadth, which are critical at this
-stage of the cycle. Consider balancing active and passive US
-equity exposure, noting that we are buyers of hyperscalers,
-select software makers and power providers. Tax-sensitive
-ﬁxed income investors should add to municipals, while
-taxable accounts should maintain exposure to rates and IG
-credit, focusing on quality. We still like EM and Japan.
+proﬁt-growth rates and a slowing pace of earnings revisions.
+The issues that pushed the S&P 500 into correction territory
+and the tech sector into a bear market were more
+fundamental. Notably, they pertained largely to potential
+changes to the pace of “compute” and data center delivery,
+implications for AI-ecosystem ﬁnancing given investigations of
+an iconic tech CEO and cybersecurity challenges amid global
+AI adoption. All told, the market’s revaluation of US equities
+to a forward price/earnings ratio of 17 times as AA corporate
+yields sit well above the benchmark, suggests a decent
+amount of skepticism about 2027 earnings and cash-ﬂow
+forecasts. Since the Nov. 20 trough, however, stocks have
+bounced and volatility gauges have stabilized, with the CBOE
+Volatility Index (VIX) falling from 40 to 22 as AI-funding deals
+have continued apace. That said, attention has now partially
+shifted, with the unwinding of the fear trade into Treasuries
+pushing the two-year yield to 4.8% and the 10-year back
+above 5.0%. Along with an intensiﬁcation of hawkish Federal
+Reserve rhetoric, this has again raised the question of
+whether the central bank is headed toward another policy
+mistake.
+While we don’t think the Fed will overshoot the hiking
+scenario markets have recently been pricing—another 75 to
+100 basis points through December 2027, including a 25-
+basis-point increase this week—we understand the Fed’s
+posture (see Chart of the Week). The Warsh Fed is new and
+trying to establish its inﬂation-ﬁghting bona ﬁdes and
+independence from the White House while respecting the
+new chair’s preference to move away from forward guidance
+and toward a more data-driven and inherently more volatile
+rates backdrop. This marks a clear departure from the past
+three chairs, and one can sense the Fed governors’ desire to
+move on from the potential perceived errors of the prior
+“team transitory,” which was slow to react to post-COVID,
+inﬂation-inducing supply shocks and perhaps too quick to
+provide a “Fed put.”
+Furthermore, incoming data has been clear. The US economy,
+measured by GDP and its capital-investment and consumption
+components, is strong, with 6%–7% nominal growth, well
+above the past two decades’ average. Labor markets, near full
+employment, have looked stable, with participation rates
+increasing, unemployment claims low and the headline U-3
+rate at a modest 4.0%, while monthly job creation has
+generally been positive and above the estimated breakeven of
+approximately 50,000 per month in an economy with near-
+zero population growth. Most importantly, inﬂation readings
+have reaccelerated, with the Fed’s preferred core PCE gauge
+at 3.3% and the PCE deﬂator for GDP calculations at 3.8%.
+The rationale for the expected policy path is clearly
+supported and can be easily defended.
+The tougher debate is considering what else the Fed could be
+looking at that could change its policy path, given that factors
+impacting the inﬂation ﬁght seem to be changing in real time.
+Yes, the consumer appears to be strengthening on the margin,
+but wage gains remain sluggish and tailwinds from last year’s
+One Big Beautiful Bill Act are fading. While services inﬂation
+could reassert itself, it has behaved better lately. More
+critically, we see the case for increasing inﬂation weakening.
+First, there are ﬁnancial conditions. According to Morgan
+Stanley & Co.’s economics team, US dollar strength, a ﬂatter
+yield curve, weaker equities and wider credit spreads have
+likely reduced liquidity by the equivalent of around 50 basis
+points of rate hikes, potentially slowing economic growth in
+the year ahead. A second factor is commodity prices; notably,
+oil has dropped more than 20% since late October and
+futures suggest West Texas Intermediate crude could hold
+near its recent price of around $85 per barrel. Third, absent
+new tariffs, import prices are cooling amid a stronger dollar
+and a tapping of the brakes for semiconductors and memory
+chips. Fourth, housing is weakening and apartment rental
+prices are ﬁnally softening, having declined three consecutive
+months. Finally, a split government suggests limited capacity
+for inﬂationary ﬁscal follies.
+Bottom Line. During an intense period of AI-trade
+reexamination, which has materially reset asset prices,
+rhetoric from the Fed has concurrently raised anxiety about
+what it is willing to do to dampen inﬂation toward its 2%
+target, with investors adding a policy mistake to their wall of
+worry. While we agree that Fed speak disarmingly dismisses
+tighter ﬁnancial conditions, we are more sanguine about
+what will transpire. Our read of real-time inﬂation data
+suggests that the Fed should be able to avoid a misstep,
+with an inﬂection in pricing data likely to materialize by the
+end of the ﬁrst quarter. Oil prices are already down more
+than 20%, metals prices have fallen and US dollar strength
+is apt to reverse import-price inﬂation. Wider credit spreads
+and a ﬂatter yield curve are gradually cooling growth just as
+ﬁscal-stimulus tailwinds abate. Most constructively, markets
+have already given policymakers some room, discounting
+75–100 basis points of hikes over the coming year. We
+contemplate a policy pivot, apt to be positive for both stocks
+and bonds, by the end of March. Watch fed funds futures for
+the number of hikes discounted to again peak. Consider
+balancing active and passive US equity exposure as
+leadership evolves. Tax-sensitive ﬁxed income investors
+should add to municipals, while taxable accounts should
+maintain exposure to rates and IG credit, focusing on quality.
+We still like EM (Brazil, India, Mexico and China) and Japan.
 Diversiﬁcation can also be provided by hedge funds, real
 assets, asset-backed lending in private credit and middle
 market buyouts in private equity.
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
 THE GIC WEEKLY
-Please refer to important information, disclosures and qualiﬁcations at the end of this material. Morgan Stanley Wealth Management  3
-Source: Bloomberg as of Nov. 18, 2026
-Source: Bloomberg as of Nov. 18, 2026
-Chart of the Week: Markets Focused on “What If,” Not “What Is”
-Risk-off sentiment has gripped US equities as investors
-abandon a focus on economic fundamentals, which are
-strong, and give in to their fears. Fears seem to be coming
-from the direction of four different concerns: that
-election outcomes will slow the AI-related build-out; that
-the Nvidia investigations will spread to others; that
-infrastructure outages will change adoption curves; and
-that the Federal Reserve “put” during a market sell-off is
-gone. Investors have expressed their worries by dumping
-cyclical stocks in favor of defensives—an imbalance that
-seems extreme given the broad price damage. The S&P
-500’s price/forward earnings ratio is now below 17. 
-Fixed Income Insight: Strong Real Rates and US Dollar Have Silver Lining
-The recent rebound in real rates has catalyzed a further
-move in the US dollar, taking it to a 19-month high. The
-greater cost of capital reﬂects hawkish Federal Reserve
-policy. While we have noted that the Fed’s short-term
-rate hikes can’t solve supply shocks, dollar strength is
-contributing to softer commodity prices, which can feed
-disinﬂation in 2027. Consider that, since just before the
-elections, oil is down close to 20%, alongside key inputs
-for industrials and food products. This is a positive for
-consumers weighed down by affordability issues. 
-Market Factor Data Points (for the week ending Nov. 20, 2026)
+Please refer to important information, disclosures and qualiﬁcations at the end of this material. Morgan Stanley Wealth Management  2
+Source: Bloomberg as of Dec. 2, 2026 
+ 
+ 
+Source: Bloomberg as of Dec. 2, 2026
+Chart of the Week: Market Not Complacent Regarding a Hawkish Fed
+While AI-ecosystem headlines continue to stress markets,
+we are less concerned about a potential Fed policy
+mistake. We acknowledge that Fed rhetoric has lately
+been especially hawkish and that the central bank not
+ﬂinching amid equity volatility signals that the “Fed put” is
+likely dead under Chair Warsh. That said, if the Fed is
+data-dependent in its inﬂation ﬁght, we think its path will
+be well within the range of around three more hikes
+discounted by fed funds futures. Incoming, not lagging,
+data suggests inﬂation should start moving in the right
+direction by the end of the ﬁrst quarter. Oil prices have
+fallen roughly 20%, apartment rents are ﬁnally falling and
+November’s wage gains were modest. Plummeting prices
+for copper, strongly correlated with semiconductor chip
+pricing, could also be marginally positive, especially
+alongside a stronger US dollar, which eases import pressures.
+Fixed Income Insight: Market Volatility Hewing to History
+While the market volatility that has followed the Fed’s
+ﬁrst rate hike has felt unsettling, it is not extraordinary. In
+fact, most of the past 40 years’ hiking cycles have been
+characterized by 5% to 10% drawdowns within 60 to 100
+days of the ﬁrst tightening. By four months in, markets
+usually stabilize and end higher than their post-hike lows
+in the year ahead. With our expectation that this hiking
+cycle will be a 75-basis-point midcycle adjustment that
+will turn into a pause in the ﬁrst quarter of 2027, we are
+constructive regarding adding risk into the new year.
+Market Factor Data Points (for the week ending Dec. 4, 2026)
 Color coding shows how actual data compares with consensus estimates. Green implies better than expected, red implies worse than expected. Trend shows the
 one-period change between actual and prior reports. Source: Morgan Stanley Wealth Management GIC
 THE GIC WEEKLY
-Please refer to important information, disclosures and qualiﬁcations at the end of this material. Morgan Stanley Wealth Management  4
-MS & Co. EPS Forecasts Trail Consensus After 2026
-Source: FactSet, Morgan Stanley & Co. Research as of Nov. 16, 2026
-Earnings Surprises Well Below Post-2008 Average
-Source: Strategas as of Oct. 31, 2026
-Macro Factor Heat Map (as of Nov. 20, 2026)
-Note:  Text in a factor box denotes a color; for further explanation of the chart, see page 10. 
+Please refer to important information, disclosures and qualiﬁcations at the end of this material. Morgan Stanley Wealth Management  3
+Copper Posted Its Largest Monthly Drop Since 2011
+Source: Bloomberg as of Nov. 30, 2026
+The Broader Commodities Complex Has Faltered
+Source: Bloomberg as of Dec. 2, 2026
+Macro Factor Heat Map (as of Dec. 4, 2026)
+Note:  Text in a factor box denotes a color; for further explanation of the chart, see page 10; In Japan, Inﬂation and Deﬂation fell from Neutral to Risk Off due to
+Rising Inﬂation Momentum; In Europe, Earnings fell from Neutral to Risk Off due to Falling Earnings Surprises. 
 Source: Morgan Stanley Wealth Management GIC
-Charts in Focus: Unpacking the 2027 S&P 500 Outlook
-MS & Co.’s 2027 Year-End Base-Case Target Is 8,700
-Source: Bloomberg, Morgan Stanley & Co. Research as of Nov. 19, 2026
-Consensus EPS Estimates Continue to Trend Higher
-Source: Bloomberg as of Nov. 19, 2026
+Charts in Focus: Parsing Inﬂation Inputs
+Gasoline Prices Have Retreated From the Recent Peak
+Source: Bloomberg as of Dec. 1, 2026
+The Dollar Has Rebound Over the Past Three Months
+Source: Bloomberg as of Dec. 2, 2026
 THE GIC WEEKLY
-Please refer to important information, disclosures and qualiﬁcations at the end of this material. Morgan Stanley Wealth Management  5
+Please refer to important information, disclosures and qualiﬁcations at the end of this material. Morgan Stanley Wealth Management  4
 Short-Term Stock-Bond Indicator
 Note: Shading reﬂects the relative strength of each component signal on a percentile basis. The continuous color scale ranges from dark blue to dark gray, where
 blue indicates an Overweight stocks vs. bonds signal, white indicates a Neutral signal, and dark gray indicates an Underweight stocks vs. bonds signal. Signals are
 classiﬁed as Underweight for percentile readings between 0%–25%, Neutral between 25%–60%, and Overweight between 60%–100%. For additional detail on
 the Stock-Bond Indicator methodology, please refer to the primer, Stock-Bond Indicator: Rebuilding a Transparent, Adaptive Signal for Tactical Allocation. 
-Source: Morgan Stanley Wealth Management GIC, Morgan Stanley & Co., Haver Analytics, Bloomberg, FactSet as of Nov. 20, 2026
+Source: Morgan Stanley Wealth Management GIC, Morgan Stanley & Co., Haver Analytics, Bloomberg, FactSet as of Dec. 4, 2026
 THE GIC WEEKLY
-Please refer to important information, disclosures and qualiﬁcations at the end of this material. Morgan Stanley Wealth Management  6
-Asset Class Performance (as of Nov. 20, 2026)
-Note: Performance values calculated using USD. 1. As of October 30 2026. 2. Forward P/E using Next 12-month earnings 3. 20-year average as of October 30,
-2026. 4. Volatility and Correlation: August 31, 2006 – Present. 5. Volatility and Correlation: Jan. 31, 1998 – Present Hedged strategies consist of hedge funds and
-managed futures 6. Volatility and Correlation: Feb. 28, 1998 – Present. Standard deviation (volatility) is a measure of the dispersion of a set of data from its
-mean. 
+Please refer to important information, disclosures and qualiﬁcations at the end of this material. Morgan Stanley Wealth Management  5
+Asset Class Performance (as of Dec. 4, 2026)
+Note: Performance values calculated using USD. 1. As of Nov. 30 2026. 2. Forward P/E using Next 12-month earnings 3. 20-year average as of Nov. 30, 2026. 4.
+Volatility and Correlation: August 31, 2006 – Present. 5. Volatility and Correlation: Jan. 31, 1998 – Present Hedged strategies consist of hedge funds and managed
+futures 6. Volatility and Correlation: Feb. 28, 1998 – Present. Standard deviation (volatility) is a measure of the dispersion of a set of data from its mean. 
 Source: FactSet, Bloomberg, Morgan Stanley Wealth Management GIC
 THE GIC WEEKLY
-Please refer to important information, disclosures and qualiﬁcations at the end of this material. Morgan Stanley Wealth Management  7
+Please refer to important information, disclosures and qualiﬁcations at the end of this material. Morgan Stanley Wealth Management  6
 S&P 500 Earnings Estimates
-Source: FactSet, Morgan Stanley & Co. Research as of Nov. 20, 2026
+Source: FactSet, Morgan Stanley & Co. Research as of Dec. 4, 2026
 MS & Co. S&P 500 Price Target: Year-End 2027
-Source: FactSet, Morgan Stanley & Co. Research as of Nov. 20, 2026
-S&P 500 Sector Performance and Valuation (as of Nov. 20, 2026)
+Source: FactSet, Morgan Stanley & Co. Research as of Dec. 4, 2026
+S&P 500 Sector Performance and Valuation (as of Dec. 4, 2026)
 Source: Morgan Stanley & Co. Research
-Equity Market Relative Valuation (as of Nov. 20, 2026)
+Equity Market Relative Valuation (as of Dec. 4, 2026)
 Note: Dark blue, light blue and gray ﬁll denotes whether the group is relatively attractive, neutral or unattractive to other groups under the same metric. 
 Source: Bloomberg
 THE GIC WEEKLY
-Please refer to important information, disclosures and qualiﬁcations at the end of this material. Morgan Stanley Wealth Management  8
+Please refer to important information, disclosures and qualiﬁcations at the end of this material. Morgan Stanley Wealth Management  7
 Government Debt Monitor & Fixed Income Spread Dashboard
 Unless stated, indexes utilized are FTSE Broad Investment Grade, FTSE High Yield, and FTSE Global Indexes †Interest Rate Volatility measured by Merrill Lynch
 Option Volatility Estimate (MOVE) Index *MBS distills high grade agency-rated mortgage-backed securities, a substantial subsector of investment grade indexes.
 **OAS stands for Option-Adjusted Spread or spread over the Treasury. Grey diamond denotes current OAS; blue circle denotes two-year average. 
-Source: Bloomberg as of Nov. 20, 2026
+Source: Bloomberg as of Dec. 4, 2026
 Government Debt Monitor & Benchmark Returns
 *Global total returns reﬂect Citigroup 7- to 10-year bond indexes and Muni total returns reﬂect Bloomberg Municipal Bond Index Total Return 
-Source: Bloomberg as of Nov. 20, 2026
-Morgan Stanley & Co. Forecasts (as of Nov. 20, 2026)
+Source: Bloomberg as of Dec. 4, 2026
+Morgan Stanley & Co. Forecasts (as of Dec. 4, 2026)
 Source: Morgan Stanley & Co. Research
 THE GIC WEEKLY
-Please refer to important information, disclosures and qualiﬁcations at the end of this material. Morgan Stanley Wealth Management  9
+Please refer to important information, disclosures and qualiﬁcations at the end of this material. Morgan Stanley Wealth Management  8
 Tactical Asset Allocation Reasoning
-Global Equities Weight Relative to
-Model Benchmark
- 
+Global Equities
+Weight Relative to
+Model Benchmark  
 US Overweight
-The productivity-boom thesis catalyzed by the GenAI-capex build-out, along with aggressive ﬁscal
-and regulatory stimulus, has become very much consensus. Forecasts are ambitious and embed an
-expectation for cyclical broadening that takes "S&P 493" earnings growth from 6%–8% in 2025 to
-24%–26% in 2026. In a market that is already expensive, concentrated and complacent, this
-suggests the aperture for upside surprise is narrow, and markets are apt to be quite brittle in the
-face of exogenous shocks. With midterm-election-related policy already hitting a fever pitch,
-potential for these undiscounted events to occur is rising. Thus, while we are bullish (with MS &
-Co.'s 2Q2027 S&P 500 Index target at 8,300), we prefer stock-picking to simply owning the cap-
-weighted index. Favor ﬁnancials, health care, select industrials and energy.
-International Equities
-(Developed Markets) Underweight
+The productivity-boom thesis catalyzed by the AI-capex build-out and accompanied by
+aggressive ﬁscal and regulatory stimulus has very much become consensus. Forecasts are
+ambitious and embed an expectation for cyclical broadening that takes "S&P 493"
+earnings growth from 6%–8% in 2025 to 24%–26% in 2026. In a market that is already
+expensive, concentrated and complacent, this suggests the aperture for upside surprise is
+narrow, and markets are apt to be quite brittle in the face of exogenous shocks. Thus,
+while we are bullish (with MS & Co.'s 4Q2027 S&P 500 Index target at 8,700), we prefer
+stock-picking to simply owning the cap-weighted index. Favor ﬁnancials, health care,
+select industrials and energy.
+International
+Equities (Developed
+Markets)
+Underweight
 Fiscal stimulus, a response to the "America First" agenda, has helped to drive recent
-outperformance. This is creating rest-of-world (ROW) opportunities that may simultaneously
-enjoy monetary, ﬁscal and currency-related stimulus. The outlook is improving in Japan, as
-corporate restructuring occurs alongside a reﬂationary surge three decades in the making.
+outperformance. This is creating rest-of-world (ROW) opportunities that may
+simultaneously enjoy monetary, ﬁscal and currency-related stimulus. The outlook is
+improving in Japan, as corporate restructuring occurs alongside a reﬂationary surge three
+decades in the making.
 Emerging Markets Overweight
-The "new Monroe Doctrine" creates opportunities not only for pro-business political stability in
-Latin America, but also for direct investment. For Asia, strategic realignment opportunities
-continue to surface, as the US turns away and the US-China trade conﬂict has effectively reached
-a one-year truce, fostering opportunities. India remains a recommended secular growth long. The
-GIC reduced its overweight after a signiﬁcant rally in semiconductor names, which skewed index
-composition.
-Global Fixed Income Weight Relative to
-Model Benchmark
- 
-US Investment Grade Underweight
-The GIC maintains close-to-neutral views in investment grade. In the ﬁrst half of 2026, solid
-growth, supported by ﬁscal stimulus, and inﬂationary pressures supported a higher-for-longer
-interest rate environment. Should the Fed maintain a "hold" versus enacting a hike as its next
-move, investors could ﬁnd some value in IG. As a point of caution, we do anticipate a surge in IG
-corporate issuance, on the back of increasing capex and rising M&A deal activity. Given the
-picture, we recommend limited short-duration exposure and moving toward the “belly of the
-curve” to capture decent coupons with lower price volatility. We see the long end continuing to
-be plagued by structural imbalances that show up as widening term premiums.
-Opportunistic Fixed
-Income Market-Weight
-High yield is competing effectively, with better liquidity, greater transparency and more favorable
-credit quality than private credit. In ROW and emerging market debt, yields are decent, and there
-may be modest room for spread tightening, as economic growth improves.
-Alternative Investments Weight Relative to
-Model Benchmark
- 
+The "new Monroe Doctrine" creates opportunities not only for pro-business political
+stability in Latin America, but also for direct investment. For Asia, strategic realignment
+opportunities continue to surface, as the US turns away and the US-China trade conﬂict
+has effectively reached a one-year truce, fostering opportunities. India remains a
+recommended secular growth long. The GIC reduced its overweight after a signiﬁcant
+rally in semiconductor names, which skewed index composition.
+Global Fixed Income
+Weight Relative to
+Model Benchmark  
+US Investment
+Grade Underweight
+The GIC maintains close-to-neutral views in investment grade. In the ﬁrst half of 2026,
+solid growth, which was bolstered by ﬁscal stimulus, and inﬂationary pressures
+supported a higher-for-longer interest rate environment. As a point of caution, we do
+anticipate a surge in investment grade corporate issuance, on the back of increasing capex
+and rising M&A deal activity. Given the picture, we recommend limited short-duration
+exposure and moving toward the “belly of the curve” to capture decent coupons with
+lower price volatility. We see the long end continuing to reﬂect widening term premiums.
+Opportunistic 
+Fixed Income Market-Weight
+High yield is competing effectively, with better liquidity, greater transparency and more
+favorable credit quality than private credit. In ROW and emerging market debt, yields are
+decent. Spreads have widened from cycle tights but offer modest value at best.
+Alternative
+Investments
+Weight Relative to
+Model Benchmark  
 Real Assets Overweight
-We expect higher stock-bond correlations, which place a premium on the diversiﬁcation beneﬁts
-of investing in real assets. Nevertheless, with real interest rates positive and services inﬂation
-remaining quite sticky, we would need to be selective in adding to this asset class broadly. We are
-focused on industrial metals, energy infrastructure and interesting opportunities aimed at solving
-the residential housing shortage. 
+We expect higher stock-bond correlations, which place a premium on the diversiﬁcation
+beneﬁts of investing in real assets. Nevertheless, with real interest rates positive and
+services inﬂation remaining quite sticky, we would need to be selective in adding to this
+asset class broadly. We are focused on industrial metals, energy infrastructure and
+interesting opportunities aimed at solving the residential housing shortage.
 Hedged Strategies Overweight
-We added to equity hedged positions early in 2026, noting the pickup in idiosyncratic risk and
-rising stock level dispersion. The current environment appears constructive for hedge fund
-managers, who are frequently good stock-pickers and can use leverage and risk management to
-potentially amplify returns. We prefer very active and fundamental strategies, especially high-
-quality, low-beta, low-volatility and absolute return/market neutral strategies.
+We added to equity hedged positions early in 2026, noting the pickup in idiosyncratic risk
+and rising stock-level dispersion. The current environment appears constructive for hedge
+fund managers, who are frequently good stock-pickers and can use leverage and risk
+management to potentially amplify returns. We prefer very active and fundamental
+strategies, especially high-quality, low-beta, low-volatility and absolute return/market
+neutral strategies.
 Note: Opportunistic Fixed Income includes Inﬂation-Linked Securities, High Yield Fixed Income, International Fixed Income and Emerging Market Fixed Income. The
 GIC asset allocation models’ benchmarks do not include exposure to Opportunistic Fixed Income. Real Assets includes Real Estate/REITs, Commodities and Energy
 Infrastructure/MLPs. Hedged Strategies include Absolute Return Assets, Equity Hedge Assets and Equity Return Assets. 
-Source: Morgan Stanley Wealth Management GlC as of July 1, 2026
+Source: Morgan Stanley Wealth Management GlC as of Nov. 23, 2026
 THE GIC WEEKLY
-Please refer to important information, disclosures and qualiﬁcations at the end of this material. Morgan Stanley Wealth Management  10
+Please refer to important information, disclosures and qualiﬁcations at the end of this material. Morgan Stanley Wealth Management  9
 Macro Factor Heat Map Key
   Economic Growth Rates Inﬂation / Deﬂation Liquidity Sentiment and Risk Valuation Earnings Conclusion
 Dark Blue Economic growth robust Steep yield curve Low-moderate and rising inﬂation
@@ -468,7 +443,7 @@ score of all
 factors
 Source: Morgan Stanley Wealth Management GIC
 THE GIC WEEKLY
-Please refer to important information, disclosures and qualiﬁcations at the end of this material. Morgan Stanley Wealth Management  11
+Please refer to important information, disclosures and qualiﬁcations at the end of this material. Morgan Stanley Wealth Management  10
 Disclosure Section
 The Global Investment Committee (GIC) is a group of seasoned investment professionals from Morgan Stanley & Co. and Morgan Stanley
 Wealth Management who meet regularly to discuss the global economy and markets. The committee determines the investment outlook that
@@ -521,7 +496,7 @@ well as capital appreciation of its investments; this deferred tax liability is 
 performance could differ signiﬁcantly from the underlying assets even if the pre-tax performance is closely tracked.
 Investing in foreign markets entails greater risks than those normally associated with domestic markets, such as political, currency, economic
 THE GIC WEEKLY
-Morgan Stanley Wealth Management  12
+Morgan Stanley Wealth Management  11
 and market risks. Investing in currency involves additional special risks such as credit, interest rate ﬂuctuations, derivative investment risk, and
 domestic and foreign inﬂation rates, which can be volatile and may be less liquid than other securities and more sensitive to the effect of varied
 economic conditions. In addition, international investing entails greater risk, as well as greater potential rewards compared to U.S. investing.
@@ -587,7 +562,7 @@ the scheduled maturity date. The market value of debt instruments may ﬂuctuate
 less than the amount originally invested or the maturity value due to changes in market conditions or changes in the credit quality of the issuer.
 Bonds are subject to the credit risk of the issuer. This is the risk that the issuer might be unable to make interest and/or principal payments on
 THE GIC WEEKLY
-Morgan Stanley Wealth Management  13
+Morgan Stanley Wealth Management  12
 a timely basis. Bonds are also subject to reinvestment risk, which is the risk that principal and/or interest payments from a given investment
 may be reinvested at a lower interest rate. Bonds rated below investment grade may have speculative characteristics and present signiﬁcant
 risks beyond those of other securities, including greater credit risk and price volatility in the secondary market. Investors should be careful to
@@ -647,7 +622,7 @@ speculative and may result in a loss of the entire investment. Risks and cons
 Digital Assets have only been in existence for a short period of time and historical trading prices for Digital Assets have been highly volatile.
 The price of Digital Assets could decline rapidly, and investors could lose their entire investment.
 THE GIC WEEKLY
-Morgan Stanley Wealth Management  14
+Morgan Stanley Wealth Management  13
 Although any Digital Asset product and its service providers have in place signiﬁcant safeguards against loss, theft, destruction and
 inaccessibility, there is nonetheless a risk that some or all of a product’s Digital Asset could be permanently lost, stolen, destroyed or
 inaccessible by virtue of, among other things, the loss or theft of the “private keys” necessary to access a product’s Digital Asset.
@@ -705,7 +680,7 @@ The indices selected by Morgan Stanley Wealth Management to measure performance
 Stanley Smith Barney LLC retains the right to change representative indices at any time.
 Disclosures
 THE GIC WEEKLY
-Morgan Stanley Wealth Management  15
+Morgan Stanley Wealth Management  14
 Morgan Stanley Wealth Management is the trade name of Morgan Stanley Smith Barney LLC, a registered broker-dealer in the United States.
 This material has been prepared for informational purposes only and is not an offer to buy or sell or a solicitation of any offer to buy or sell any
 security or other ﬁnancial instrument or to participate in any trading strategy. Past performance is not necessarily a guide to future
@@ -759,6 +734,6 @@ Third-party data providers make no warranties or representations of any kind rel
 they provide and shall not have liability for any damages of any kind relating to such data. This material, or any portion thereof, may not be
 reprinted, sold or redistributed without the written consent of Morgan Stanley Smith Barney LLC.
 © 2026 Morgan Stanley Smith Barney LLC. Member SIPC.
-RSI1795364746037 11/2026
+RSI1796581624354 12/2026
 THE GIC WEEKLY
-Morgan Stanley Wealth Management  16
+Morgan Stanley Wealth Management  15
