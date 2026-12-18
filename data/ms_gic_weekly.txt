@@ -1,214 +1,219 @@
 INVESTMENT STRATEGY
-Since Nov. 20, when equities troughed on capitulatory, AI-related
-stress, the market narrative has partially recentered around perceived
-Fed hawkishness and the monetary tightening path. Strong economic
-data and traditional reads on inﬂation well above the Fed’s 2% target
-suggest policy remains accommodative, while optimism about the AI-
-productivity dividend implies the neutral rate could reset higher. US
-Treasuries, meanwhile, have been repricing a hiking cycle since
-midsummer. But more hawkish Fed rhetoric amid tighter ﬁnancial
-conditions has investors worried we are headed for a policy mistake.
-We have some sympathy for this view. After all, in their speeches,
-policymakers have put little weight on disinﬂationary developments
-like plummeting energy prices and US dollar strength. They have also
-seemingly ignored more benign market-based inﬂation forecasts. That
-said, while the dissonance between “Fed speak” and market-based
-metrics may be disconcerting, both stocks and bonds are fairly pricing
-the most likely scenario: a further 75–100 basis points of hikes to
-around 4.6%. The Fed is doing what it should be doing—talking tough
-for credibility but looking in the rearview mirror. We see incoming
-data cooling, driving a ﬁrst quarter policy pivot, with the pause a key
-positive catalyst. We also expect solid 2027 returns for both stocks
-and bonds. Consider balancing active and passive US equity exposure
-as leadership evolves. Tax-sensitive ﬁxed income investors should add
-to municipals, while taxable accounts should maintain exposure to
-rates and IG credit, focusing on quality. We still like EM (Brazil, India,
-Mexico and China) and Japan. Diversiﬁcation can also be provided by
+Markets continue to be dominated by narratives around two
+developments: the pace and impact of AI capex and adoption, and the
+path of inﬂation and potential Fed tightening. How AI delivers
+productivity dividends—via margin expansion, proﬁt growth and a
+dose of disinﬂation—sits at their intersection. That said, recent data
+suggests reasons for optimism. On the macroeconomic front, labor
+productivity has risen as unit labor costs have declined, while on the
+micro front, still-positive earnings revisions convey boardroom
+conﬁdence. But headlines and anecdotes from executives also suggest
+that AI adoption has contributed to outages and suspected “hacks,”
+implying that some 2027 tech spending is likely to be diverted to
+infrastructure-protection projects. This could foster proﬁt-growth
+headwinds, as higher tech spending potentially suppresses margins,
+spending mix temporarily shifts from new compute toward
+cybersecurity and the labor productivity dividend is potentially
+delayed. In fact, labor-intensive system “patches” could even expand
+the workforce, sustaining inﬂation. The GIC remains constructive
+overall, as these pressures are more likely to change the sequence of
+winners and losers than the cycle’s trajectory. Meanwhile, our
+hypervigilance on earnings execution argues for even greater focus on
+stock selection within tech and across sectors. Consider balancing
+active and passive US equity allocations via equal- and cap-weighted
+index exposure or by adding to active management. Tax-sensitive
+bond investors should add to municipals, while taxable accounts
+should maintain exposure to rates and IG credit, focusing on quality.
+We still like EM and Japan. Diversiﬁcation can also be provided by
 hedge funds, real assets, asset-backed lending in private credit and
 middle market buyouts in private equity.
-US markets entered December on edge. While year-to-date returns remain solid,
-with the S&P 500 Index up 6.6%, and the median stock, represented by the equal-
-weighted index, up approximately 14%, November brought extreme volatility to the
-AI trade central to the bull market narrative. Over the past month, investors have
-moved beyond generic concerns about peaking AI-capex growth, decelerating
-Shadow Boxing Lisa Shalett Chief Investment Ofﬁcer
+The equity market’s initial bounce off the pre-Thanksgiving low has featured limited
+follow-through, as the S&P 500 Index, at 7,066, remains at the low end of its
+trading range since mid-April and below its 200-day moving average. We have
+noted the healthy aspects of repricing—including the reintroduction of appropriate
+The AI Productivity Dividend Lisa Shalett Chief Investment Ofﬁcer
 Head of the Global Investment Ofﬁce
 Morgan Stanley Wealth Management
 Lisa.Shalett@morganstanley.com
 Upcoming Catalysts
-December 08
-China exports
-NFIB Small Business Optimism Index
+December 15
+Empire State Manufacturing Survey
+US core PPI
+December 16
+US retail sales
+US industrial production
+S&P Global US Manufacturing PMI
+December 17
 US import prices
-US export prices
-December 09
-US existing home sales
-Japan PPI
-December 10
-US CPI
-US core CPI
 US initial jobless claims
 US continuing claims
-US real average weekly earnings
-Global Investment Committee | December 07, 2026
+US building permits
+US pending home sales
+December 18
+US leading index
+Global Investment Committee | December 15, 2026
 The GIC Weekly
 Morgan Stanley Wealth Management is the trade name of Morgan Stanley Smith Barney LLC, a registered broker-dealer in the United States. This
 material has been prepared for informational purposes only and is not an offer to buy or sell or a solicitation of any offer to buy or sell any
 security or other ﬁnancial instrument or to participate in any trading strategy. Past performance is not necessarily a guide to future performance.
 Please refer to important information, disclosures and qualiﬁcations at the end of this material.
-proﬁt-growth rates and a slowing pace of earnings revisions.
-The issues that pushed the S&P 500 into correction territory
-and the tech sector into a bear market were more
-fundamental. Notably, they pertained largely to potential
-changes to the pace of “compute” and data center delivery,
-implications for AI-ecosystem ﬁnancing given investigations of
-an iconic tech CEO and cybersecurity challenges amid global
-AI adoption. All told, the market’s revaluation of US equities
-to a forward price/earnings ratio of 17 times as AA corporate
-yields sit well above the benchmark, suggests a decent
-amount of skepticism about 2027 earnings and cash-ﬂow
-forecasts. Since the Nov. 20 trough, however, stocks have
-bounced and volatility gauges have stabilized, with the CBOE
-Volatility Index (VIX) falling from 40 to 22 as AI-funding deals
-have continued apace. That said, attention has now partially
-shifted, with the unwinding of the fear trade into Treasuries
-pushing the two-year yield to 4.8% and the 10-year back
-above 5.0%. Along with an intensiﬁcation of hawkish Federal
-Reserve rhetoric, this has again raised the question of
-whether the central bank is headed toward another policy
-mistake.
-While we don’t think the Fed will overshoot the hiking
-scenario markets have recently been pricing—another 75 to
-100 basis points through December 2027, including a 25-
-basis-point increase this week—we understand the Fed’s
-posture (see Chart of the Week). The Warsh Fed is new and
-trying to establish its inﬂation-ﬁghting bona ﬁdes and
-independence from the White House while respecting the
-new chair’s preference to move away from forward guidance
-and toward a more data-driven and inherently more volatile
-rates backdrop. This marks a clear departure from the past
-three chairs, and one can sense the Fed governors’ desire to
-move on from the potential perceived errors of the prior
-“team transitory,” which was slow to react to post-COVID,
-inﬂation-inducing supply shocks and perhaps too quick to
-provide a “Fed put.”
-Furthermore, incoming data has been clear. The US economy,
-measured by GDP and its capital-investment and consumption
-components, is strong, with 6%–7% nominal growth, well
-above the past two decades’ average. Labor markets, near full
-employment, have looked stable, with participation rates
-increasing, unemployment claims low and the headline U-3
-rate at a modest 4.0%, while monthly job creation has
-generally been positive and above the estimated breakeven of
-approximately 50,000 per month in an economy with near-
-zero population growth. Most importantly, inﬂation readings
-have reaccelerated, with the Fed’s preferred core PCE gauge
-at 3.3% and the PCE deﬂator for GDP calculations at 3.8%.
-The rationale for the expected policy path is clearly
-supported and can be easily defended.
-The tougher debate is considering what else the Fed could be
-looking at that could change its policy path, given that factors
-impacting the inﬂation ﬁght seem to be changing in real time.
-Yes, the consumer appears to be strengthening on the margin,
-but wage gains remain sluggish and tailwinds from last year’s
-One Big Beautiful Bill Act are fading. While services inﬂation
-could reassert itself, it has behaved better lately. More
-critically, we see the case for increasing inﬂation weakening.
-First, there are ﬁnancial conditions. According to Morgan
-Stanley & Co.’s economics team, US dollar strength, a ﬂatter
-yield curve, weaker equities and wider credit spreads have
-likely reduced liquidity by the equivalent of around 50 basis
-points of rate hikes, potentially slowing economic growth in
-the year ahead. A second factor is commodity prices; notably,
-oil has dropped more than 20% since late October and
-futures suggest West Texas Intermediate crude could hold
-near its recent price of around $85 per barrel. Third, absent
-new tariffs, import prices are cooling amid a stronger dollar
-and a tapping of the brakes for semiconductors and memory
-chips. Fourth, housing is weakening and apartment rental
-prices are ﬁnally softening, having declined three consecutive
-months. Finally, a split government suggests limited capacity
-for inﬂationary ﬁscal follies.
-Bottom Line. During an intense period of AI-trade
-reexamination, which has materially reset asset prices,
-rhetoric from the Fed has concurrently raised anxiety about
-what it is willing to do to dampen inﬂation toward its 2%
-target, with investors adding a policy mistake to their wall of
-worry. While we agree that Fed speak disarmingly dismisses
-tighter ﬁnancial conditions, we are more sanguine about
-what will transpire. Our read of real-time inﬂation data
-suggests that the Fed should be able to avoid a misstep,
-with an inﬂection in pricing data likely to materialize by the
-end of the ﬁrst quarter. Oil prices are already down more
-than 20%, metals prices have fallen and US dollar strength
-is apt to reverse import-price inﬂation. Wider credit spreads
-and a ﬂatter yield curve are gradually cooling growth just as
-ﬁscal-stimulus tailwinds abate. Most constructively, markets
-have already given policymakers some room, discounting
-75–100 basis points of hikes over the coming year. We
-contemplate a policy pivot, apt to be positive for both stocks
-and bonds, by the end of March. Watch fed funds futures for
-the number of hikes discounted to again peak. Consider
-balancing active and passive US equity exposure as
-leadership evolves. Tax-sensitive ﬁxed income investors
-should add to municipals, while taxable accounts should
-maintain exposure to rates and IG credit, focusing on quality.
-We still like EM (Brazil, India, Mexico and China) and Japan.
+risk premiums and increase in stock-level differentiation. But
+for passive, cap-weighted index investors, who are up around
+3.2% this year amid extraordinary earnings growth of roughly
+28%, it has been frustrating, as the equal-weighted index has
+risen over 10%. At the heart of this divergence are the
+maturation of the business cycle and narratives around two
+major areas of controversy: the level and pace of AI capex and
+adoption, and the path of inﬂation and related monetary
+policy. Each has produced its share of drama—from worries
+about election impact on data center permitting, to concerns
+about AI-ecosystem funding and crackdowns on tech exports
+to China, to hawkish inﬂation rhetoric and evaporating
+forward guidance from the Federal Reserve. Still, investors
+remain directionally constructive on 2027, conﬁdent that the
+productivity dividend from AI adoption will begin to pay off
+and resolve the headwinds. Hope especially centers around
+AI-linked efﬁciencies supporting operating margins and proﬁt
+growth, while labor savings contribute to disinﬂation and
+ease pressure on the Fed to tighten further. Essentially, the
+consensus outlook for 15%–17% 2027 corporate proﬁt
+growth, accompanied by two more rate hikes by next
+December, rests at least in part on this hypothesis. So, what is
+our degree of conﬁdence in it?
+On one hand, there are reasons to be quite constructive on
+the AI productivity story. According to Morgan Stanley & Co.’s
+latest transcript analysis of AI adoption and diffusion, on a
+trailing 12-month basis, 44% of S&P 500 companies cited at
+least one quantiﬁable beneﬁt from AI adoption, up from 32%
+a year ago. The “MS Adopter” cohort is also ahead of the
+benchmark index average, with 49% of companies identiﬁed
+as adopters now citing quantiﬁable beneﬁts, up from 40%.
+“Productivity gain” remains the most frequently cited beneﬁt,
+referenced by 32% of companies, up from 25%. However,
+ﬁnancial impact (i.e., cost savings or revenue generation due
+to AI) has risen from 16% of companies to 26%. There is also
+evidence on the macro front. Nonfarm labor productivity was
+recently reported at 4.9% annualized, 2.5 times the average
+of the past 15 years, while unit labor costs registered a 2%
+annualized decline (see Chart of the Week). From the bottom-
+up, micro standpoint, earnings revisions are still positive.
+Projections for 2027 have ground higher, from $425 to
+around $428, suggesting ongoing boardroom optimism amid
+year-over-year proﬁt growth of 15% to 17%, with operating
+margins expanding to another all-time high, near 24%.
+Recent events and headlines about infrastructure
+vulnerabilities, however, suggest that cybersecurity risks may
+be accelerating at an unanticipated rate. These have included
+hacking episodes and announcements from the National
+Security Administration and industry leaders about the
+potential for AI tools to challenge existing encryption and
+cryptographic standards. As such, corporate executives may
+be facing greater demands on tech budgets and resources to
+address existential threats to private and proprietary data and
+systems. Given that, 2027 could see the AI productivity
+dividend delayed or deferred, threatening earnings forecasts.
+At a company level, challenges are likely to appear along at
+least three potential vectors—higher-than-anticipated tech
+spending, a temporary shift away from spending on new
+compute for automated workloads and toward cybersecurity
+and hardware, and higher-than-expected corporate labor
+expenses as legacy systems are patched. Regarding the latter
+point, labor-market tightening around risk-mitigation efforts
+could be inﬂationary—adding a monetary policy–related risk
+to factors suggesting caution.
+In aggregate, our constructive view for 2027 hasn’t changed,
+and we anticipate solid S&P 500 gains on the back of double-
+digit earnings growth. But the proﬁles for the winners and
+losers will continue to evolve. Based on recent events, for
+example, MS & Co. Research analysts suggest the odds of
+cybersecurity spending’s compound annual growth rate
+through 2028 rising from their base case of 23% to 33% have
+increased meaningfully. Under this scenario, cybersecurity as a
+percent of AI spend grows from approximately 1.5%–2.0% to
+around 4%, while crowding out of labor resources could delay
+as much as 25% of AI spend into 2029, elongating the cycle
+and delaying the AI productivity dividend.
+Bottom Line. Heading into 2027, we remain constructive on
+global equities and US bonds, given what we view as
+resilient growth, the likelihood that the Fed’s tightening
+cycle will end by the second quarter, AI-tech-transformation
+momentum and reasonable valuations. That said, a
+signiﬁcant portion of consensus 2027 S&P 500 earnings
+growth is premised on margin expansion and early-adopter
+harvesting of AI’s beneﬁts. While we see hints that
+productivity has accelerated—noting nonfarm productivity
+gains and lower unit labor costs—we are vigilant regarding
+the short-term potential for cybersecurity risks to delay the
+AI-related productivity dividend. Addressing them suggests a
+diversion of resources from efﬁciency initiatives to securing
+infrastructure. Such a scenario could imperil 2027 earnings
+growth and shift spending away from compute and toward
+cybersecurity and hardware. This underscores the
+importance of selectivity against a shifting backdrop where
+discerning winners from losers is increasingly important.
+Watch 2027 corporate guidance on margins and
+cybersecurity spending. Consider balancing active and
+passive US equity allocations via equal- and cap-weighted
+index exposure or by adding to active management. Tax-
+sensitive bond investors should add to municipals, while
+taxable accounts should maintain exposure to rates and IG
+credit, focusing on quality. We still like EM and Japan.
 Diversiﬁcation can also be provided by hedge funds, real
 assets, asset-backed lending in private credit and middle
 market buyouts in private equity.
 THE GIC WEEKLY
 Please refer to important information, disclosures and qualiﬁcations at the end of this material. Morgan Stanley Wealth Management  2
-Source: Bloomberg as of Dec. 2, 2026 
- 
- 
-Source: Bloomberg as of Dec. 2, 2026
-Chart of the Week: Market Not Complacent Regarding a Hawkish Fed
-While AI-ecosystem headlines continue to stress markets,
-we are less concerned about a potential Fed policy
-mistake. We acknowledge that Fed rhetoric has lately
-been especially hawkish and that the central bank not
-ﬂinching amid equity volatility signals that the “Fed put” is
-likely dead under Chair Warsh. That said, if the Fed is
-data-dependent in its inﬂation ﬁght, we think its path will
-be well within the range of around three more hikes
-discounted by fed funds futures. Incoming, not lagging,
-data suggests inﬂation should start moving in the right
-direction by the end of the ﬁrst quarter. Oil prices have
-fallen roughly 20%, apartment rents are ﬁnally falling and
-November’s wage gains were modest. Plummeting prices
-for copper, strongly correlated with semiconductor chip
-pricing, could also be marginally positive, especially
-alongside a stronger US dollar, which eases import pressures.
-Fixed Income Insight: Market Volatility Hewing to History
-While the market volatility that has followed the Fed’s
-ﬁrst rate hike has felt unsettling, it is not extraordinary. In
-fact, most of the past 40 years’ hiking cycles have been
-characterized by 5% to 10% drawdowns within 60 to 100
-days of the ﬁrst tightening. By four months in, markets
-usually stabilize and end higher than their post-hike lows
-in the year ahead. With our expectation that this hiking
-cycle will be a 75-basis-point midcycle adjustment that
-will turn into a pause in the ﬁrst quarter of 2027, we are
-constructive regarding adding risk into the new year.
-Market Factor Data Points (for the week ending Dec. 4, 2026)
+Note: Y-axis truncated to exclude COVID-19 era highs and lows. 
+Source: Bloomberg as of Sept. 30, 2026
+Source: Bloomberg and Baird Strategas as of Dec. 8, 2026
+Chart of the Week: Productivity Data Starting to Show Momentum
+As the AI trade enters adolescence and investors turn to
+AI-adopter results, many are questioning whether the “AI
+productivity dividend” is arriving. While corporate
+guidance has been sparse, the macro data has been
+encouraging, with the latest nonfarm labor productivity
+report registering a 4.9% annualized rate, 2.5 times the
+15- year average. Meanwhile, unit labor costs declined at a
+2% annualized rate, which would be a major tailwind for
+proﬁt margins and help to limit inﬂation if it holds. If
+historical analogies apply, it is also likely very early days.
+In the case of the internet boom, productivity gains didn’t
+appear in the data until years after related stocks peaked
+in 2002–2004. While we caution that cybersecurity
+priorities may mute or push out the productivity dividend
+in 2027, we believe it will ultimately materialize, supporting our constructive US equity stance.
+Fixed Income Insight: Tightening Financial Conditions Not About IG Credit
+Equity investors continue to grouse about tighter ﬁnancial
+conditions and the Federal Reserve’s hawkish bias
+regarding monetary policy. While it is indisputable that
+fed funds have risen 50 basis points since September, the
+tightening of ﬁnancial conditions since November has not
+stemmed from higher US Treasury yields or wider credit
+spreads. Rather, it has come from a material sell-off in
+equities, capital-markets deleveraging and a much
+stronger US dollar. As we have noted, US bond markets,
+especially Treasuries, have been pricing the Fed tightening
+cycle since midsummer. In fact, since last Wednesday’s
+Fed meeting, Treasury yields have declined, while the
+nominal yield for ﬁve-year BBB investment grade (IG)
+corporate bonds is approximately 5.7%, on average—in line with the average level since mid-September.
+Market Factor Data Points (for the week ending Dec. 11, 2026)
 Color coding shows how actual data compares with consensus estimates. Green implies better than expected, red implies worse than expected. Trend shows the
-one-period change between actual and prior reports. Source: Morgan Stanley Wealth Management GIC
+one-period change between actual and prior reports. Source: Morgan Stanley Wealth Management Global Investment Committee
 THE GIC WEEKLY
 Please refer to important information, disclosures and qualiﬁcations at the end of this material. Morgan Stanley Wealth Management  3
-Copper Posted Its Largest Monthly Drop Since 2011
-Source: Bloomberg as of Nov. 30, 2026
-The Broader Commodities Complex Has Faltered
-Source: Bloomberg as of Dec. 2, 2026
-Macro Factor Heat Map (as of Dec. 4, 2026)
-Note:  Text in a factor box denotes a color; for further explanation of the chart, see page 10; In Japan, Inﬂation and Deﬂation fell from Neutral to Risk Off due to
-Rising Inﬂation Momentum; In Europe, Earnings fell from Neutral to Risk Off due to Falling Earnings Surprises. 
+Labor Costs Cooling Despite Lower Unemployment
+Source: Bloomberg as of Dec. 8, 2026
+Consumer Inﬂation Outpacing Labor-Cost Growth
+Source: Bloomberg as of Oct. 31, 2026
+Macro Factor Heat Map (as of Dec. 11, 2026)
+Note: Text in a factor box denotes a color; for further explanation of the chart, see page 10. 
 Source: Morgan Stanley Wealth Management GIC
-Charts in Focus: Parsing Inﬂation Inputs
-Gasoline Prices Have Retreated From the Recent Peak
-Source: Bloomberg as of Dec. 1, 2026
-The Dollar Has Rebound Over the Past Three Months
-Source: Bloomberg as of Dec. 2, 2026
+Charts in Focus: Assessing Inﬂation and Productivity
+Jobless Spells Lengthening Despite Fewer Layoffs
+Source: Bloomberg as of Nov. 30, 2026
+AI-Exposed Sectors Lead Productivity Growth
+Source: Federal Reserve Bank of Dallas as of Nov. 30, 2026
 THE GIC WEEKLY
 Please refer to important information, disclosures and qualiﬁcations at the end of this material. Morgan Stanley Wealth Management  4
 Short-Term Stock-Bond Indicator
@@ -216,10 +221,10 @@ Note: Shading reﬂects the relative strength of each component signal on a perc
 blue indicates an Overweight stocks vs. bonds signal, white indicates a Neutral signal, and dark gray indicates an Underweight stocks vs. bonds signal. Signals are
 classiﬁed as Underweight for percentile readings between 0%–25%, Neutral between 25%–60%, and Overweight between 60%–100%. For additional detail on
 the Stock-Bond Indicator methodology, please refer to the primer, Stock-Bond Indicator: Rebuilding a Transparent, Adaptive Signal for Tactical Allocation. 
-Source: Morgan Stanley Wealth Management GIC, Morgan Stanley & Co., Haver Analytics, Bloomberg, FactSet as of Dec. 4, 2026
+Source: Morgan Stanley Wealth Management GIC, Morgan Stanley & Co., Haver Analytics, Bloomberg, FactSet as of Dec. 11, 2026
 THE GIC WEEKLY
 Please refer to important information, disclosures and qualiﬁcations at the end of this material. Morgan Stanley Wealth Management  5
-Asset Class Performance (as of Dec. 4, 2026)
+Asset Class Performance (as of Dec. 11, 2026)
 Note: Performance values calculated using USD. 1. As of Nov. 30 2026. 2. Forward P/E using Next 12-month earnings 3. 20-year average as of Nov. 30, 2026. 4.
 Volatility and Correlation: August 31, 2006 – Present. 5. Volatility and Correlation: Jan. 31, 1998 – Present Hedged strategies consist of hedge funds and managed
 futures 6. Volatility and Correlation: Feb. 28, 1998 – Present. Standard deviation (volatility) is a measure of the dispersion of a set of data from its mean. 
@@ -227,12 +232,12 @@ Source: FactSet, Bloomberg, Morgan Stanley Wealth Management GIC
 THE GIC WEEKLY
 Please refer to important information, disclosures and qualiﬁcations at the end of this material. Morgan Stanley Wealth Management  6
 S&P 500 Earnings Estimates
-Source: FactSet, Morgan Stanley & Co. Research as of Dec. 4, 2026
+Source: FactSet, Morgan Stanley & Co. Research as of Dec. 11, 2026
 MS & Co. S&P 500 Price Target: Year-End 2027
-Source: FactSet, Morgan Stanley & Co. Research as of Dec. 4, 2026
-S&P 500 Sector Performance and Valuation (as of Dec. 4, 2026)
+Source: FactSet, Morgan Stanley & Co. Research as of Dec. 11, 2026
+S&P 500 Sector Performance and Valuation (as of Dec. 11, 2026)
 Source: Morgan Stanley & Co. Research
-Equity Market Relative Valuation (as of Dec. 4, 2026)
+Equity Market Relative Valuation (as of Dec. 11, 2026)
 Note: Dark blue, light blue and gray ﬁll denotes whether the group is relatively attractive, neutral or unattractive to other groups under the same metric. 
 Source: Bloomberg
 THE GIC WEEKLY
@@ -241,11 +246,11 @@ Government Debt Monitor & Fixed Income Spread Dashboard
 Unless stated, indexes utilized are FTSE Broad Investment Grade, FTSE High Yield, and FTSE Global Indexes †Interest Rate Volatility measured by Merrill Lynch
 Option Volatility Estimate (MOVE) Index *MBS distills high grade agency-rated mortgage-backed securities, a substantial subsector of investment grade indexes.
 **OAS stands for Option-Adjusted Spread or spread over the Treasury. Grey diamond denotes current OAS; blue circle denotes two-year average. 
-Source: Bloomberg as of Dec. 4, 2026
+Source: Bloomberg as of Dec. 11, 2026
 Government Debt Monitor & Benchmark Returns
 *Global total returns reﬂect Citigroup 7- to 10-year bond indexes and Muni total returns reﬂect Bloomberg Municipal Bond Index Total Return 
-Source: Bloomberg as of Dec. 4, 2026
-Morgan Stanley & Co. Forecasts (as of Dec. 4, 2026)
+Source: Bloomberg as of Dec. 11, 2026
+Morgan Stanley & Co. Forecasts (as of Dec. 11, 2026)
 Source: Morgan Stanley & Co. Research
 THE GIC WEEKLY
 Please refer to important information, disclosures and qualiﬁcations at the end of this material. Morgan Stanley Wealth Management  8
@@ -678,9 +683,10 @@ investment instruments the liquidity of which is not restricted. A particular in
 than those in any index referred to herein. Comparing an investment to a particular index may be of limited use.
 The indices selected by Morgan Stanley Wealth Management to measure performance are representative of broad asset classes. Morgan
 Stanley Smith Barney LLC retains the right to change representative indices at any time.
-Disclosures
+ 
 THE GIC WEEKLY
 Morgan Stanley Wealth Management  14
+Disclosures
 Morgan Stanley Wealth Management is the trade name of Morgan Stanley Smith Barney LLC, a registered broker-dealer in the United States.
 This material has been prepared for informational purposes only and is not an offer to buy or sell or a solicitation of any offer to buy or sell any
 security or other ﬁnancial instrument or to participate in any trading strategy. Past performance is not necessarily a guide to future
@@ -734,6 +740,6 @@ Third-party data providers make no warranties or representations of any kind rel
 they provide and shall not have liability for any damages of any kind relating to such data. This material, or any portion thereof, may not be
 reprinted, sold or redistributed without the written consent of Morgan Stanley Smith Barney LLC.
 © 2026 Morgan Stanley Smith Barney LLC. Member SIPC.
-RSI1796581624354 12/2026
+RSI1797347763742 12/2026
 THE GIC WEEKLY
 Morgan Stanley Wealth Management  15
