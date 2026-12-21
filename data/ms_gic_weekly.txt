@@ -1,259 +1,125 @@
 INVESTMENT STRATEGY
-Markets continue to be dominated by narratives around two
-developments: the pace and impact of AI capex and adoption, and the
-path of inﬂation and potential Fed tightening. How AI delivers
-productivity dividends—via margin expansion, proﬁt growth and a
-dose of disinﬂation—sits at their intersection. That said, recent data
-suggests reasons for optimism. On the macroeconomic front, labor
-productivity has risen as unit labor costs have declined, while on the
-micro front, still-positive earnings revisions convey boardroom
-conﬁdence. But headlines and anecdotes from executives also suggest
-that AI adoption has contributed to outages and suspected “hacks,”
-implying that some 2027 tech spending is likely to be diverted to
-infrastructure-protection projects. This could foster proﬁt-growth
-headwinds, as higher tech spending potentially suppresses margins,
-spending mix temporarily shifts from new compute toward
-cybersecurity and the labor productivity dividend is potentially
-delayed. In fact, labor-intensive system “patches” could even expand
-the workforce, sustaining inﬂation. The GIC remains constructive
-overall, as these pressures are more likely to change the sequence of
-winners and losers than the cycle’s trajectory. Meanwhile, our
-hypervigilance on earnings execution argues for even greater focus on
-stock selection within tech and across sectors. Consider balancing
-active and passive US equity allocations via equal- and cap-weighted
-index exposure or by adding to active management. Tax-sensitive
-bond investors should add to municipals, while taxable accounts
-should maintain exposure to rates and IG credit, focusing on quality.
-We still like EM and Japan. Diversiﬁcation can also be provided by
-hedge funds, real assets, asset-backed lending in private credit and
-middle market buyouts in private equity.
-The equity market’s initial bounce off the pre-Thanksgiving low has featured limited
-follow-through, as the S&P 500 Index, at 7,066, remains at the low end of its
-trading range since mid-April and below its 200-day moving average. We have
-noted the healthy aspects of repricing—including the reintroduction of appropriate
-The AI Productivity Dividend Lisa Shalett Chief Investment Ofﬁcer
+The next issue of The GIC Weekly will be published on Tuesday, Jan. 5, 2027.
+For the GIC’s latest thinking and portfolio investment advice, please see the Dec. 18
+report, “What Investors Are Asking: Answers to the Week's Top FAQs,” and
+December’s Monthly Perspectives webcast and slides.
+Wishing everyone a joyous and peaceful holiday season.
+Lisa Shalett
+Chief Investment Ofﬁcer
 Head of the Global Investment Ofﬁce
 Morgan Stanley Wealth Management
 Lisa.Shalett@morganstanley.com
 Upcoming Catalysts
-December 15
-Empire State Manufacturing Survey
-US core PPI
-December 16
-US retail sales
-US industrial production
-S&P Global US Manufacturing PMI
-December 17
-US import prices
+December 22
+Conf. Board Consumer Conﬁdence Index
+Richmond Fed Manufacturing Survey
+December 23
+US GDP
+US durable goods orders
+US personal income
+US PCE
+US core PCE
+US personal spending
+US new home sales
+December 24
 US initial jobless claims
 US continuing claims
-US building permits
-US pending home sales
-December 18
-US leading index
-Global Investment Committee | December 15, 2026
+Global Investment Committee | December 21, 2026
 The GIC Weekly
 Morgan Stanley Wealth Management is the trade name of Morgan Stanley Smith Barney LLC, a registered broker-dealer in the United States. This
 material has been prepared for informational purposes only and is not an offer to buy or sell or a solicitation of any offer to buy or sell any
 security or other ﬁnancial instrument or to participate in any trading strategy. Past performance is not necessarily a guide to future performance.
 Please refer to important information, disclosures and qualiﬁcations at the end of this material.
-risk premiums and increase in stock-level differentiation. But
-for passive, cap-weighted index investors, who are up around
-3.2% this year amid extraordinary earnings growth of roughly
-28%, it has been frustrating, as the equal-weighted index has
-risen over 10%. At the heart of this divergence are the
-maturation of the business cycle and narratives around two
-major areas of controversy: the level and pace of AI capex and
-adoption, and the path of inﬂation and related monetary
-policy. Each has produced its share of drama—from worries
-about election impact on data center permitting, to concerns
-about AI-ecosystem funding and crackdowns on tech exports
-to China, to hawkish inﬂation rhetoric and evaporating
-forward guidance from the Federal Reserve. Still, investors
-remain directionally constructive on 2027, conﬁdent that the
-productivity dividend from AI adoption will begin to pay off
-and resolve the headwinds. Hope especially centers around
-AI-linked efﬁciencies supporting operating margins and proﬁt
-growth, while labor savings contribute to disinﬂation and
-ease pressure on the Fed to tighten further. Essentially, the
-consensus outlook for 15%–17% 2027 corporate proﬁt
-growth, accompanied by two more rate hikes by next
-December, rests at least in part on this hypothesis. So, what is
-our degree of conﬁdence in it?
-On one hand, there are reasons to be quite constructive on
-the AI productivity story. According to Morgan Stanley & Co.’s
-latest transcript analysis of AI adoption and diffusion, on a
-trailing 12-month basis, 44% of S&P 500 companies cited at
-least one quantiﬁable beneﬁt from AI adoption, up from 32%
-a year ago. The “MS Adopter” cohort is also ahead of the
-benchmark index average, with 49% of companies identiﬁed
-as adopters now citing quantiﬁable beneﬁts, up from 40%.
-“Productivity gain” remains the most frequently cited beneﬁt,
-referenced by 32% of companies, up from 25%. However,
-ﬁnancial impact (i.e., cost savings or revenue generation due
-to AI) has risen from 16% of companies to 26%. There is also
-evidence on the macro front. Nonfarm labor productivity was
-recently reported at 4.9% annualized, 2.5 times the average
-of the past 15 years, while unit labor costs registered a 2%
-annualized decline (see Chart of the Week). From the bottom-
-up, micro standpoint, earnings revisions are still positive.
-Projections for 2027 have ground higher, from $425 to
-around $428, suggesting ongoing boardroom optimism amid
-year-over-year proﬁt growth of 15% to 17%, with operating
-margins expanding to another all-time high, near 24%.
-Recent events and headlines about infrastructure
-vulnerabilities, however, suggest that cybersecurity risks may
-be accelerating at an unanticipated rate. These have included
-hacking episodes and announcements from the National
-Security Administration and industry leaders about the
-potential for AI tools to challenge existing encryption and
-cryptographic standards. As such, corporate executives may
-be facing greater demands on tech budgets and resources to
-address existential threats to private and proprietary data and
-systems. Given that, 2027 could see the AI productivity
-dividend delayed or deferred, threatening earnings forecasts.
-At a company level, challenges are likely to appear along at
-least three potential vectors—higher-than-anticipated tech
-spending, a temporary shift away from spending on new
-compute for automated workloads and toward cybersecurity
-and hardware, and higher-than-expected corporate labor
-expenses as legacy systems are patched. Regarding the latter
-point, labor-market tightening around risk-mitigation efforts
-could be inﬂationary—adding a monetary policy–related risk
-to factors suggesting caution.
-In aggregate, our constructive view for 2027 hasn’t changed,
-and we anticipate solid S&P 500 gains on the back of double-
-digit earnings growth. But the proﬁles for the winners and
-losers will continue to evolve. Based on recent events, for
-example, MS & Co. Research analysts suggest the odds of
-cybersecurity spending’s compound annual growth rate
-through 2028 rising from their base case of 23% to 33% have
-increased meaningfully. Under this scenario, cybersecurity as a
-percent of AI spend grows from approximately 1.5%–2.0% to
-around 4%, while crowding out of labor resources could delay
-as much as 25% of AI spend into 2029, elongating the cycle
-and delaying the AI productivity dividend.
-Bottom Line. Heading into 2027, we remain constructive on
-global equities and US bonds, given what we view as
-resilient growth, the likelihood that the Fed’s tightening
-cycle will end by the second quarter, AI-tech-transformation
-momentum and reasonable valuations. That said, a
-signiﬁcant portion of consensus 2027 S&P 500 earnings
-growth is premised on margin expansion and early-adopter
-harvesting of AI’s beneﬁts. While we see hints that
-productivity has accelerated—noting nonfarm productivity
-gains and lower unit labor costs—we are vigilant regarding
-the short-term potential for cybersecurity risks to delay the
-AI-related productivity dividend. Addressing them suggests a
-diversion of resources from efﬁciency initiatives to securing
-infrastructure. Such a scenario could imperil 2027 earnings
-growth and shift spending away from compute and toward
-cybersecurity and hardware. This underscores the
-importance of selectivity against a shifting backdrop where
-discerning winners from losers is increasingly important.
-Watch 2027 corporate guidance on margins and
-cybersecurity spending. Consider balancing active and
-passive US equity allocations via equal- and cap-weighted
-index exposure or by adding to active management. Tax-
-sensitive bond investors should add to municipals, while
-taxable accounts should maintain exposure to rates and IG
-credit, focusing on quality. We still like EM and Japan.
-Diversiﬁcation can also be provided by hedge funds, real
-assets, asset-backed lending in private credit and middle
-market buyouts in private equity.
-THE GIC WEEKLY
-Please refer to important information, disclosures and qualiﬁcations at the end of this material. Morgan Stanley Wealth Management  2
-Note: Y-axis truncated to exclude COVID-19 era highs and lows. 
-Source: Bloomberg as of Sept. 30, 2026
-Source: Bloomberg and Baird Strategas as of Dec. 8, 2026
-Chart of the Week: Productivity Data Starting to Show Momentum
-As the AI trade enters adolescence and investors turn to
-AI-adopter results, many are questioning whether the “AI
-productivity dividend” is arriving. While corporate
-guidance has been sparse, the macro data has been
-encouraging, with the latest nonfarm labor productivity
-report registering a 4.9% annualized rate, 2.5 times the
-15- year average. Meanwhile, unit labor costs declined at a
-2% annualized rate, which would be a major tailwind for
-proﬁt margins and help to limit inﬂation if it holds. If
-historical analogies apply, it is also likely very early days.
-In the case of the internet boom, productivity gains didn’t
-appear in the data until years after related stocks peaked
-in 2002–2004. While we caution that cybersecurity
-priorities may mute or push out the productivity dividend
-in 2027, we believe it will ultimately materialize, supporting our constructive US equity stance.
-Fixed Income Insight: Tightening Financial Conditions Not About IG Credit
-Equity investors continue to grouse about tighter ﬁnancial
-conditions and the Federal Reserve’s hawkish bias
-regarding monetary policy. While it is indisputable that
-fed funds have risen 50 basis points since September, the
-tightening of ﬁnancial conditions since November has not
-stemmed from higher US Treasury yields or wider credit
-spreads. Rather, it has come from a material sell-off in
-equities, capital-markets deleveraging and a much
-stronger US dollar. As we have noted, US bond markets,
-especially Treasuries, have been pricing the Fed tightening
-cycle since midsummer. In fact, since last Wednesday’s
-Fed meeting, Treasury yields have declined, while the
-nominal yield for ﬁve-year BBB investment grade (IG)
-corporate bonds is approximately 5.7%, on average—in line with the average level since mid-September.
-Market Factor Data Points (for the week ending Dec. 11, 2026)
+Source: Bloomberg as of Dec. 16, 2026
+Source: Bloomberg as of Oct. 31, 2026
+Chart of the Week: Bond Market Reading the Fundamentals
+One complication for investors of late has been the
+seeming disconnect between hawkish Federal Reserve
+rhetoric and bond market pricing of fundamentals. All
+year, we have felt strongly that the bond market has led
+the narrative, with the nominal 10-year US Treasury yield
+surging amid the third quarter’s peak GDP growth,
+correctly discounting the economy. Recently, nominal
+rates have been easing, underpinned by a meltdown in
+inﬂation “breakevens,” seemingly coinciding with
+developments among gauges like the Atlanta Fed’s
+GDPNow, which signals cooling growth ahead. If these
+indicators are accurate, there is a decent probability that
+inﬂation headwinds—at least those linked to strong
+demand—will also ease, supporting a ﬁrst quarter pause and an end to the Fed’s tightening cycle.
+Fixed Income Insight: The Inﬂation Debate
+Investors have been concerned that the Federal Reserve is
+headed toward a potential policy mistake, hiking into
+what could be a slowdown. According to many
+economists and observers, key leading inﬂation indicators
+—commodities prices, the US dollar’s positive impact on
+imports, and slowing rent and wage growth—point to
+improvement ahead. It may feel more complicated for the
+Warsh Fed, however, as it has doubled down with regard
+to core personal consumption expenditures (PCE) metrics,
+which have diverged sharply from CPI data. Chair Warsh
+has also focused on breadth, measuring the share of
+goods and services trending over 3% inﬂation, which has
+risen to 70%. Importantly, the market seems to have
+priced the most likely outcome on inﬂation, and the GIC is more constructive regarding the view that we have reached peak
+hawkishness and will see inﬂation cooling by the end of the ﬁrst quarter of 2027.
+Market Factor Data Points (for the week ending Dec. 18, 2026)
 Color coding shows how actual data compares with consensus estimates. Green implies better than expected, red implies worse than expected. Trend shows the
 one-period change between actual and prior reports. Source: Morgan Stanley Wealth Management Global Investment Committee
 THE GIC WEEKLY
-Please refer to important information, disclosures and qualiﬁcations at the end of this material. Morgan Stanley Wealth Management  3
-Labor Costs Cooling Despite Lower Unemployment
-Source: Bloomberg as of Dec. 8, 2026
-Consumer Inﬂation Outpacing Labor-Cost Growth
-Source: Bloomberg as of Oct. 31, 2026
-Macro Factor Heat Map (as of Dec. 11, 2026)
-Note: Text in a factor box denotes a color; for further explanation of the chart, see page 10. 
+Please refer to important information, disclosures and qualiﬁcations at the end of this material. Morgan Stanley Wealth Management  2
+Neocloud Names Have Slid Since August
+Source: Bloomberg as of Dec. 17, 2026
+Value Outperforming Growth by Most Since 2000
+Source: Bloomberg as of Dec. 17, 2026
+Macro Factor Heat Map (as of Dec. 18, 2026)
+Note: Text in a factor box denotes a color; for further explanation of the chart, see page 9. 
 Source: Morgan Stanley Wealth Management GIC
-Charts in Focus: Assessing Inﬂation and Productivity
-Jobless Spells Lengthening Despite Fewer Layoffs
-Source: Bloomberg as of Nov. 30, 2026
-AI-Exposed Sectors Lead Productivity Growth
-Source: Federal Reserve Bank of Dallas as of Nov. 30, 2026
+Charts in Focus: Mapping the 2026 Winners and Losers
+Cybersecurity Leading as Bitcoin Lags
+Source: Bloomberg as of Dec. 17, 2026
+Commodities Complex Leading 2026 Performance
+Source: Bloomberg as of Dec. 17, 2026
 THE GIC WEEKLY
-Please refer to important information, disclosures and qualiﬁcations at the end of this material. Morgan Stanley Wealth Management  4
+Please refer to important information, disclosures and qualiﬁcations at the end of this material. Morgan Stanley Wealth Management  3
 Short-Term Stock-Bond Indicator
 Note: Shading reﬂects the relative strength of each component signal on a percentile basis. The continuous color scale ranges from dark blue to dark gray, where
 blue indicates an Overweight stocks vs. bonds signal, white indicates a Neutral signal, and dark gray indicates an Underweight stocks vs. bonds signal. Signals are
 classiﬁed as Underweight for percentile readings between 0%–25%, Neutral between 25%–60%, and Overweight between 60%–100%. For additional detail on
 the Stock-Bond Indicator methodology, please refer to the primer, Stock-Bond Indicator: Rebuilding a Transparent, Adaptive Signal for Tactical Allocation. 
-Source: Morgan Stanley Wealth Management GIC, Morgan Stanley & Co., Haver Analytics, Bloomberg, FactSet as of Dec. 11, 2026
+Source: Morgan Stanley Wealth Management GIC, Morgan Stanley & Co., Haver Analytics, Bloomberg, FactSet as of Dec. 18, 2026
 THE GIC WEEKLY
-Please refer to important information, disclosures and qualiﬁcations at the end of this material. Morgan Stanley Wealth Management  5
-Asset Class Performance (as of Dec. 11, 2026)
+Please refer to important information, disclosures and qualiﬁcations at the end of this material. Morgan Stanley Wealth Management  4
+Asset Class Performance (as of Dec. 18, 2026)
 Note: Performance values calculated using USD. 1. As of Nov. 30 2026. 2. Forward P/E using Next 12-month earnings 3. 20-year average as of Nov. 30, 2026. 4.
 Volatility and Correlation: August 31, 2006 – Present. 5. Volatility and Correlation: Jan. 31, 1998 – Present Hedged strategies consist of hedge funds and managed
 futures 6. Volatility and Correlation: Feb. 28, 1998 – Present. Standard deviation (volatility) is a measure of the dispersion of a set of data from its mean. 
 Source: FactSet, Bloomberg, Morgan Stanley Wealth Management GIC
 THE GIC WEEKLY
-Please refer to important information, disclosures and qualiﬁcations at the end of this material. Morgan Stanley Wealth Management  6
+Please refer to important information, disclosures and qualiﬁcations at the end of this material. Morgan Stanley Wealth Management  5
 S&P 500 Earnings Estimates
-Source: FactSet, Morgan Stanley & Co. Research as of Dec. 11, 2026
+Source: FactSet, Morgan Stanley & Co. Research as of Dec. 18, 2026
 MS & Co. S&P 500 Price Target: Year-End 2027
-Source: FactSet, Morgan Stanley & Co. Research as of Dec. 11, 2026
-S&P 500 Sector Performance and Valuation (as of Dec. 11, 2026)
+Source: FactSet, Morgan Stanley & Co. Research as of Dec. 18, 2026
+S&P 500 Sector Performance and Valuation (as of Dec. 18, 2026)
 Source: Morgan Stanley & Co. Research
-Equity Market Relative Valuation (as of Dec. 11, 2026)
+Equity Market Relative Valuation (as of Dec. 18, 2026)
 Note: Dark blue, light blue and gray ﬁll denotes whether the group is relatively attractive, neutral or unattractive to other groups under the same metric. 
 Source: Bloomberg
 THE GIC WEEKLY
-Please refer to important information, disclosures and qualiﬁcations at the end of this material. Morgan Stanley Wealth Management  7
+Please refer to important information, disclosures and qualiﬁcations at the end of this material. Morgan Stanley Wealth Management  6
 Government Debt Monitor & Fixed Income Spread Dashboard
 Unless stated, indexes utilized are FTSE Broad Investment Grade, FTSE High Yield, and FTSE Global Indexes †Interest Rate Volatility measured by Merrill Lynch
 Option Volatility Estimate (MOVE) Index *MBS distills high grade agency-rated mortgage-backed securities, a substantial subsector of investment grade indexes.
 **OAS stands for Option-Adjusted Spread or spread over the Treasury. Grey diamond denotes current OAS; blue circle denotes two-year average. 
-Source: Bloomberg as of Dec. 11, 2026
+Source: Bloomberg as of Dec. 18, 2026
 Government Debt Monitor & Benchmark Returns
 *Global total returns reﬂect Citigroup 7- to 10-year bond indexes and Muni total returns reﬂect Bloomberg Municipal Bond Index Total Return 
-Source: Bloomberg as of Dec. 11, 2026
-Morgan Stanley & Co. Forecasts (as of Dec. 11, 2026)
+Source: Bloomberg as of Dec. 18, 2026
+Morgan Stanley & Co. Forecasts (as of Dec. 18, 2026)
 Source: Morgan Stanley & Co. Research
 THE GIC WEEKLY
-Please refer to important information, disclosures and qualiﬁcations at the end of this material. Morgan Stanley Wealth Management  8
+Please refer to important information, disclosures and qualiﬁcations at the end of this material. Morgan Stanley Wealth Management  7
 Tactical Asset Allocation Reasoning
 Global Equities
 Weight Relative to
@@ -323,7 +189,7 @@ GIC asset allocation models’ benchmarks do not include exposure to Opportunist
 Infrastructure/MLPs. Hedged Strategies include Absolute Return Assets, Equity Hedge Assets and Equity Return Assets. 
 Source: Morgan Stanley Wealth Management GlC as of Nov. 23, 2026
 THE GIC WEEKLY
-Please refer to important information, disclosures and qualiﬁcations at the end of this material. Morgan Stanley Wealth Management  9
+Please refer to important information, disclosures and qualiﬁcations at the end of this material. Morgan Stanley Wealth Management  8
 Macro Factor Heat Map Key
   Economic Growth Rates Inﬂation / Deﬂation Liquidity Sentiment and Risk Valuation Earnings Conclusion
 Dark Blue Economic growth robust Steep yield curve Low-moderate and rising inﬂation
@@ -448,7 +314,7 @@ score of all
 factors
 Source: Morgan Stanley Wealth Management GIC
 THE GIC WEEKLY
-Please refer to important information, disclosures and qualiﬁcations at the end of this material. Morgan Stanley Wealth Management  10
+Please refer to important information, disclosures and qualiﬁcations at the end of this material. Morgan Stanley Wealth Management  9
 Disclosure Section
 The Global Investment Committee (GIC) is a group of seasoned investment professionals from Morgan Stanley & Co. and Morgan Stanley
 Wealth Management who meet regularly to discuss the global economy and markets. The committee determines the investment outlook that
@@ -478,6 +344,9 @@ the standard deviation or variance between returns from that same security or ma
 security.
 For index, indicator and survey deﬁnitions referenced in this report please visit the following: https://www.morganstanley.com/wealth-
 investmentsolutions/wmir-deﬁnitions
+Additional Index Deﬁnitions
+Nasdaq CTA Cybersecurity Index is designed to track the performance of companies engaged in the cybersecurity segment of the technology
+and industrial sectors.
 Risk Considerations
 Important note regarding economic sanctions. This report references jurisdiction(s) or person(s) that are the subject of economic sanctions. Any
 references in this report to jurisdictions, persons (individuals or entities), debt or equity instruments, or projects that may be covered by such
@@ -496,12 +365,12 @@ tax deferred), and commodity volume risk. The potential tax beneﬁts from inves
 federal income tax purposes and, if the MLP is deemed to be a corporation, then its income would be subject to federal taxation at the entity
 level, reducing the amount of cash available for distribution to the fund which could result in a reduction of the fund’s value.
 MLPs carry interest rate risk and may underperform in a rising interest rate environment. MLP funds accrue deferred income taxes for future tax
+THE GIC WEEKLY
+Morgan Stanley Wealth Management  10
 liabilities associated with the portion of MLP distributions considered to be a tax-deferred return of capital and for any net operating gains as
 well as capital appreciation of its investments; this deferred tax liability is reﬂected in the daily NAV; and, as a result, the MLP fund’s after-tax
 performance could differ signiﬁcantly from the underlying assets even if the pre-tax performance is closely tracked.
 Investing in foreign markets entails greater risks than those normally associated with domestic markets, such as political, currency, economic
-THE GIC WEEKLY
-Morgan Stanley Wealth Management  11
 and market risks. Investing in currency involves additional special risks such as credit, interest rate ﬂuctuations, derivative investment risk, and
 domestic and foreign inﬂation rates, which can be volatile and may be less liquid than other securities and more sensitive to the effect of varied
 economic conditions. In addition, international investing entails greater risk, as well as greater potential rewards compared to U.S. investing.
@@ -561,16 +430,16 @@ make interest or dividend payments. Therefore, precious metals may not be approp
 metals are commodities that should be safely stored, which may impose additional costs on the investor. The Securities Investor Protection
 Corporation (“SIPC”) provides certain protection for customers’ cash and securities in the event of a brokerage ﬁrm’s bankruptcy, other ﬁnancial
 difﬁculties, or if customers’ assets are missing. SIPC insurance does not apply to precious metals or other commodities.
+THE GIC WEEKLY
+Morgan Stanley Wealth Management  11
 Bonds are subject to interest rate risk. When interest rates rise, bond prices fall; generally the longer a bond's maturity, the more sensitive it is
 to this risk. Bonds may also be subject to call risk, which is the risk that the issuer will redeem the debt at its option, fully or partially, before
 the scheduled maturity date. The market value of debt instruments may ﬂuctuate, and proceeds from sales prior to maturity may be more or
 less than the amount originally invested or the maturity value due to changes in market conditions or changes in the credit quality of the issuer.
-Bonds are subject to the credit risk of the issuer. This is the risk that the issuer might be unable to make interest and/or principal payments on
-THE GIC WEEKLY
-Morgan Stanley Wealth Management  12
-a timely basis. Bonds are also subject to reinvestment risk, which is the risk that principal and/or interest payments from a given investment
-may be reinvested at a lower interest rate. Bonds rated below investment grade may have speculative characteristics and present signiﬁcant
-risks beyond those of other securities, including greater credit risk and price volatility in the secondary market. Investors should be careful to
+Bonds are subject to the credit risk of the issuer. This is the risk that the issuer might be unable to make interest and/or principal payments on a
+timely basis. Bonds are also subject to reinvestment risk, which is the risk that principal and/or interest payments from a given investment may
+be reinvested at a lower interest rate. Bonds rated below investment grade may have speculative characteristics and present signiﬁcant risks
+beyond those of other securities, including greater credit risk and price volatility in the secondary market. Investors should be careful to
 consider these risks alongside their individual circumstances, objectives and risk tolerance before investing in high-yield bonds. High yield bonds
 should comprise only a limited portion of a balanced portfolio. Interest on municipal bonds is generally exempt from federal income tax;
 however, some bonds may be subject to the alternative minimum tax (AMT). Typically, state tax-exemption applies if securities are issued within
@@ -623,11 +492,11 @@ received by the investor if held in a taxable account.  Zero coupon bonds may a
 income securities because of their comparatively longer duration.
 Virtual Currency Products (Cryptocurrencies)
 Buying, selling, and transacting in Bitcoin, Ethereum or other digital assets (“Digital Assets”), and related funds and products, is highly
+THE GIC WEEKLY
+Morgan Stanley Wealth Management  12
 speculative and may result in a loss of the entire investment. Risks and considerations include but are not limited to:
 Digital Assets have only been in existence for a short period of time and historical trading prices for Digital Assets have been highly volatile.
 The price of Digital Assets could decline rapidly, and investors could lose their entire investment.
-THE GIC WEEKLY
-Morgan Stanley Wealth Management  13
 Although any Digital Asset product and its service providers have in place signiﬁcant safeguards against loss, theft, destruction and
 inaccessibility, there is nonetheless a risk that some or all of a product’s Digital Asset could be permanently lost, stolen, destroyed or
 inaccessible by virtue of, among other things, the loss or theft of the “private keys” necessary to access a product’s Digital Asset.
@@ -681,11 +550,10 @@ The indices are unmanaged. An investor cannot invest directly in an index. They
 the performance of any speciﬁc investment. The indices are not subject to expenses or fees and are often comprised of securities and other
 investment instruments the liquidity of which is not restricted. A particular investment product may consist of securities signiﬁcantly different
 than those in any index referred to herein. Comparing an investment to a particular index may be of limited use.
+THE GIC WEEKLY
+Morgan Stanley Wealth Management  13
 The indices selected by Morgan Stanley Wealth Management to measure performance are representative of broad asset classes. Morgan
 Stanley Smith Barney LLC retains the right to change representative indices at any time.
- 
-THE GIC WEEKLY
-Morgan Stanley Wealth Management  14
 Disclosures
 Morgan Stanley Wealth Management is the trade name of Morgan Stanley Smith Barney LLC, a registered broker-dealer in the United States.
 This material has been prepared for informational purposes only and is not an offer to buy or sell or a solicitation of any offer to buy or sell any
@@ -740,6 +608,6 @@ Third-party data providers make no warranties or representations of any kind rel
 they provide and shall not have liability for any damages of any kind relating to such data. This material, or any portion thereof, may not be
 reprinted, sold or redistributed without the written consent of Morgan Stanley Smith Barney LLC.
 © 2026 Morgan Stanley Smith Barney LLC. Member SIPC.
-RSI1797347763742 12/2026
+RSI1797783669668 12/2026
 THE GIC WEEKLY
-Morgan Stanley Wealth Management  15
+Morgan Stanley Wealth Management  14
